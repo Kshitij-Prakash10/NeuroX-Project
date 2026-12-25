@@ -1,0 +1,4 @@
+model,macro_f1,ci_low,ci_high,accuracy
+majority class,0.064,0.054,0.073,0.236
+colour histogram,0.59,0.535,0.638,0.604
+MobileNetV2 (frozen),0.822,0.775,0.862,0.837
