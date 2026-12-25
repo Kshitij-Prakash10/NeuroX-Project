@@ -3,4 +3,5 @@ data/cache/
 __pycache__/
 .ipynb_checkpoints/
 .venv/
-models/
+models/*
+!models/waste_classifier.keras
