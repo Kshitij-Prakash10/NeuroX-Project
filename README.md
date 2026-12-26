@@ -10,6 +10,7 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 - [x] Train with varied backgrounds
 - [x] "Unsure" option and Grad-CAM
 - [x] Final test score
+- [x] External check on RealWaste
 - [ ] PDF report and demo
 
 ## Final test result
@@ -17,6 +18,10 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 **0.897 macro F1** (95% interval 0.860 to 0.929) and 0.918 accuracy on 379 held-out images. The model and threshold were frozen first, and the test was run once.
 
 When confidence is below 0.60 the model answers "unsure" so a person can sort the item. On the test split it answered 93% of items and got 95% of those right.
+
+## External check: real landfill photos
+
+On 3,587 [RealWaste](https://github.com/sam-single/realwaste) photos, macro F1 falls to **0.456** (0.484 for the background-trained model). The model works on clean, whole items like TrashNet's and is **not ready for real bins** without local training photos. RealWaste was used for evaluation only. See notebook 06.
 
 ## Validation results
 
@@ -65,6 +70,7 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 | `src/compare.py` | Compares setups on the same CV folds |
 | `src/predict.py` | Classify photos, with "unsure" and Grad-CAM |
 | `src/unsure.py`, `src/final_test.py` | Threshold choice and the one-time test |
+| `src/external.py` | RealWaste check (download steps inside) |
 | `src/backgrounds.py` | Background swapping for training (`src.train --backgrounds`) |
 | `src/corruptions.py`, `src/robustness.py`, `src/compare_robustness.py` | Altered photo conditions, scoring and comparison |
 | `data/background_cutouts.csv` | Images with clean cut-outs, chosen by eye |
@@ -78,5 +84,6 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 
 ## Credits
 - Dataset: [TrashNet](https://github.com/garythung/trashnet) by Gary Thung and Mindy Yang (MIT licence).
+- External check: RealWaste by Single, Iranmanesh and Raad (2023), CC BY-NC-SA 4.0. Photos are not included here.
 - Pretrained models: MobileNetV2 (Sandler et al., 2018) and EfficientNetV2 (Tan and Le, 2021), ImageNet weights from Keras Applications.
 - AI assistance: Claude Code helped write the code and documentation.
