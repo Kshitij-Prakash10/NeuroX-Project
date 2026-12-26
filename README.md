@@ -8,8 +8,15 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 - [x] Fine-tuned model with augmentation
 - [x] Robustness tests (lighting, blur, rotation, background)
 - [x] Train with varied backgrounds
-- [ ] "Unsure" option, Grad-CAM and demo
-- [ ] Final test score and PDF report
+- [x] "Unsure" option and Grad-CAM
+- [x] Final test score
+- [ ] PDF report and demo
+
+## Final test result
+
+**0.897 macro F1** (95% interval 0.860 to 0.929) and 0.918 accuracy on 379 held-out images. The model and threshold were frozen first, and the test was run once.
+
+When confidence is below 0.60 the model answers "unsure" so a person can sort the item. On the test split it answered 93% of items and got 95% of those right.
 
 ## Validation results
 
@@ -20,7 +27,7 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 | MobileNetV2 (frozen) | 0.822 (0.775 to 0.862) | 0.837 |
 | EfficientNetV2-B0 (fine-tuned) | 0.923 (0.886 to 0.953) | 0.945 |
 
-Brackets show a 95% bootstrap interval. The test split has not been scored.
+Brackets show a 95% bootstrap interval. These were used to develop the model, so quote the test result above.
 
 ## Robustness (altered validation photos)
 
@@ -40,6 +47,7 @@ The first model is unreliable away from plain backgrounds; it often reads wood a
 ```bash
 pip install -r requirements.txt
 jupyter notebook notebooks/
+python -m src.predict photo.jpg --out heatmaps   # classify a photo and save its Grad-CAM heatmap
 python -m src.train --backbone efficientnetv2b0   # retrain, about 10 min on 4 CPU cores
 ```
 The main model is `models/waste_classifier.keras`; `models/waste_classifier_backgrounds.keras` is for uncontrolled backgrounds. Both take 224x224 RGB images with values 0-255 and return probabilities in alphabetical class order.
@@ -55,6 +63,8 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 | `src/baseline.py` | Baseline models and metrics |
 | `src/train.py` | Fine-tuning |
 | `src/compare.py` | Compares setups on the same CV folds |
+| `src/predict.py` | Classify photos, with "unsure" and Grad-CAM |
+| `src/unsure.py`, `src/final_test.py` | Threshold choice and the one-time test |
 | `src/backgrounds.py` | Background swapping for training (`src.train --backgrounds`) |
 | `src/corruptions.py`, `src/robustness.py`, `src/compare_robustness.py` | Altered photo conditions, scoring and comparison |
 | `data/background_cutouts.csv` | Images with clean cut-outs, chosen by eye |
