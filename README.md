@@ -7,7 +7,7 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 - [x] Baselines
 - [x] Fine-tuned model with augmentation
 - [x] Robustness tests (lighting, blur, rotation, background)
-- [ ] Train with varied backgrounds
+- [x] Train with varied backgrounds
 - [ ] "Unsure" option, Grad-CAM and demo
 - [ ] Final test score and PDF report
 
@@ -24,14 +24,17 @@ Brackets show a 95% bootstrap interval. The test split has not been scored.
 
 ## Robustness (altered validation photos)
 
-| Condition | Macro F1 | Compare with |
-|---|---|---|
-| Rotation, 45 to 180 degrees | 0.90 to 0.92 | 0.92 clean |
-| Lighting changes | 0.84 to 0.90 | 0.92 clean |
-| Heavy blur / heavy noise | 0.79 / 0.73 | 0.92 clean |
-| New backgrounds: concrete / grass / wood | 0.76 / 0.69 / 0.63 | 0.85 pasted on a plain surface |
+Macro F1 for the two trained models:
 
-The model is unreliable away from plain backgrounds; wood is often read as cardboard. The changes are synthetic. Details are in `notebooks/03_robustness.ipynb`.
+| Condition | `waste_classifier` | `waste_classifier_backgrounds` |
+|---|---|---|
+| Clean photos | **0.923** | 0.889 |
+| Rotation (average) | **0.910** | 0.881 |
+| Lighting (average) | **0.876** | 0.856 |
+| Blur, noise, JPEG (average) | **0.838** | 0.807 |
+| Unseen backgrounds (average) | 0.693 | **0.819** |
+
+The first model is unreliable away from plain backgrounds; it often reads wood as cardboard. Training with random backgrounds fixes most of that but costs accuracy on clean photos, so both are kept. The changes are synthetic. Details are in notebooks 03 and 04.
 
 ## Run it
 ```bash
@@ -39,7 +42,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 python -m src.train --backbone efficientnetv2b0   # retrain, about 10 min on 4 CPU cores
 ```
-The trained model is `models/waste_classifier.keras`. It takes 224x224 RGB images with values 0-255 and returns probabilities in alphabetical class order.
+The main model is `models/waste_classifier.keras`; `models/waste_classifier_backgrounds.keras` is for uncontrolled backgrounds. Both take 224x224 RGB images with values 0-255 and return probabilities in alphabetical class order.
 
 The dataset (43 MB) and pretrained weights download on first run. `python -m src.data` rebuilds the split.
 
@@ -52,7 +55,8 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 | `src/baseline.py` | Baseline models and metrics |
 | `src/train.py` | Fine-tuning |
 | `src/compare.py` | Compares setups on the same CV folds |
-| `src/corruptions.py`, `src/robustness.py` | Altered photo conditions and scoring |
+| `src/backgrounds.py` | Background swapping for training (`src.train --backgrounds`) |
+| `src/corruptions.py`, `src/robustness.py`, `src/compare_robustness.py` | Altered photo conditions, scoring and comparison |
 | `data/background_cutouts.csv` | Images with clean cut-outs, chosen by eye |
 | `data/splits.csv` | The fixed split; use it for every model |
 | `reports/` | Figures and result tables |

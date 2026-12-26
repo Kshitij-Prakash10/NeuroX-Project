@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 models/*
 !models/waste_classifier.keras
+!models/waste_classifier_backgrounds.keras
