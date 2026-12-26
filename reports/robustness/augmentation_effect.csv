@@ -1,0 +1,6 @@
+group,augmented,no augmentation,difference,95% low,95% high
+clean,0.923,0.899,0.024,-0.013,0.063
+lighting,0.876,0.856,0.019,-0.003,0.045
+image quality,0.838,0.812,0.026,0.004,0.051
+rotation,0.91,0.859,0.052,0.028,0.084
+background,0.693,0.743,-0.049,-0.104,-0.001

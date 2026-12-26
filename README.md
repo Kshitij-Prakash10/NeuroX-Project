@@ -6,7 +6,8 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 - [x] Data exploration, data-quality checks, split
 - [x] Baselines
 - [x] Fine-tuned model with augmentation
-- [ ] Robustness tests (lighting, blur, rotation, background)
+- [x] Robustness tests (lighting, blur, rotation, background)
+- [ ] Train with varied backgrounds
 - [ ] "Unsure" option, Grad-CAM and demo
 - [ ] Final test score and PDF report
 
@@ -20,6 +21,17 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 | EfficientNetV2-B0 (fine-tuned) | 0.923 (0.886 to 0.953) | 0.945 |
 
 Brackets show a 95% bootstrap interval. The test split has not been scored.
+
+## Robustness (altered validation photos)
+
+| Condition | Macro F1 | Compare with |
+|---|---|---|
+| Rotation, 45 to 180 degrees | 0.90 to 0.92 | 0.92 clean |
+| Lighting changes | 0.84 to 0.90 | 0.92 clean |
+| Heavy blur / heavy noise | 0.79 / 0.73 | 0.92 clean |
+| New backgrounds: concrete / grass / wood | 0.76 / 0.69 / 0.63 | 0.85 pasted on a plain surface |
+
+The model is unreliable away from plain backgrounds; wood is often read as cardboard. The changes are synthetic. Details are in `notebooks/03_robustness.ipynb`.
 
 ## Run it
 ```bash
@@ -40,6 +52,8 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 | `src/baseline.py` | Baseline models and metrics |
 | `src/train.py` | Fine-tuning |
 | `src/compare.py` | Compares setups on the same CV folds |
+| `src/corruptions.py`, `src/robustness.py` | Altered photo conditions and scoring |
+| `data/background_cutouts.csv` | Images with clean cut-outs, chosen by eye |
 | `data/splits.csv` | The fixed split; use it for every model |
 | `reports/` | Figures and result tables |
 
