@@ -11,19 +11,24 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 - [x] "Unsure" option and Grad-CAM
 - [x] Final test score
 - [x] External check on RealWaste
+- [x] Version 2: expanded training set
 - [ ] PDF report and demo
 
-## Final test result
+## Results
 
-**0.897 macro F1** (95% interval 0.860 to 0.929) and 0.918 accuracy on 379 held-out images. The model and threshold were frozen first, and the test was run once.
+| Macro F1 | Version 1 | **Version 2 (recommended)** |
+|---|---|---|
+| TrashNet test split (379 photos, official) | 0.897 | **0.898** (95% interval 0.857 to 0.934) |
+| Unseen backgrounds (altered validation photos) | 0.693 | **0.868** |
+| Real landfill photos ([RealWaste](https://github.com/sam-single/realwaste), 1,806 held back) | 0.465 | **0.527** |
 
-When confidence is below 0.60 the model answers "unsure" so a person can sort the item. On the test split it answered 93% of items and got 95% of those right.
+Version 2 averages two models trained on 6,000 augmented images made from the 1,764 training photos. It was chosen without the test split, which has been scored once per version. Test accuracy is 0.918 for both.
 
-## External check: real landfill photos
+Below 0.72 confidence, version 2 answers "unsure" so a person can sort the item. On the test split it answered 91% of items and got 97% of those right.
 
-On 3,587 [RealWaste](https://github.com/sam-single/realwaste) photos, macro F1 falls to **0.456** (0.484 for the background-trained model). The model works on clean, whole items like TrashNet's and is **not ready for real bins** without local training photos. RealWaste was used for evaluation only. See notebook 06.
+**Not ready for real bins:** landfill items are often crushed, dirty or broken, unlike TrashNet's. RealWaste was used for evaluation only. See notebooks 06 and 07.
 
-## Validation results
+## Version 1 validation results
 
 | Model | Macro F1 | Accuracy |
 |---|---|---|
@@ -32,11 +37,11 @@ On 3,587 [RealWaste](https://github.com/sam-single/realwaste) photos, macro F1 f
 | MobileNetV2 (frozen) | 0.822 (0.775 to 0.862) | 0.837 |
 | EfficientNetV2-B0 (fine-tuned) | 0.923 (0.886 to 0.953) | 0.945 |
 
-Brackets show a 95% bootstrap interval. These were used to develop the model, so quote the test result above.
+Brackets show a 95% bootstrap interval. These were used to develop the model, so quote the test results above.
 
 ## Robustness (altered validation photos)
 
-Macro F1 for the two trained models:
+Macro F1 for the two single models trained before version 2:
 
 | Condition | `waste_classifier` | `waste_classifier_backgrounds` |
 |---|---|---|
@@ -52,10 +57,11 @@ The first model is unreliable away from plain backgrounds; it often reads wood a
 ```bash
 pip install -r requirements.txt
 jupyter notebook notebooks/
+python -m src.augment && python -m src.train --backbone efficientnetv2b2 --expanded   # version 2; repeat with b0
 python -m src.predict photo.jpg --out heatmaps   # classify a photo and save its Grad-CAM heatmap
 python -m src.train --backbone efficientnetv2b0   # retrain, about 10 min on 4 CPU cores
 ```
-The main model is `models/waste_classifier.keras`; `models/waste_classifier_backgrounds.keras` is for uncontrolled backgrounds. Both take 224x224 RGB images with values 0-255 and return probabilities in alphabetical class order.
+Version 2 is `models/waste_classifier_v2_b0.keras` and `_v2_b2.keras`, averaged by `src/predict.py`. Version 1 is `models/waste_classifier.keras`; `models/waste_classifier_backgrounds.keras` is an earlier experiment. All take 224x224 RGB images with values 0-255 and return probabilities in alphabetical class order.
 
 The dataset (43 MB) and pretrained weights download on first run. `python -m src.data` rebuilds the split.
 
@@ -70,6 +76,7 @@ The dataset (43 MB) and pretrained weights download on first run. `python -m src
 | `src/compare.py` | Compares setups on the same CV folds |
 | `src/predict.py` | Classify photos, with "unsure" and Grad-CAM |
 | `src/unsure.py`, `src/final_test.py` | Threshold choice and the one-time test |
+| `src/augment.py`, `src/select_model.py` | Expanded training set and choice of version 2 |
 | `src/external.py` | RealWaste check (download steps inside) |
 | `src/backgrounds.py` | Background swapping for training (`src.train --backgrounds`) |
 | `src/corruptions.py`, `src/robustness.py`, `src/compare_robustness.py` | Altered photo conditions, scoring and comparison |

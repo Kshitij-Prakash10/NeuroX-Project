@@ -1,0 +1,24 @@
+model,family,level,n,macro_f1,accuracy,mean_confidence
+version2,clean,all images,381,0.9195,0.937,0.8572
+version2,clean,cut-out subset,209,0.9104,0.933,0.8537
+version2,dark,mild,381,0.8941,0.9265,0.8545
+version2,dark,strong,381,0.8824,0.9186,0.8438
+version2,overexposed,mild,381,0.9091,0.9344,0.8567
+version2,overexposed,strong,381,0.8768,0.9081,0.8388
+version2,warm light,mild,381,0.909,0.9291,0.8478
+version2,warm light,strong,381,0.8945,0.916,0.8387
+version2,half shadow,mild,381,0.8919,0.9265,0.8563
+version2,half shadow,strong,381,0.8787,0.9134,0.8491
+version2,blur,mild,381,0.8984,0.9213,0.848
+version2,blur,strong,381,0.8394,0.8504,0.782
+version2,noise,mild,381,0.9003,0.9186,0.8472
+version2,noise,strong,381,0.875,0.895,0.8309
+version2,jpeg,mild,381,0.8927,0.916,0.85
+version2,jpeg,strong,381,0.8775,0.8871,0.8193
+version2,rotation,45 deg,381,0.8997,0.9239,0.8533
+version2,rotation,90 deg,381,0.9018,0.9265,0.8588
+version2,rotation,180 deg,381,0.915,0.9318,0.8583
+version2,background,plain (control),209,0.8779,0.9091,0.8415
+version2,background,wood,209,0.8665,0.8947,0.7987
+version2,background,concrete,209,0.8635,0.8995,0.818
+version2,background,grass,209,0.8748,0.9043,0.8051
