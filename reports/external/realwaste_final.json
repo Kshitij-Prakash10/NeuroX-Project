@@ -1,0 +1,18 @@
+{
+ "main": {
+  "macro_f1": 0.4653,
+  "ci_low": 0.4427,
+  "ci_high": 0.4893,
+  "accuracy": 0.4884
+ },
+ "expanded B0 + B2": {
+  "macro_f1": 0.5272,
+  "ci_low": 0.5031,
+  "ci_high": 0.5503,
+  "accuracy": 0.5687
+ },
+ "gain_95_interval": [
+  0.041,
+  0.081
+ ]
+}

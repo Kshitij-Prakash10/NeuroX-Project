@@ -15,6 +15,9 @@ from src.data import CLASSES, ROOT
 
 MODEL = ROOT / "models" / "waste_classifier.keras"
 THRESHOLD_FILE = ROOT / "reports" / "unsure_threshold.json"
+# Version 2: two models trained on the expanded set, probabilities averaged.
+V2_MODELS = [ROOT / "models" / "waste_classifier_v2_b0.keras", ROOT / "models" / "waste_classifier_v2_b2.keras"]
+V2_THRESHOLD_FILE = ROOT / "reports" / "unsure_threshold_v2.json"
 SIZE = 224
 
 
@@ -23,27 +26,44 @@ def prepare(im):
 
 
 class Classifier:
-    def __init__(self, path=MODEL):
+    """One trained model. The default is version 1, used in notebooks 02 to 06."""
+
+    def __init__(self, path=MODEL, threshold_file=THRESHOLD_FILE):
         self.model = keras.models.load_model(path, compile=False)
-        self.threshold = json.loads(THRESHOLD_FILE.read_text())["threshold"]
+        self.threshold = json.loads(threshold_file.read_text())["threshold"]
         self.backbone = next(l for l in self.model.layers if l.name.startswith("efficientnet"))
         self.kernel = self.model.layers[-1].get_weights()[0]
 
-    def predict(self, X):
+    def predict(self, X, classes=None):
         """Probabilities and heatmaps for a batch of 0-255 images.
 
         The head is average pooling plus one dense layer, so Grad-CAM on the
-        class score reduces to the feature maps weighted by the dense weights.
+        class score reduces to the feature maps weighted by the dense weights. `classes` picks which class to explain (default: the top one).
         """
         X = np.asarray(X, np.float32)
         probs = self.model.predict(X, batch_size=64, verbose=0)
         maps = self.backbone.predict(X, batch_size=64, verbose=0)
-        cams = np.einsum("nhwc,cn->nhw", maps, self.kernel[:, probs.argmax(1)])
+        cams = np.einsum("nhwc,cn->nhw", maps, self.kernel[:, probs.argmax(1) if classes is None else classes])
         cams = np.maximum(cams, 0)
         return probs, cams / (cams.max((1, 2), keepdims=True) + 1e-9)
 
     def decide(self, p):
         return CLASSES[p.argmax()] if p.max() >= self.threshold else "unsure"
+
+
+class ClassifierV2:
+    """Average of the version 2 models: the recommended classifier."""
+
+    def __init__(self):
+        self.members = [Classifier(p, V2_THRESHOLD_FILE) for p in V2_MODELS]
+        self.threshold = self.members[0].threshold
+        self.decide = self.members[0].decide
+
+    def predict(self, X):
+        X = np.asarray(X, np.float32)
+        probs = np.mean([m.model.predict(X, batch_size=64, verbose=0) for m in self.members], axis=0)
+        cams = np.mean([m.predict(X, probs.argmax(1))[1] for m in self.members], axis=0)
+        return probs, cams / (cams.max((1, 2), keepdims=True) + 1e-9)
 
 
 def overlay(im, cam, strength=0.45):
@@ -58,7 +78,7 @@ def main():
     ap.add_argument("photos", nargs="+")
     ap.add_argument("--out", help="folder for heatmap images")
     a = ap.parse_args()
-    clf = Classifier()
+    clf = ClassifierV2()
     ims = [Image.open(p).convert("RGB") for p in a.photos]
     probs, cams = clf.predict([prepare(im) for im in ims])
     for path, im, p, cam in zip(a.photos, ims, probs, cams):

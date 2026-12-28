@@ -22,7 +22,7 @@ OUT = ROOT / "reports" / "robustness"
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True)
+    ap.add_argument("--model", required=True, nargs="+", help="several models are averaged")
     ap.add_argument("--name", required=True)
     a = ap.parse_args()
 
@@ -30,7 +30,7 @@ def main():
     val = s[s["split"] == "val"].reset_index(drop=True)
     clean_cut = val["path"].isin(pd.read_csv(ROOT / "data" / "background_cutouts.csv")["path"]).to_numpy()
     photos = [np.asarray(Image.open(IMAGES / p).convert("RGB")) for p in val["path"]]
-    model = keras.models.load_model(a.model, compile=False)
+    models = [keras.models.load_model(m, compile=False) for m in a.model]
 
     everything = np.ones(len(val), bool)
     jobs = [("clean", "all images", None, everything), ("clean", "cut-out subset", None, clean_cut)]
@@ -43,7 +43,7 @@ def main():
         X = np.stack([
             np.asarray(Image.fromarray(fn(photos[i], rng) if fn else photos[i]).resize((SIZE, SIZE), Image.BILINEAR))
             for i in idx])
-        p = model.predict(X, batch_size=64, verbose=0)
+        p = np.mean([m.predict(X, batch_size=64, verbose=0) for m in models], axis=0)
         d = val.loc[idx, ["path", "label"]].assign(
             model=a.name, family=family, level=level,
             pred=np.array(CLASSES)[p.argmax(1)], confidence=p.max(1).round(4))
