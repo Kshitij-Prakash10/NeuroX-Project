@@ -1,5 +1,6 @@
 data/raw/
 data/cache/
+data/augmented/
 __pycache__/
 .ipynb_checkpoints/
 .venv/
