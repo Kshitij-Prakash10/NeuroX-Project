@@ -1,7 +1,8 @@
 data/raw/
 data/cache/
+data/augmented/
 __pycache__/
 .ipynb_checkpoints/
 .venv/
 models/*
-!models/waste_classifier.keras
+!models/waste_classifier*.keras

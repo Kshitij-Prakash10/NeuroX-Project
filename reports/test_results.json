@@ -1,0 +1,10 @@
+{
+ "n": 379,
+ "macro_f1": 0.8975,
+ "ci_low": 0.8595,
+ "ci_high": 0.9292,
+ "accuracy": 0.9182,
+ "threshold": 0.6,
+ "answered": 0.9314,
+ "accuracy_when_answered": 0.9518
+}

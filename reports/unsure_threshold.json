@@ -1,0 +1,12 @@
+{
+ "threshold": 0.6,
+ "target_accuracy": 0.97,
+ "training_folds": {
+  "answered": 0.905,
+  "accuracy_when_answered": 0.971
+ },
+ "validation": {
+  "answered": 0.929,
+  "accuracy_when_answered": 0.969
+ }
+}

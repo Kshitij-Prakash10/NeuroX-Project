@@ -1,0 +1,3588 @@
+path,label,pred,confidence
+Cardboard/Cardboard_1.jpg,cardboard,paper,0.5387
+Cardboard/Cardboard_10.jpg,cardboard,cardboard,0.9076
+Cardboard/Cardboard_100.jpg,cardboard,cardboard,0.5073
+Cardboard/Cardboard_101.jpg,cardboard,paper,0.642
+Cardboard/Cardboard_102.jpg,cardboard,cardboard,0.6294
+Cardboard/Cardboard_103.jpg,cardboard,cardboard,0.8073
+Cardboard/Cardboard_104.jpg,cardboard,paper,0.5726
+Cardboard/Cardboard_105.jpg,cardboard,plastic,0.2951
+Cardboard/Cardboard_106.jpg,cardboard,cardboard,0.9163
+Cardboard/Cardboard_107.jpg,cardboard,cardboard,0.8578
+Cardboard/Cardboard_108.jpg,cardboard,cardboard,0.8767
+Cardboard/Cardboard_109.jpg,cardboard,cardboard,0.854
+Cardboard/Cardboard_11.jpg,cardboard,cardboard,0.9245
+Cardboard/Cardboard_110.jpg,cardboard,paper,0.813
+Cardboard/Cardboard_111.jpg,cardboard,cardboard,0.2946
+Cardboard/Cardboard_112.jpg,cardboard,cardboard,0.8459
+Cardboard/Cardboard_113.jpg,cardboard,cardboard,0.9074
+Cardboard/Cardboard_114.jpg,cardboard,trash,0.5488
+Cardboard/Cardboard_115.jpg,cardboard,trash,0.7752
+Cardboard/Cardboard_116.jpg,cardboard,trash,0.4085
+Cardboard/Cardboard_117.jpg,cardboard,trash,0.39
+Cardboard/Cardboard_118.jpg,cardboard,metal,0.5278
+Cardboard/Cardboard_119.jpg,cardboard,trash,0.9122
+Cardboard/Cardboard_12.jpg,cardboard,paper,0.8848
+Cardboard/Cardboard_120.jpg,cardboard,trash,0.7733
+Cardboard/Cardboard_121.jpg,cardboard,trash,0.3203
+Cardboard/Cardboard_122.jpg,cardboard,paper,0.6822
+Cardboard/Cardboard_123.jpg,cardboard,trash,0.7415
+Cardboard/Cardboard_124.jpg,cardboard,cardboard,0.9206
+Cardboard/Cardboard_125.jpg,cardboard,paper,0.8666
+Cardboard/Cardboard_126.jpg,cardboard,paper,0.9237
+Cardboard/Cardboard_127.jpg,cardboard,trash,0.529
+Cardboard/Cardboard_128.jpg,cardboard,trash,0.2895
+Cardboard/Cardboard_129.jpg,cardboard,trash,0.319
+Cardboard/Cardboard_13.jpg,cardboard,paper,0.4763
+Cardboard/Cardboard_130.jpg,cardboard,cardboard,0.906
+Cardboard/Cardboard_131.jpg,cardboard,cardboard,0.8022
+Cardboard/Cardboard_132.jpg,cardboard,metal,0.4534
+Cardboard/Cardboard_133.jpg,cardboard,trash,0.4232
+Cardboard/Cardboard_134.jpg,cardboard,metal,0.8509
+Cardboard/Cardboard_135.jpg,cardboard,trash,0.5285
+Cardboard/Cardboard_136.jpg,cardboard,metal,0.4621
+Cardboard/Cardboard_137.jpg,cardboard,metal,0.8471
+Cardboard/Cardboard_138.jpg,cardboard,trash,0.5629
+Cardboard/Cardboard_139.jpg,cardboard,trash,0.4146
+Cardboard/Cardboard_14.jpg,cardboard,paper,0.5325
+Cardboard/Cardboard_140.jpg,cardboard,trash,0.4037
+Cardboard/Cardboard_141.jpg,cardboard,plastic,0.5373
+Cardboard/Cardboard_142.jpg,cardboard,paper,0.3805
+Cardboard/Cardboard_143.jpg,cardboard,cardboard,0.2895
+Cardboard/Cardboard_144.jpg,cardboard,cardboard,0.8968
+Cardboard/Cardboard_145.jpg,cardboard,metal,0.39
+Cardboard/Cardboard_146.jpg,cardboard,trash,0.5582
+Cardboard/Cardboard_147.jpg,cardboard,cardboard,0.3056
+Cardboard/Cardboard_148.jpg,cardboard,paper,0.5179
+Cardboard/Cardboard_149.jpg,cardboard,paper,0.4794
+Cardboard/Cardboard_15.jpg,cardboard,cardboard,0.6151
+Cardboard/Cardboard_150.jpg,cardboard,metal,0.8729
+Cardboard/Cardboard_151.jpg,cardboard,metal,0.875
+Cardboard/Cardboard_152.jpg,cardboard,metal,0.8067
+Cardboard/Cardboard_153.jpg,cardboard,metal,0.9076
+Cardboard/Cardboard_154.jpg,cardboard,cardboard,0.8568
+Cardboard/Cardboard_155.jpg,cardboard,cardboard,0.9204
+Cardboard/Cardboard_156.jpg,cardboard,trash,0.3615
+Cardboard/Cardboard_157.jpg,cardboard,paper,0.6625
+Cardboard/Cardboard_158.jpg,cardboard,cardboard,0.2783
+Cardboard/Cardboard_159.jpg,cardboard,trash,0.5106
+Cardboard/Cardboard_16.jpg,cardboard,plastic,0.5552
+Cardboard/Cardboard_160.jpg,cardboard,paper,0.507
+Cardboard/Cardboard_161.jpg,cardboard,paper,0.4461
+Cardboard/Cardboard_162.jpg,cardboard,cardboard,0.9139
+Cardboard/Cardboard_163.jpg,cardboard,paper,0.8171
+Cardboard/Cardboard_164.jpg,cardboard,plastic,0.3873
+Cardboard/Cardboard_165.jpg,cardboard,trash,0.6453
+Cardboard/Cardboard_166.jpg,cardboard,paper,0.7532
+Cardboard/Cardboard_167.jpg,cardboard,paper,0.8742
+Cardboard/Cardboard_168.jpg,cardboard,paper,0.8608
+Cardboard/Cardboard_169.jpg,cardboard,cardboard,0.5806
+Cardboard/Cardboard_17.jpg,cardboard,cardboard,0.577
+Cardboard/Cardboard_170.jpg,cardboard,trash,0.5485
+Cardboard/Cardboard_171.jpg,cardboard,plastic,0.7005
+Cardboard/Cardboard_172.jpg,cardboard,paper,0.5544
+Cardboard/Cardboard_173.jpg,cardboard,trash,0.8462
+Cardboard/Cardboard_174.jpg,cardboard,paper,0.366
+Cardboard/Cardboard_175.jpg,cardboard,metal,0.4102
+Cardboard/Cardboard_176.jpg,cardboard,cardboard,0.3453
+Cardboard/Cardboard_177.jpg,cardboard,trash,0.7041
+Cardboard/Cardboard_178.jpg,cardboard,trash,0.7389
+Cardboard/Cardboard_179.jpg,cardboard,plastic,0.7193
+Cardboard/Cardboard_18.jpg,cardboard,cardboard,0.6968
+Cardboard/Cardboard_180.jpg,cardboard,paper,0.8718
+Cardboard/Cardboard_181.jpg,cardboard,metal,0.5797
+Cardboard/Cardboard_182.jpg,cardboard,metal,0.7054
+Cardboard/Cardboard_183.jpg,cardboard,metal,0.4162
+Cardboard/Cardboard_184.jpg,cardboard,metal,0.3789
+Cardboard/Cardboard_185.jpg,cardboard,trash,0.461
+Cardboard/Cardboard_186.jpg,cardboard,trash,0.6011
+Cardboard/Cardboard_187.jpg,cardboard,paper,0.5237
+Cardboard/Cardboard_188.jpg,cardboard,paper,0.4313
+Cardboard/Cardboard_189.jpg,cardboard,cardboard,0.5538
+Cardboard/Cardboard_19.jpg,cardboard,trash,0.3371
+Cardboard/Cardboard_190.jpg,cardboard,cardboard,0.6745
+Cardboard/Cardboard_191.jpg,cardboard,paper,0.5946
+Cardboard/Cardboard_192.jpg,cardboard,paper,0.8193
+Cardboard/Cardboard_193.jpg,cardboard,paper,0.7281
+Cardboard/Cardboard_194.jpg,cardboard,cardboard,0.8971
+Cardboard/Cardboard_195.jpg,cardboard,cardboard,0.9096
+Cardboard/Cardboard_196.jpg,cardboard,cardboard,0.8696
+Cardboard/Cardboard_197.jpg,cardboard,trash,0.336
+Cardboard/Cardboard_198.jpg,cardboard,trash,0.777
+Cardboard/Cardboard_199.jpg,cardboard,trash,0.6709
+Cardboard/Cardboard_2.jpg,cardboard,trash,0.3584
+Cardboard/Cardboard_20.jpg,cardboard,plastic,0.3856
+Cardboard/Cardboard_200.jpg,cardboard,metal,0.6199
+Cardboard/Cardboard_201.jpg,cardboard,trash,0.6939
+Cardboard/Cardboard_202.jpg,cardboard,paper,0.8576
+Cardboard/Cardboard_203.jpg,cardboard,paper,0.4618
+Cardboard/Cardboard_204.jpg,cardboard,cardboard,0.4483
+Cardboard/Cardboard_205.jpg,cardboard,cardboard,0.2839
+Cardboard/Cardboard_206.jpg,cardboard,plastic,0.3909
+Cardboard/Cardboard_207.jpg,cardboard,trash,0.5491
+Cardboard/Cardboard_208.jpg,cardboard,paper,0.9081
+Cardboard/Cardboard_209.jpg,cardboard,trash,0.9077
+Cardboard/Cardboard_21.jpg,cardboard,plastic,0.418
+Cardboard/Cardboard_210.jpg,cardboard,trash,0.5421
+Cardboard/Cardboard_211.jpg,cardboard,trash,0.6595
+Cardboard/Cardboard_212.jpg,cardboard,cardboard,0.5751
+Cardboard/Cardboard_213.jpg,cardboard,plastic,0.4319
+Cardboard/Cardboard_214.jpg,cardboard,paper,0.5469
+Cardboard/Cardboard_215.jpg,cardboard,paper,0.6329
+Cardboard/Cardboard_216.jpg,cardboard,paper,0.7462
+Cardboard/Cardboard_217.jpg,cardboard,paper,0.7631
+Cardboard/Cardboard_218.jpg,cardboard,cardboard,0.8749
+Cardboard/Cardboard_219.jpg,cardboard,cardboard,0.872
+Cardboard/Cardboard_22.jpg,cardboard,cardboard,0.9127
+Cardboard/Cardboard_220.jpg,cardboard,cardboard,0.8629
+Cardboard/Cardboard_221.jpg,cardboard,paper,0.8594
+Cardboard/Cardboard_222.jpg,cardboard,paper,0.9733
+Cardboard/Cardboard_223.jpg,cardboard,cardboard,0.9136
+Cardboard/Cardboard_224.jpg,cardboard,paper,0.9382
+Cardboard/Cardboard_225.jpg,cardboard,paper,0.7889
+Cardboard/Cardboard_226.jpg,cardboard,trash,0.4438
+Cardboard/Cardboard_227.jpg,cardboard,cardboard,0.6705
+Cardboard/Cardboard_228.jpg,cardboard,trash,0.4219
+Cardboard/Cardboard_229.jpg,cardboard,paper,0.8129
+Cardboard/Cardboard_23.jpg,cardboard,cardboard,0.9293
+Cardboard/Cardboard_230.jpg,cardboard,trash,0.715
+Cardboard/Cardboard_231.jpg,cardboard,trash,0.951
+Cardboard/Cardboard_232.jpg,cardboard,metal,0.5126
+Cardboard/Cardboard_233.jpg,cardboard,cardboard,0.8978
+Cardboard/Cardboard_234.jpg,cardboard,trash,0.8866
+Cardboard/Cardboard_235.jpg,cardboard,paper,0.5434
+Cardboard/Cardboard_236.jpg,cardboard,trash,0.4117
+Cardboard/Cardboard_237.jpg,cardboard,paper,0.762
+Cardboard/Cardboard_238.jpg,cardboard,cardboard,0.8738
+Cardboard/Cardboard_239.jpg,cardboard,cardboard,0.5091
+Cardboard/Cardboard_24.jpg,cardboard,paper,0.3762
+Cardboard/Cardboard_240.jpg,cardboard,plastic,0.5585
+Cardboard/Cardboard_241.jpg,cardboard,cardboard,0.7045
+Cardboard/Cardboard_242.jpg,cardboard,paper,0.7197
+Cardboard/Cardboard_243.jpg,cardboard,paper,0.6974
+Cardboard/Cardboard_244.jpg,cardboard,trash,0.6296
+Cardboard/Cardboard_245.jpg,cardboard,plastic,0.2462
+Cardboard/Cardboard_246.jpg,cardboard,cardboard,0.9179
+Cardboard/Cardboard_247.jpg,cardboard,paper,0.436
+Cardboard/Cardboard_248.jpg,cardboard,metal,0.5157
+Cardboard/Cardboard_249.jpg,cardboard,trash,0.9565
+Cardboard/Cardboard_25.jpg,cardboard,cardboard,0.3576
+Cardboard/Cardboard_250.jpg,cardboard,paper,0.622
+Cardboard/Cardboard_251.jpg,cardboard,trash,0.7574
+Cardboard/Cardboard_252.jpg,cardboard,trash,0.7864
+Cardboard/Cardboard_253.jpg,cardboard,paper,0.3358
+Cardboard/Cardboard_254.jpg,cardboard,paper,0.578
+Cardboard/Cardboard_255.jpg,cardboard,paper,0.9127
+Cardboard/Cardboard_256.jpg,cardboard,paper,0.8818
+Cardboard/Cardboard_257.jpg,cardboard,paper,0.6107
+Cardboard/Cardboard_258.jpg,cardboard,paper,0.4198
+Cardboard/Cardboard_259.jpg,cardboard,paper,0.7241
+Cardboard/Cardboard_26.jpg,cardboard,paper,0.3738
+Cardboard/Cardboard_260.jpg,cardboard,paper,0.7497
+Cardboard/Cardboard_261.jpg,cardboard,paper,0.9161
+Cardboard/Cardboard_262.jpg,cardboard,trash,0.6491
+Cardboard/Cardboard_263.jpg,cardboard,paper,0.7097
+Cardboard/Cardboard_264.jpg,cardboard,metal,0.4909
+Cardboard/Cardboard_265.jpg,cardboard,paper,0.8255
+Cardboard/Cardboard_266.jpg,cardboard,paper,0.59
+Cardboard/Cardboard_267.jpg,cardboard,plastic,0.2881
+Cardboard/Cardboard_268.jpg,cardboard,paper,0.699
+Cardboard/Cardboard_269.jpg,cardboard,trash,0.5629
+Cardboard/Cardboard_27.jpg,cardboard,cardboard,0.9075
+Cardboard/Cardboard_270.jpg,cardboard,paper,0.4706
+Cardboard/Cardboard_271.jpg,cardboard,cardboard,0.4632
+Cardboard/Cardboard_272.jpg,cardboard,metal,0.3312
+Cardboard/Cardboard_273.jpg,cardboard,paper,0.3294
+Cardboard/Cardboard_274.jpg,cardboard,trash,0.4228
+Cardboard/Cardboard_275.jpg,cardboard,paper,0.4854
+Cardboard/Cardboard_276.jpg,cardboard,paper,0.3815
+Cardboard/Cardboard_277.jpg,cardboard,metal,0.8415
+Cardboard/Cardboard_278.jpg,cardboard,trash,0.715
+Cardboard/Cardboard_279.jpg,cardboard,cardboard,0.9053
+Cardboard/Cardboard_28.jpg,cardboard,trash,0.5844
+Cardboard/Cardboard_280.jpg,cardboard,paper,0.4904
+Cardboard/Cardboard_281.jpg,cardboard,plastic,0.3311
+Cardboard/Cardboard_282.jpg,cardboard,trash,0.6791
+Cardboard/Cardboard_283.jpg,cardboard,trash,0.8116
+Cardboard/Cardboard_284.jpg,cardboard,trash,0.7834
+Cardboard/Cardboard_285.jpg,cardboard,paper,0.5684
+Cardboard/Cardboard_286.jpg,cardboard,trash,0.5834
+Cardboard/Cardboard_287.jpg,cardboard,cardboard,0.7805
+Cardboard/Cardboard_288.jpg,cardboard,plastic,0.4664
+Cardboard/Cardboard_289.jpg,cardboard,cardboard,0.7921
+Cardboard/Cardboard_29.jpg,cardboard,paper,0.5692
+Cardboard/Cardboard_290.jpg,cardboard,paper,0.5134
+Cardboard/Cardboard_291.jpg,cardboard,plastic,0.26
+Cardboard/Cardboard_292.jpg,cardboard,trash,0.6503
+Cardboard/Cardboard_293.jpg,cardboard,trash,0.703
+Cardboard/Cardboard_294.jpg,cardboard,trash,0.4787
+Cardboard/Cardboard_295.jpg,cardboard,cardboard,0.4371
+Cardboard/Cardboard_296.jpg,cardboard,paper,0.5331
+Cardboard/Cardboard_297.jpg,cardboard,paper,0.7324
+Cardboard/Cardboard_298.jpg,cardboard,paper,0.7644
+Cardboard/Cardboard_299.jpg,cardboard,paper,0.8671
+Cardboard/Cardboard_3.jpg,cardboard,paper,0.8105
+Cardboard/Cardboard_30.jpg,cardboard,metal,0.7952
+Cardboard/Cardboard_300.jpg,cardboard,cardboard,0.7891
+Cardboard/Cardboard_301.jpg,cardboard,paper,0.8766
+Cardboard/Cardboard_302.jpg,cardboard,paper,0.5779
+Cardboard/Cardboard_303.jpg,cardboard,paper,0.6297
+Cardboard/Cardboard_304.jpg,cardboard,paper,0.8518
+Cardboard/Cardboard_305.jpg,cardboard,paper,0.5982
+Cardboard/Cardboard_306.jpg,cardboard,paper,0.4121
+Cardboard/Cardboard_307.jpg,cardboard,paper,0.8435
+Cardboard/Cardboard_308.jpg,cardboard,paper,0.8989
+Cardboard/Cardboard_309.jpg,cardboard,trash,0.4043
+Cardboard/Cardboard_31.jpg,cardboard,paper,0.6959
+Cardboard/Cardboard_310.jpg,cardboard,paper,0.7023
+Cardboard/Cardboard_311.jpg,cardboard,paper,0.8215
+Cardboard/Cardboard_312.jpg,cardboard,cardboard,0.9008
+Cardboard/Cardboard_313.jpg,cardboard,paper,0.8978
+Cardboard/Cardboard_314.jpg,cardboard,paper,0.7384
+Cardboard/Cardboard_315.jpg,cardboard,trash,0.9299
+Cardboard/Cardboard_316.jpg,cardboard,cardboard,0.7716
+Cardboard/Cardboard_317.jpg,cardboard,cardboard,0.6344
+Cardboard/Cardboard_318.jpg,cardboard,cardboard,0.5482
+Cardboard/Cardboard_319.jpg,cardboard,cardboard,0.7309
+Cardboard/Cardboard_32.jpg,cardboard,paper,0.7847
+Cardboard/Cardboard_320.jpg,cardboard,trash,0.4199
+Cardboard/Cardboard_321.jpg,cardboard,trash,0.8694
+Cardboard/Cardboard_322.jpg,cardboard,trash,0.4201
+Cardboard/Cardboard_323.jpg,cardboard,paper,0.8721
+Cardboard/Cardboard_324.jpg,cardboard,trash,0.5004
+Cardboard/Cardboard_325.jpg,cardboard,cardboard,0.5146
+Cardboard/Cardboard_326.jpg,cardboard,cardboard,0.3561
+Cardboard/Cardboard_327.jpg,cardboard,paper,0.5968
+Cardboard/Cardboard_328.jpg,cardboard,paper,0.415
+Cardboard/Cardboard_329.jpg,cardboard,trash,0.3925
+Cardboard/Cardboard_33.jpg,cardboard,trash,0.5778
+Cardboard/Cardboard_330.jpg,cardboard,trash,0.6381
+Cardboard/Cardboard_331.jpg,cardboard,paper,0.8356
+Cardboard/Cardboard_332.jpg,cardboard,cardboard,0.4707
+Cardboard/Cardboard_333.jpg,cardboard,cardboard,0.4614
+Cardboard/Cardboard_334.jpg,cardboard,cardboard,0.9082
+Cardboard/Cardboard_335.jpg,cardboard,cardboard,0.5549
+Cardboard/Cardboard_336.jpg,cardboard,trash,0.3562
+Cardboard/Cardboard_337.jpg,cardboard,trash,0.7181
+Cardboard/Cardboard_338.jpg,cardboard,trash,0.5811
+Cardboard/Cardboard_339.jpg,cardboard,metal,0.4819
+Cardboard/Cardboard_34.jpg,cardboard,trash,0.7666
+Cardboard/Cardboard_340.jpg,cardboard,cardboard,0.6674
+Cardboard/Cardboard_341.jpg,cardboard,paper,0.3728
+Cardboard/Cardboard_342.jpg,cardboard,cardboard,0.7842
+Cardboard/Cardboard_343.jpg,cardboard,paper,0.7362
+Cardboard/Cardboard_344.jpg,cardboard,cardboard,0.2943
+Cardboard/Cardboard_345.jpg,cardboard,paper,0.6997
+Cardboard/Cardboard_346.jpg,cardboard,cardboard,0.7735
+Cardboard/Cardboard_347.jpg,cardboard,paper,0.5208
+Cardboard/Cardboard_348.jpg,cardboard,plastic,0.2885
+Cardboard/Cardboard_349.jpg,cardboard,trash,0.4241
+Cardboard/Cardboard_35.jpg,cardboard,metal,0.4701
+Cardboard/Cardboard_350.jpg,cardboard,trash,0.9476
+Cardboard/Cardboard_351.jpg,cardboard,trash,0.8228
+Cardboard/Cardboard_352.jpg,cardboard,trash,0.8929
+Cardboard/Cardboard_353.jpg,cardboard,cardboard,0.79
+Cardboard/Cardboard_354.jpg,cardboard,trash,0.6563
+Cardboard/Cardboard_355.jpg,cardboard,paper,0.4819
+Cardboard/Cardboard_356.jpg,cardboard,metal,0.4169
+Cardboard/Cardboard_357.jpg,cardboard,plastic,0.3884
+Cardboard/Cardboard_358.jpg,cardboard,trash,0.4278
+Cardboard/Cardboard_359.jpg,cardboard,glass,0.8043
+Cardboard/Cardboard_36.jpg,cardboard,trash,0.3746
+Cardboard/Cardboard_360.jpg,cardboard,cardboard,0.496
+Cardboard/Cardboard_361.jpg,cardboard,paper,0.831
+Cardboard/Cardboard_362.jpg,cardboard,trash,0.8648
+Cardboard/Cardboard_363.jpg,cardboard,cardboard,0.4323
+Cardboard/Cardboard_364.jpg,cardboard,trash,0.6241
+Cardboard/Cardboard_365.jpg,cardboard,trash,0.46
+Cardboard/Cardboard_366.jpg,cardboard,paper,0.8526
+Cardboard/Cardboard_367.jpg,cardboard,paper,0.933
+Cardboard/Cardboard_368.jpg,cardboard,cardboard,0.4421
+Cardboard/Cardboard_369.jpg,cardboard,paper,0.698
+Cardboard/Cardboard_37.jpg,cardboard,metal,0.8908
+Cardboard/Cardboard_370.jpg,cardboard,paper,0.7491
+Cardboard/Cardboard_371.jpg,cardboard,trash,0.5208
+Cardboard/Cardboard_372.jpg,cardboard,paper,0.915
+Cardboard/Cardboard_373.jpg,cardboard,cardboard,0.3623
+Cardboard/Cardboard_374.jpg,cardboard,trash,0.3291
+Cardboard/Cardboard_375.jpg,cardboard,paper,0.5549
+Cardboard/Cardboard_376.jpg,cardboard,trash,0.6964
+Cardboard/Cardboard_377.jpg,cardboard,cardboard,0.6425
+Cardboard/Cardboard_378.jpg,cardboard,paper,0.967
+Cardboard/Cardboard_379.jpg,cardboard,cardboard,0.921
+Cardboard/Cardboard_38.jpg,cardboard,cardboard,0.381
+Cardboard/Cardboard_380.jpg,cardboard,trash,0.5417
+Cardboard/Cardboard_381.jpg,cardboard,metal,0.5099
+Cardboard/Cardboard_382.jpg,cardboard,trash,0.7634
+Cardboard/Cardboard_383.jpg,cardboard,trash,0.6841
+Cardboard/Cardboard_384.jpg,cardboard,trash,0.4863
+Cardboard/Cardboard_385.jpg,cardboard,trash,0.7183
+Cardboard/Cardboard_386.jpg,cardboard,paper,0.7912
+Cardboard/Cardboard_387.jpg,cardboard,paper,0.516
+Cardboard/Cardboard_388.jpg,cardboard,paper,0.8112
+Cardboard/Cardboard_389.jpg,cardboard,trash,0.7287
+Cardboard/Cardboard_39.jpg,cardboard,cardboard,0.7187
+Cardboard/Cardboard_390.jpg,cardboard,cardboard,0.4641
+Cardboard/Cardboard_391.jpg,cardboard,trash,0.3777
+Cardboard/Cardboard_392.jpg,cardboard,cardboard,0.5066
+Cardboard/Cardboard_393.jpg,cardboard,paper,0.6391
+Cardboard/Cardboard_394.jpg,cardboard,paper,0.6358
+Cardboard/Cardboard_395.jpg,cardboard,paper,0.8159
+Cardboard/Cardboard_396.jpg,cardboard,cardboard,0.6421
+Cardboard/Cardboard_397.jpg,cardboard,cardboard,0.9338
+Cardboard/Cardboard_398.jpg,cardboard,cardboard,0.3725
+Cardboard/Cardboard_399.jpg,cardboard,metal,0.4817
+Cardboard/Cardboard_4.jpg,cardboard,cardboard,0.8839
+Cardboard/Cardboard_40.jpg,cardboard,cardboard,0.8522
+Cardboard/Cardboard_400.jpg,cardboard,paper,0.4403
+Cardboard/Cardboard_401.jpg,cardboard,paper,0.5453
+Cardboard/Cardboard_402.jpg,cardboard,paper,0.4372
+Cardboard/Cardboard_403.jpg,cardboard,paper,0.641
+Cardboard/Cardboard_404.jpg,cardboard,cardboard,0.9197
+Cardboard/Cardboard_405.jpg,cardboard,cardboard,0.9
+Cardboard/Cardboard_406.jpg,cardboard,cardboard,0.9421
+Cardboard/Cardboard_407.jpg,cardboard,cardboard,0.9331
+Cardboard/Cardboard_408.jpg,cardboard,paper,0.6675
+Cardboard/Cardboard_409.jpg,cardboard,cardboard,0.8152
+Cardboard/Cardboard_41.jpg,cardboard,cardboard,0.9053
+Cardboard/Cardboard_410.jpg,cardboard,cardboard,0.4309
+Cardboard/Cardboard_411.jpg,cardboard,cardboard,0.503
+Cardboard/Cardboard_412.jpg,cardboard,paper,0.4373
+Cardboard/Cardboard_413.jpg,cardboard,cardboard,0.4581
+Cardboard/Cardboard_414.jpg,cardboard,trash,0.3936
+Cardboard/Cardboard_415.jpg,cardboard,cardboard,0.9274
+Cardboard/Cardboard_416.jpg,cardboard,cardboard,0.8894
+Cardboard/Cardboard_417.jpg,cardboard,paper,0.5987
+Cardboard/Cardboard_418.jpg,cardboard,paper,0.4925
+Cardboard/Cardboard_419.jpg,cardboard,paper,0.5822
+Cardboard/Cardboard_42.jpg,cardboard,cardboard,0.879
+Cardboard/Cardboard_420.jpg,cardboard,cardboard,0.7927
+Cardboard/Cardboard_421.jpg,cardboard,paper,0.6568
+Cardboard/Cardboard_422.jpg,cardboard,cardboard,0.8911
+Cardboard/Cardboard_423.jpg,cardboard,cardboard,0.9179
+Cardboard/Cardboard_424.jpg,cardboard,plastic,0.5054
+Cardboard/Cardboard_425.jpg,cardboard,trash,0.9327
+Cardboard/Cardboard_426.jpg,cardboard,paper,0.5215
+Cardboard/Cardboard_427.jpg,cardboard,metal,0.4966
+Cardboard/Cardboard_428.jpg,cardboard,cardboard,0.5982
+Cardboard/Cardboard_429.jpg,cardboard,cardboard,0.5067
+Cardboard/Cardboard_43.jpg,cardboard,cardboard,0.9256
+Cardboard/Cardboard_430.jpg,cardboard,trash,0.8456
+Cardboard/Cardboard_431.jpg,cardboard,trash,0.6005
+Cardboard/Cardboard_432.jpg,cardboard,trash,0.7208
+Cardboard/Cardboard_433.jpg,cardboard,paper,0.537
+Cardboard/Cardboard_434.jpg,cardboard,paper,0.7564
+Cardboard/Cardboard_435.jpg,cardboard,cardboard,0.4725
+Cardboard/Cardboard_436.jpg,cardboard,paper,0.7372
+Cardboard/Cardboard_437.jpg,cardboard,cardboard,0.8778
+Cardboard/Cardboard_438.jpg,cardboard,cardboard,0.9187
+Cardboard/Cardboard_439.jpg,cardboard,cardboard,0.626
+Cardboard/Cardboard_44.jpg,cardboard,cardboard,0.8039
+Cardboard/Cardboard_440.jpg,cardboard,metal,0.7534
+Cardboard/Cardboard_441.jpg,cardboard,cardboard,0.92
+Cardboard/Cardboard_442.jpg,cardboard,cardboard,0.4059
+Cardboard/Cardboard_443.jpg,cardboard,cardboard,0.9306
+Cardboard/Cardboard_444.jpg,cardboard,cardboard,0.9093
+Cardboard/Cardboard_445.jpg,cardboard,cardboard,0.9165
+Cardboard/Cardboard_446.jpg,cardboard,cardboard,0.8938
+Cardboard/Cardboard_447.jpg,cardboard,cardboard,0.9382
+Cardboard/Cardboard_448.jpg,cardboard,cardboard,0.9162
+Cardboard/Cardboard_449.jpg,cardboard,paper,0.4296
+Cardboard/Cardboard_45.jpg,cardboard,cardboard,0.457
+Cardboard/Cardboard_450.jpg,cardboard,cardboard,0.8694
+Cardboard/Cardboard_451.jpg,cardboard,paper,0.5064
+Cardboard/Cardboard_452.jpg,cardboard,cardboard,0.8596
+Cardboard/Cardboard_453.jpg,cardboard,cardboard,0.9234
+Cardboard/Cardboard_454.jpg,cardboard,cardboard,0.89
+Cardboard/Cardboard_455.jpg,cardboard,cardboard,0.901
+Cardboard/Cardboard_456.jpg,cardboard,cardboard,0.9409
+Cardboard/Cardboard_457.jpg,cardboard,cardboard,0.8926
+Cardboard/Cardboard_458.jpg,cardboard,cardboard,0.91
+Cardboard/Cardboard_459.jpg,cardboard,cardboard,0.9217
+Cardboard/Cardboard_46.jpg,cardboard,metal,0.4851
+Cardboard/Cardboard_460.jpg,cardboard,cardboard,0.8731
+Cardboard/Cardboard_461.jpg,cardboard,cardboard,0.5294
+Cardboard/Cardboard_47.jpg,cardboard,cardboard,0.9094
+Cardboard/Cardboard_48.jpg,cardboard,cardboard,0.7517
+Cardboard/Cardboard_49.jpg,cardboard,cardboard,0.9114
+Cardboard/Cardboard_5.jpg,cardboard,cardboard,0.8921
+Cardboard/Cardboard_50.jpg,cardboard,cardboard,0.6901
+Cardboard/Cardboard_51.jpg,cardboard,cardboard,0.8331
+Cardboard/Cardboard_52.jpg,cardboard,cardboard,0.8942
+Cardboard/Cardboard_53.jpg,cardboard,cardboard,0.4655
+Cardboard/Cardboard_54.jpg,cardboard,metal,0.351
+Cardboard/Cardboard_55.jpg,cardboard,cardboard,0.8735
+Cardboard/Cardboard_56.jpg,cardboard,cardboard,0.4786
+Cardboard/Cardboard_57.jpg,cardboard,paper,0.5792
+Cardboard/Cardboard_58.jpg,cardboard,paper,0.9093
+Cardboard/Cardboard_59.jpg,cardboard,cardboard,0.7487
+Cardboard/Cardboard_6.jpg,cardboard,cardboard,0.887
+Cardboard/Cardboard_60.jpg,cardboard,paper,0.8445
+Cardboard/Cardboard_61.jpg,cardboard,paper,0.4934
+Cardboard/Cardboard_62.jpg,cardboard,paper,0.9371
+Cardboard/Cardboard_63.jpg,cardboard,paper,0.8763
+Cardboard/Cardboard_64.jpg,cardboard,plastic,0.342
+Cardboard/Cardboard_65.jpg,cardboard,cardboard,0.9143
+Cardboard/Cardboard_66.jpg,cardboard,cardboard,0.8784
+Cardboard/Cardboard_67.jpg,cardboard,paper,0.7696
+Cardboard/Cardboard_68.jpg,cardboard,cardboard,0.929
+Cardboard/Cardboard_69.jpg,cardboard,trash,0.9149
+Cardboard/Cardboard_7.jpg,cardboard,cardboard,0.9208
+Cardboard/Cardboard_70.jpg,cardboard,trash,0.5951
+Cardboard/Cardboard_71.jpg,cardboard,cardboard,0.3733
+Cardboard/Cardboard_72.jpg,cardboard,trash,0.4936
+Cardboard/Cardboard_73.jpg,cardboard,trash,0.6703
+Cardboard/Cardboard_74.jpg,cardboard,trash,0.4881
+Cardboard/Cardboard_75.jpg,cardboard,trash,0.4532
+Cardboard/Cardboard_76.jpg,cardboard,paper,0.2781
+Cardboard/Cardboard_77.jpg,cardboard,trash,0.441
+Cardboard/Cardboard_78.jpg,cardboard,trash,0.4352
+Cardboard/Cardboard_79.jpg,cardboard,cardboard,0.9107
+Cardboard/Cardboard_8.jpg,cardboard,cardboard,0.8617
+Cardboard/Cardboard_80.jpg,cardboard,cardboard,0.6331
+Cardboard/Cardboard_81.jpg,cardboard,metal,0.7186
+Cardboard/Cardboard_82.jpg,cardboard,trash,0.8059
+Cardboard/Cardboard_83.jpg,cardboard,paper,0.425
+Cardboard/Cardboard_84.jpg,cardboard,cardboard,0.6477
+Cardboard/Cardboard_85.jpg,cardboard,cardboard,0.4374
+Cardboard/Cardboard_86.jpg,cardboard,cardboard,0.8624
+Cardboard/Cardboard_87.jpg,cardboard,cardboard,0.8326
+Cardboard/Cardboard_88.jpg,cardboard,trash,0.6615
+Cardboard/Cardboard_89.jpg,cardboard,trash,0.6048
+Cardboard/Cardboard_9.jpg,cardboard,cardboard,0.9238
+Cardboard/Cardboard_90.jpg,cardboard,cardboard,0.829
+Cardboard/Cardboard_91.jpg,cardboard,paper,0.8246
+Cardboard/Cardboard_92.jpg,cardboard,paper,0.7236
+Cardboard/Cardboard_93.jpg,cardboard,cardboard,0.8573
+Cardboard/Cardboard_94.jpg,cardboard,paper,0.8779
+Cardboard/Cardboard_95.jpg,cardboard,paper,0.7386
+Cardboard/Cardboard_96.jpg,cardboard,paper,0.8027
+Cardboard/Cardboard_97.jpg,cardboard,paper,0.8694
+Cardboard/Cardboard_98.jpg,cardboard,paper,0.8885
+Cardboard/Cardboard_99.jpg,cardboard,paper,0.8863
+Glass/Glass_1.jpg,glass,glass,0.9379
+Glass/Glass_10.jpg,glass,plastic,0.2292
+Glass/Glass_100.jpg,glass,plastic,0.5221
+Glass/Glass_101.jpg,glass,glass,0.932
+Glass/Glass_102.jpg,glass,plastic,0.6195
+Glass/Glass_103.jpg,glass,metal,0.4035
+Glass/Glass_104.jpg,glass,glass,0.756
+Glass/Glass_105.jpg,glass,paper,0.4899
+Glass/Glass_106.jpg,glass,plastic,0.3523
+Glass/Glass_107.jpg,glass,paper,0.489
+Glass/Glass_108.jpg,glass,plastic,0.6998
+Glass/Glass_109.jpg,glass,glass,0.6927
+Glass/Glass_11.jpg,glass,glass,0.669
+Glass/Glass_110.jpg,glass,glass,0.6451
+Glass/Glass_111.jpg,glass,paper,0.8385
+Glass/Glass_112.jpg,glass,glass,0.9238
+Glass/Glass_113.jpg,glass,glass,0.4818
+Glass/Glass_114.jpg,glass,plastic,0.3804
+Glass/Glass_115.jpg,glass,plastic,0.5211
+Glass/Glass_116.jpg,glass,metal,0.6298
+Glass/Glass_117.jpg,glass,trash,0.4621
+Glass/Glass_118.jpg,glass,plastic,0.4605
+Glass/Glass_119.jpg,glass,paper,0.2441
+Glass/Glass_12.jpg,glass,metal,0.5635
+Glass/Glass_120.jpg,glass,plastic,0.5281
+Glass/Glass_121.jpg,glass,trash,0.6065
+Glass/Glass_122.jpg,glass,metal,0.5353
+Glass/Glass_123.jpg,glass,plastic,0.6998
+Glass/Glass_124.jpg,glass,glass,0.9003
+Glass/Glass_125.jpg,glass,plastic,0.7778
+Glass/Glass_126.jpg,glass,plastic,0.632
+Glass/Glass_127.jpg,glass,glass,0.5377
+Glass/Glass_128.jpg,glass,glass,0.9408
+Glass/Glass_129.jpg,glass,glass,0.8504
+Glass/Glass_13.jpg,glass,glass,0.9253
+Glass/Glass_130.jpg,glass,metal,0.4123
+Glass/Glass_131.jpg,glass,glass,0.9374
+Glass/Glass_132.jpg,glass,glass,0.9256
+Glass/Glass_133.jpg,glass,glass,0.5004
+Glass/Glass_134.jpg,glass,glass,0.8324
+Glass/Glass_135.jpg,glass,glass,0.8563
+Glass/Glass_136.jpg,glass,glass,0.8822
+Glass/Glass_137.jpg,glass,plastic,0.9157
+Glass/Glass_138.jpg,glass,glass,0.4864
+Glass/Glass_139.jpg,glass,plastic,0.5055
+Glass/Glass_14.jpg,glass,plastic,0.4143
+Glass/Glass_140.jpg,glass,glass,0.7088
+Glass/Glass_141.jpg,glass,glass,0.8293
+Glass/Glass_142.jpg,glass,paper,0.5415
+Glass/Glass_143.jpg,glass,plastic,0.8242
+Glass/Glass_144.jpg,glass,plastic,0.6845
+Glass/Glass_145.jpg,glass,plastic,0.8214
+Glass/Glass_146.jpg,glass,plastic,0.5378
+Glass/Glass_147.jpg,glass,paper,0.6956
+Glass/Glass_148.jpg,glass,glass,0.3905
+Glass/Glass_149.jpg,glass,glass,0.7
+Glass/Glass_15.jpg,glass,glass,0.8971
+Glass/Glass_150.jpg,glass,plastic,0.8579
+Glass/Glass_151.jpg,glass,plastic,0.549
+Glass/Glass_152.jpg,glass,glass,0.5798
+Glass/Glass_153.jpg,glass,glass,0.437
+Glass/Glass_154.jpg,glass,glass,0.5246
+Glass/Glass_155.jpg,glass,plastic,0.8964
+Glass/Glass_156.jpg,glass,glass,0.6466
+Glass/Glass_157.jpg,glass,plastic,0.3239
+Glass/Glass_158.jpg,glass,glass,0.3983
+Glass/Glass_159.jpg,glass,paper,0.7741
+Glass/Glass_16.jpg,glass,paper,0.6638
+Glass/Glass_160.jpg,glass,paper,0.7439
+Glass/Glass_161.jpg,glass,plastic,0.8913
+Glass/Glass_162.jpg,glass,glass,0.5597
+Glass/Glass_163.jpg,glass,plastic,0.8749
+Glass/Glass_164.jpg,glass,plastic,0.9516
+Glass/Glass_165.jpg,glass,paper,0.4587
+Glass/Glass_166.jpg,glass,paper,0.7729
+Glass/Glass_167.jpg,glass,paper,0.5078
+Glass/Glass_168.jpg,glass,plastic,0.4676
+Glass/Glass_169.jpg,glass,plastic,0.7005
+Glass/Glass_17.jpg,glass,paper,0.9266
+Glass/Glass_170.jpg,glass,plastic,0.4993
+Glass/Glass_171.jpg,glass,plastic,0.8391
+Glass/Glass_172.jpg,glass,plastic,0.7878
+Glass/Glass_173.jpg,glass,plastic,0.5946
+Glass/Glass_174.jpg,glass,plastic,0.9035
+Glass/Glass_175.jpg,glass,metal,0.5437
+Glass/Glass_176.jpg,glass,plastic,0.7614
+Glass/Glass_177.jpg,glass,plastic,0.5556
+Glass/Glass_178.jpg,glass,paper,0.621
+Glass/Glass_179.jpg,glass,plastic,0.5444
+Glass/Glass_18.jpg,glass,paper,0.9389
+Glass/Glass_180.jpg,glass,metal,0.6345
+Glass/Glass_181.jpg,glass,glass,0.8323
+Glass/Glass_182.jpg,glass,metal,0.6601
+Glass/Glass_183.jpg,glass,metal,0.7325
+Glass/Glass_184.jpg,glass,glass,0.8086
+Glass/Glass_185.jpg,glass,glass,0.4932
+Glass/Glass_186.jpg,glass,glass,0.6048
+Glass/Glass_187.jpg,glass,plastic,0.6225
+Glass/Glass_188.jpg,glass,glass,0.4703
+Glass/Glass_189.jpg,glass,plastic,0.51
+Glass/Glass_19.jpg,glass,paper,0.875
+Glass/Glass_190.jpg,glass,glass,0.9222
+Glass/Glass_191.jpg,glass,plastic,0.4771
+Glass/Glass_192.jpg,glass,plastic,0.5612
+Glass/Glass_193.jpg,glass,plastic,0.5496
+Glass/Glass_194.jpg,glass,glass,0.4606
+Glass/Glass_195.jpg,glass,paper,0.3759
+Glass/Glass_196.jpg,glass,plastic,0.8277
+Glass/Glass_197.jpg,glass,glass,0.4981
+Glass/Glass_198.jpg,glass,paper,0.7367
+Glass/Glass_199.jpg,glass,glass,0.3987
+Glass/Glass_2.jpg,glass,glass,0.7233
+Glass/Glass_20.jpg,glass,paper,0.9268
+Glass/Glass_200.jpg,glass,paper,0.6675
+Glass/Glass_201.jpg,glass,glass,0.9055
+Glass/Glass_202.jpg,glass,paper,0.5257
+Glass/Glass_203.jpg,glass,glass,0.4011
+Glass/Glass_204.jpg,glass,glass,0.5013
+Glass/Glass_205.jpg,glass,plastic,0.713
+Glass/Glass_206.jpg,glass,trash,0.4047
+Glass/Glass_207.jpg,glass,paper,0.8194
+Glass/Glass_208.jpg,glass,glass,0.3525
+Glass/Glass_209.jpg,glass,paper,0.7447
+Glass/Glass_21.jpg,glass,paper,0.9218
+Glass/Glass_210.jpg,glass,paper,0.6781
+Glass/Glass_211.jpg,glass,plastic,0.4323
+Glass/Glass_212.jpg,glass,plastic,0.6938
+Glass/Glass_213.jpg,glass,glass,0.4437
+Glass/Glass_214.jpg,glass,plastic,0.4556
+Glass/Glass_215.jpg,glass,plastic,0.8587
+Glass/Glass_216.jpg,glass,plastic,0.6122
+Glass/Glass_217.jpg,glass,plastic,0.3917
+Glass/Glass_218.jpg,glass,paper,0.5795
+Glass/Glass_219.jpg,glass,paper,0.4377
+Glass/Glass_22.jpg,glass,trash,0.3658
+Glass/Glass_220.jpg,glass,paper,0.7437
+Glass/Glass_221.jpg,glass,glass,0.3385
+Glass/Glass_222.jpg,glass,paper,0.9217
+Glass/Glass_223.jpg,glass,glass,0.9075
+Glass/Glass_224.jpg,glass,glass,0.9107
+Glass/Glass_225.jpg,glass,paper,0.904
+Glass/Glass_226.jpg,glass,paper,0.9194
+Glass/Glass_227.jpg,glass,paper,0.4872
+Glass/Glass_228.jpg,glass,paper,0.8303
+Glass/Glass_229.jpg,glass,paper,0.7022
+Glass/Glass_23.jpg,glass,paper,0.9567
+Glass/Glass_230.jpg,glass,paper,0.3453
+Glass/Glass_231.jpg,glass,paper,0.5247
+Glass/Glass_232.jpg,glass,paper,0.3855
+Glass/Glass_233.jpg,glass,paper,0.5656
+Glass/Glass_234.jpg,glass,plastic,0.6888
+Glass/Glass_235.jpg,glass,glass,0.4532
+Glass/Glass_236.jpg,glass,plastic,0.8814
+Glass/Glass_237.jpg,glass,plastic,0.6761
+Glass/Glass_238.jpg,glass,plastic,0.6049
+Glass/Glass_239.jpg,glass,plastic,0.9008
+Glass/Glass_24.jpg,glass,glass,0.6941
+Glass/Glass_240.jpg,glass,plastic,0.9095
+Glass/Glass_241.jpg,glass,plastic,0.9334
+Glass/Glass_242.jpg,glass,plastic,0.6489
+Glass/Glass_243.jpg,glass,plastic,0.9189
+Glass/Glass_244.jpg,glass,paper,0.7416
+Glass/Glass_245.jpg,glass,plastic,0.5645
+Glass/Glass_246.jpg,glass,glass,0.9105
+Glass/Glass_247.jpg,glass,plastic,0.8589
+Glass/Glass_248.jpg,glass,plastic,0.3977
+Glass/Glass_249.jpg,glass,metal,0.4199
+Glass/Glass_25.jpg,glass,paper,0.9554
+Glass/Glass_250.jpg,glass,glass,0.635
+Glass/Glass_251.jpg,glass,plastic,0.5845
+Glass/Glass_252.jpg,glass,plastic,0.4083
+Glass/Glass_253.jpg,glass,plastic,0.5065
+Glass/Glass_254.jpg,glass,plastic,0.4855
+Glass/Glass_255.jpg,glass,plastic,0.6986
+Glass/Glass_256.jpg,glass,glass,0.5992
+Glass/Glass_257.jpg,glass,glass,0.8875
+Glass/Glass_258.jpg,glass,paper,0.8095
+Glass/Glass_259.jpg,glass,paper,0.5935
+Glass/Glass_26.jpg,glass,paper,0.9203
+Glass/Glass_260.jpg,glass,paper,0.6598
+Glass/Glass_261.jpg,glass,paper,0.431
+Glass/Glass_262.jpg,glass,paper,0.7595
+Glass/Glass_263.jpg,glass,plastic,0.5062
+Glass/Glass_264.jpg,glass,plastic,0.9106
+Glass/Glass_265.jpg,glass,plastic,0.9419
+Glass/Glass_266.jpg,glass,plastic,0.8551
+Glass/Glass_267.jpg,glass,plastic,0.9658
+Glass/Glass_268.jpg,glass,glass,0.9352
+Glass/Glass_269.jpg,glass,plastic,0.6855
+Glass/Glass_27.jpg,glass,metal,0.4329
+Glass/Glass_270.jpg,glass,paper,0.3574
+Glass/Glass_271.jpg,glass,plastic,0.778
+Glass/Glass_272.jpg,glass,plastic,0.4899
+Glass/Glass_273.jpg,glass,plastic,0.8032
+Glass/Glass_274.jpg,glass,glass,0.296
+Glass/Glass_275.jpg,glass,plastic,0.4654
+Glass/Glass_276.jpg,glass,plastic,0.6595
+Glass/Glass_277.jpg,glass,plastic,0.516
+Glass/Glass_278.jpg,glass,plastic,0.8665
+Glass/Glass_279.jpg,glass,glass,0.8297
+Glass/Glass_28.jpg,glass,glass,0.924
+Glass/Glass_280.jpg,glass,plastic,0.7256
+Glass/Glass_281.jpg,glass,plastic,0.589
+Glass/Glass_282.jpg,glass,plastic,0.4859
+Glass/Glass_283.jpg,glass,plastic,0.7275
+Glass/Glass_284.jpg,glass,plastic,0.5403
+Glass/Glass_285.jpg,glass,paper,0.5805
+Glass/Glass_286.jpg,glass,paper,0.5953
+Glass/Glass_287.jpg,glass,trash,0.3808
+Glass/Glass_288.jpg,glass,glass,0.6044
+Glass/Glass_289.jpg,glass,plastic,0.7172
+Glass/Glass_29.jpg,glass,glass,0.918
+Glass/Glass_290.jpg,glass,glass,0.9798
+Glass/Glass_291.jpg,glass,plastic,0.7704
+Glass/Glass_292.jpg,glass,plastic,0.7504
+Glass/Glass_293.jpg,glass,glass,0.516
+Glass/Glass_294.jpg,glass,plastic,0.6324
+Glass/Glass_295.jpg,glass,plastic,0.8194
+Glass/Glass_296.jpg,glass,plastic,0.6449
+Glass/Glass_297.jpg,glass,plastic,0.7475
+Glass/Glass_298.jpg,glass,plastic,0.3305
+Glass/Glass_299.jpg,glass,paper,0.419
+Glass/Glass_3.jpg,glass,glass,0.9491
+Glass/Glass_30.jpg,glass,glass,0.8755
+Glass/Glass_300.jpg,glass,paper,0.4352
+Glass/Glass_301.jpg,glass,glass,0.868
+Glass/Glass_302.jpg,glass,plastic,0.3914
+Glass/Glass_303.jpg,glass,paper,0.3278
+Glass/Glass_304.jpg,glass,plastic,0.4642
+Glass/Glass_305.jpg,glass,plastic,0.789
+Glass/Glass_306.jpg,glass,plastic,0.562
+Glass/Glass_307.jpg,glass,trash,0.4907
+Glass/Glass_308.jpg,glass,paper,0.8394
+Glass/Glass_309.jpg,glass,trash,0.6306
+Glass/Glass_31.jpg,glass,glass,0.9535
+Glass/Glass_310.jpg,glass,glass,0.4686
+Glass/Glass_311.jpg,glass,plastic,0.6245
+Glass/Glass_312.jpg,glass,glass,0.934
+Glass/Glass_313.jpg,glass,plastic,0.6565
+Glass/Glass_314.jpg,glass,plastic,0.3451
+Glass/Glass_315.jpg,glass,paper,0.8566
+Glass/Glass_316.jpg,glass,plastic,0.5934
+Glass/Glass_317.jpg,glass,paper,0.5766
+Glass/Glass_318.jpg,glass,trash,0.666
+Glass/Glass_319.jpg,glass,paper,0.366
+Glass/Glass_32.jpg,glass,glass,0.9348
+Glass/Glass_320.jpg,glass,paper,0.4295
+Glass/Glass_321.jpg,glass,trash,0.3359
+Glass/Glass_322.jpg,glass,paper,0.6743
+Glass/Glass_323.jpg,glass,glass,0.8671
+Glass/Glass_324.jpg,glass,glass,0.49
+Glass/Glass_325.jpg,glass,plastic,0.3443
+Glass/Glass_326.jpg,glass,plastic,0.8037
+Glass/Glass_327.jpg,glass,trash,0.8921
+Glass/Glass_328.jpg,glass,plastic,0.7966
+Glass/Glass_329.jpg,glass,paper,0.7644
+Glass/Glass_33.jpg,glass,glass,0.8723
+Glass/Glass_330.jpg,glass,plastic,0.8401
+Glass/Glass_331.jpg,glass,paper,0.787
+Glass/Glass_332.jpg,glass,trash,0.716
+Glass/Glass_333.jpg,glass,plastic,0.8893
+Glass/Glass_334.jpg,glass,glass,0.9461
+Glass/Glass_335.jpg,glass,plastic,0.8337
+Glass/Glass_336.jpg,glass,plastic,0.9224
+Glass/Glass_337.jpg,glass,paper,0.4445
+Glass/Glass_338.jpg,glass,plastic,0.6671
+Glass/Glass_339.jpg,glass,trash,0.5611
+Glass/Glass_34.jpg,glass,plastic,0.6855
+Glass/Glass_340.jpg,glass,plastic,0.3348
+Glass/Glass_341.jpg,glass,plastic,0.6177
+Glass/Glass_342.jpg,glass,paper,0.5644
+Glass/Glass_343.jpg,glass,glass,0.8627
+Glass/Glass_344.jpg,glass,glass,0.8527
+Glass/Glass_345.jpg,glass,plastic,0.723
+Glass/Glass_346.jpg,glass,plastic,0.5675
+Glass/Glass_347.jpg,glass,glass,0.671
+Glass/Glass_348.jpg,glass,plastic,0.6645
+Glass/Glass_349.jpg,glass,glass,0.5327
+Glass/Glass_35.jpg,glass,glass,0.5738
+Glass/Glass_350.jpg,glass,glass,0.7901
+Glass/Glass_351.jpg,glass,glass,0.803
+Glass/Glass_352.jpg,glass,glass,0.8931
+Glass/Glass_353.jpg,glass,plastic,0.595
+Glass/Glass_354.jpg,glass,glass,0.739
+Glass/Glass_355.jpg,glass,glass,0.8422
+Glass/Glass_356.jpg,glass,plastic,0.4055
+Glass/Glass_357.jpg,glass,plastic,0.5501
+Glass/Glass_358.jpg,glass,paper,0.7486
+Glass/Glass_359.jpg,glass,metal,0.3931
+Glass/Glass_36.jpg,glass,plastic,0.3713
+Glass/Glass_360.jpg,glass,plastic,0.5316
+Glass/Glass_361.jpg,glass,metal,0.7334
+Glass/Glass_362.jpg,glass,plastic,0.5855
+Glass/Glass_363.jpg,glass,plastic,0.373
+Glass/Glass_364.jpg,glass,plastic,0.4984
+Glass/Glass_365.jpg,glass,glass,0.4215
+Glass/Glass_366.jpg,glass,glass,0.8674
+Glass/Glass_367.jpg,glass,metal,0.4849
+Glass/Glass_368.jpg,glass,glass,0.8763
+Glass/Glass_369.jpg,glass,metal,0.7071
+Glass/Glass_37.jpg,glass,plastic,0.4517
+Glass/Glass_370.jpg,glass,glass,0.9333
+Glass/Glass_371.jpg,glass,glass,0.9096
+Glass/Glass_372.jpg,glass,glass,0.937
+Glass/Glass_373.jpg,glass,glass,0.8706
+Glass/Glass_374.jpg,glass,glass,0.7931
+Glass/Glass_375.jpg,glass,plastic,0.6629
+Glass/Glass_376.jpg,glass,glass,0.7804
+Glass/Glass_377.jpg,glass,glass,0.9109
+Glass/Glass_378.jpg,glass,glass,0.9431
+Glass/Glass_379.jpg,glass,glass,0.4521
+Glass/Glass_38.jpg,glass,plastic,0.3914
+Glass/Glass_380.jpg,glass,glass,0.6614
+Glass/Glass_381.jpg,glass,glass,0.9477
+Glass/Glass_382.jpg,glass,metal,0.3846
+Glass/Glass_383.jpg,glass,glass,0.916
+Glass/Glass_384.jpg,glass,metal,0.5421
+Glass/Glass_385.jpg,glass,glass,0.7963
+Glass/Glass_386.jpg,glass,glass,0.6066
+Glass/Glass_387.jpg,glass,metal,0.3263
+Glass/Glass_388.jpg,glass,plastic,0.6949
+Glass/Glass_389.jpg,glass,glass,0.3317
+Glass/Glass_39.jpg,glass,metal,0.4848
+Glass/Glass_390.jpg,glass,metal,0.5023
+Glass/Glass_391.jpg,glass,glass,0.5079
+Glass/Glass_392.jpg,glass,glass,0.5171
+Glass/Glass_393.jpg,glass,metal,0.4409
+Glass/Glass_394.jpg,glass,metal,0.7169
+Glass/Glass_395.jpg,glass,glass,0.4671
+Glass/Glass_396.jpg,glass,paper,0.5482
+Glass/Glass_397.jpg,glass,glass,0.8615
+Glass/Glass_398.jpg,glass,metal,0.8787
+Glass/Glass_399.jpg,glass,glass,0.5027
+Glass/Glass_4.jpg,glass,glass,0.9279
+Glass/Glass_40.jpg,glass,glass,0.8622
+Glass/Glass_400.jpg,glass,metal,0.4007
+Glass/Glass_401.jpg,glass,glass,0.7856
+Glass/Glass_402.jpg,glass,metal,0.782
+Glass/Glass_403.jpg,glass,metal,0.7278
+Glass/Glass_404.jpg,glass,plastic,0.7374
+Glass/Glass_405.jpg,glass,trash,0.5673
+Glass/Glass_406.jpg,glass,glass,0.8432
+Glass/Glass_407.jpg,glass,glass,0.6044
+Glass/Glass_408.jpg,glass,glass,0.9052
+Glass/Glass_409.jpg,glass,glass,0.8061
+Glass/Glass_41.jpg,glass,glass,0.2893
+Glass/Glass_410.jpg,glass,glass,0.4038
+Glass/Glass_411.jpg,glass,plastic,0.5497
+Glass/Glass_412.jpg,glass,glass,0.8623
+Glass/Glass_413.jpg,glass,glass,0.3816
+Glass/Glass_414.jpg,glass,glass,0.9116
+Glass/Glass_415.jpg,glass,glass,0.8881
+Glass/Glass_416.jpg,glass,glass,0.8705
+Glass/Glass_417.jpg,glass,plastic,0.8453
+Glass/Glass_418.jpg,glass,plastic,0.506
+Glass/Glass_419.jpg,glass,metal,0.4308
+Glass/Glass_42.jpg,glass,glass,0.7609
+Glass/Glass_420.jpg,glass,glass,0.8771
+Glass/Glass_43.jpg,glass,plastic,0.4663
+Glass/Glass_44.jpg,glass,glass,0.8919
+Glass/Glass_45.jpg,glass,glass,0.5316
+Glass/Glass_46.jpg,glass,glass,0.4758
+Glass/Glass_47.jpg,glass,glass,0.8979
+Glass/Glass_48.jpg,glass,plastic,0.6209
+Glass/Glass_49.jpg,glass,glass,0.8743
+Glass/Glass_5.jpg,glass,glass,0.8442
+Glass/Glass_50.jpg,glass,paper,0.6787
+Glass/Glass_51.jpg,glass,paper,0.9464
+Glass/Glass_52.jpg,glass,paper,0.9249
+Glass/Glass_53.jpg,glass,paper,0.8121
+Glass/Glass_54.jpg,glass,paper,0.7093
+Glass/Glass_55.jpg,glass,paper,0.7559
+Glass/Glass_56.jpg,glass,paper,0.9639
+Glass/Glass_57.jpg,glass,glass,0.5432
+Glass/Glass_58.jpg,glass,paper,0.9256
+Glass/Glass_59.jpg,glass,paper,0.9348
+Glass/Glass_6.jpg,glass,glass,0.7105
+Glass/Glass_60.jpg,glass,paper,0.9444
+Glass/Glass_61.jpg,glass,metal,0.3733
+Glass/Glass_62.jpg,glass,metal,0.5934
+Glass/Glass_63.jpg,glass,plastic,0.4388
+Glass/Glass_64.jpg,glass,paper,0.9166
+Glass/Glass_65.jpg,glass,plastic,0.4113
+Glass/Glass_66.jpg,glass,glass,0.3359
+Glass/Glass_67.jpg,glass,glass,0.6305
+Glass/Glass_68.jpg,glass,glass,0.8527
+Glass/Glass_69.jpg,glass,plastic,0.6572
+Glass/Glass_7.jpg,glass,glass,0.6729
+Glass/Glass_70.jpg,glass,plastic,0.7828
+Glass/Glass_71.jpg,glass,plastic,0.7933
+Glass/Glass_72.jpg,glass,plastic,0.8863
+Glass/Glass_73.jpg,glass,plastic,0.8891
+Glass/Glass_74.jpg,glass,plastic,0.3647
+Glass/Glass_75.jpg,glass,glass,0.4761
+Glass/Glass_76.jpg,glass,plastic,0.9662
+Glass/Glass_77.jpg,glass,trash,0.4106
+Glass/Glass_78.jpg,glass,plastic,0.7253
+Glass/Glass_79.jpg,glass,glass,0.8935
+Glass/Glass_8.jpg,glass,plastic,0.3843
+Glass/Glass_80.jpg,glass,glass,0.4635
+Glass/Glass_81.jpg,glass,paper,0.3658
+Glass/Glass_82.jpg,glass,plastic,0.6318
+Glass/Glass_83.jpg,glass,glass,0.6969
+Glass/Glass_84.jpg,glass,glass,0.8322
+Glass/Glass_85.jpg,glass,metal,0.7645
+Glass/Glass_86.jpg,glass,glass,0.3133
+Glass/Glass_87.jpg,glass,glass,0.6235
+Glass/Glass_88.jpg,glass,glass,0.9581
+Glass/Glass_89.jpg,glass,glass,0.7043
+Glass/Glass_9.jpg,glass,glass,0.5932
+Glass/Glass_90.jpg,glass,glass,0.8604
+Glass/Glass_91.jpg,glass,glass,0.9767
+Glass/Glass_92.jpg,glass,glass,0.8022
+Glass/Glass_93.jpg,glass,glass,0.9343
+Glass/Glass_94.jpg,glass,glass,0.912
+Glass/Glass_95.jpg,glass,glass,0.4444
+Glass/Glass_96.jpg,glass,paper,0.6647
+Glass/Glass_97.jpg,glass,paper,0.3866
+Glass/Glass_98.jpg,glass,plastic,0.8034
+Glass/Glass_99.jpg,glass,plastic,0.8065
+Metal/Metal_1.jpg,metal,metal,0.7899
+Metal/Metal_10.jpg,metal,metal,0.9283
+Metal/Metal_100.jpg,metal,plastic,0.9328
+Metal/Metal_101.jpg,metal,metal,0.8981
+Metal/Metal_102.jpg,metal,glass,0.5269
+Metal/Metal_103.jpg,metal,metal,0.7876
+Metal/Metal_104.jpg,metal,metal,0.3881
+Metal/Metal_105.jpg,metal,metal,0.583
+Metal/Metal_106.jpg,metal,metal,0.4435
+Metal/Metal_107.jpg,metal,metal,0.8353
+Metal/Metal_108.jpg,metal,metal,0.8594
+Metal/Metal_109.jpg,metal,metal,0.902
+Metal/Metal_11.jpg,metal,metal,0.8007
+Metal/Metal_110.jpg,metal,metal,0.6982
+Metal/Metal_111.jpg,metal,metal,0.9345
+Metal/Metal_112.jpg,metal,metal,0.9357
+Metal/Metal_113.jpg,metal,trash,0.8929
+Metal/Metal_114.jpg,metal,metal,0.9219
+Metal/Metal_115.jpg,metal,trash,0.8505
+Metal/Metal_116.jpg,metal,metal,0.5652
+Metal/Metal_117.jpg,metal,metal,0.9382
+Metal/Metal_118.jpg,metal,metal,0.6561
+Metal/Metal_119.jpg,metal,trash,0.4593
+Metal/Metal_12.jpg,metal,metal,0.7022
+Metal/Metal_120.jpg,metal,metal,0.8208
+Metal/Metal_121.jpg,metal,trash,0.4993
+Metal/Metal_122.jpg,metal,trash,0.7288
+Metal/Metal_123.jpg,metal,metal,0.5242
+Metal/Metal_124.jpg,metal,metal,0.7861
+Metal/Metal_125.jpg,metal,metal,0.9023
+Metal/Metal_126.jpg,metal,trash,0.472
+Metal/Metal_127.jpg,metal,glass,0.5774
+Metal/Metal_128.jpg,metal,metal,0.689
+Metal/Metal_129.jpg,metal,plastic,0.3928
+Metal/Metal_13.jpg,metal,metal,0.8988
+Metal/Metal_130.jpg,metal,trash,0.7824
+Metal/Metal_131.jpg,metal,metal,0.6283
+Metal/Metal_132.jpg,metal,trash,0.5997
+Metal/Metal_133.jpg,metal,metal,0.9064
+Metal/Metal_134.jpg,metal,metal,0.6438
+Metal/Metal_135.jpg,metal,metal,0.8958
+Metal/Metal_136.jpg,metal,metal,0.5929
+Metal/Metal_137.jpg,metal,metal,0.8481
+Metal/Metal_138.jpg,metal,metal,0.8428
+Metal/Metal_139.jpg,metal,metal,0.7453
+Metal/Metal_14.jpg,metal,metal,0.7263
+Metal/Metal_140.jpg,metal,paper,0.7372
+Metal/Metal_141.jpg,metal,trash,0.7342
+Metal/Metal_142.jpg,metal,paper,0.9574
+Metal/Metal_143.jpg,metal,metal,0.3965
+Metal/Metal_144.jpg,metal,paper,0.4603
+Metal/Metal_145.jpg,metal,paper,0.8408
+Metal/Metal_146.jpg,metal,metal,0.8827
+Metal/Metal_147.jpg,metal,paper,0.5184
+Metal/Metal_148.jpg,metal,metal,0.7302
+Metal/Metal_149.jpg,metal,metal,0.8885
+Metal/Metal_15.jpg,metal,metal,0.4134
+Metal/Metal_150.jpg,metal,metal,0.5006
+Metal/Metal_151.jpg,metal,metal,0.6293
+Metal/Metal_152.jpg,metal,metal,0.8613
+Metal/Metal_153.jpg,metal,metal,0.5594
+Metal/Metal_154.jpg,metal,plastic,0.6048
+Metal/Metal_155.jpg,metal,metal,0.9209
+Metal/Metal_156.jpg,metal,metal,0.8755
+Metal/Metal_157.jpg,metal,metal,0.4223
+Metal/Metal_158.jpg,metal,metal,0.9736
+Metal/Metal_159.jpg,metal,metal,0.9464
+Metal/Metal_16.jpg,metal,metal,0.903
+Metal/Metal_160.jpg,metal,metal,0.9435
+Metal/Metal_161.jpg,metal,metal,0.6176
+Metal/Metal_162.jpg,metal,metal,0.8436
+Metal/Metal_163.jpg,metal,glass,0.4187
+Metal/Metal_164.jpg,metal,glass,0.4913
+Metal/Metal_165.jpg,metal,plastic,0.518
+Metal/Metal_166.jpg,metal,metal,0.8752
+Metal/Metal_167.jpg,metal,metal,0.7239
+Metal/Metal_168.jpg,metal,metal,0.5429
+Metal/Metal_169.jpg,metal,metal,0.9432
+Metal/Metal_17.jpg,metal,trash,0.4979
+Metal/Metal_170.jpg,metal,metal,0.6593
+Metal/Metal_171.jpg,metal,trash,0.3749
+Metal/Metal_172.jpg,metal,metal,0.9112
+Metal/Metal_173.jpg,metal,metal,0.8837
+Metal/Metal_174.jpg,metal,metal,0.4723
+Metal/Metal_175.jpg,metal,metal,0.9099
+Metal/Metal_176.jpg,metal,metal,0.9308
+Metal/Metal_177.jpg,metal,metal,0.6998
+Metal/Metal_178.jpg,metal,metal,0.6407
+Metal/Metal_179.jpg,metal,trash,0.7139
+Metal/Metal_18.jpg,metal,metal,0.8852
+Metal/Metal_180.jpg,metal,glass,0.4401
+Metal/Metal_181.jpg,metal,plastic,0.4087
+Metal/Metal_182.jpg,metal,trash,0.7823
+Metal/Metal_183.jpg,metal,trash,0.4177
+Metal/Metal_184.jpg,metal,metal,0.8747
+Metal/Metal_185.jpg,metal,paper,0.7824
+Metal/Metal_186.jpg,metal,paper,0.5001
+Metal/Metal_187.jpg,metal,trash,0.7642
+Metal/Metal_188.jpg,metal,metal,0.9372
+Metal/Metal_189.jpg,metal,trash,0.6344
+Metal/Metal_19.jpg,metal,metal,0.9352
+Metal/Metal_190.jpg,metal,metal,0.7844
+Metal/Metal_191.jpg,metal,metal,0.8917
+Metal/Metal_192.jpg,metal,trash,0.8239
+Metal/Metal_193.jpg,metal,metal,0.9173
+Metal/Metal_194.jpg,metal,metal,0.8284
+Metal/Metal_195.jpg,metal,metal,0.8935
+Metal/Metal_196.jpg,metal,metal,0.8036
+Metal/Metal_197.jpg,metal,metal,0.9388
+Metal/Metal_198.jpg,metal,metal,0.9056
+Metal/Metal_199.jpg,metal,metal,0.9258
+Metal/Metal_2.jpg,metal,metal,0.8542
+Metal/Metal_20.jpg,metal,metal,0.9238
+Metal/Metal_200.jpg,metal,paper,0.6577
+Metal/Metal_201.jpg,metal,metal,0.5216
+Metal/Metal_202.jpg,metal,metal,0.6531
+Metal/Metal_203.jpg,metal,paper,0.8272
+Metal/Metal_204.jpg,metal,metal,0.8602
+Metal/Metal_205.jpg,metal,trash,0.7542
+Metal/Metal_206.jpg,metal,plastic,0.5884
+Metal/Metal_207.jpg,metal,metal,0.4485
+Metal/Metal_208.jpg,metal,metal,0.9396
+Metal/Metal_209.jpg,metal,metal,0.4668
+Metal/Metal_21.jpg,metal,trash,0.6137
+Metal/Metal_210.jpg,metal,metal,0.7398
+Metal/Metal_211.jpg,metal,metal,0.7121
+Metal/Metal_212.jpg,metal,metal,0.9565
+Metal/Metal_213.jpg,metal,trash,0.4857
+Metal/Metal_214.jpg,metal,cardboard,0.4333
+Metal/Metal_215.jpg,metal,plastic,0.7972
+Metal/Metal_216.jpg,metal,plastic,0.6842
+Metal/Metal_217.jpg,metal,plastic,0.5383
+Metal/Metal_218.jpg,metal,glass,0.293
+Metal/Metal_219.jpg,metal,metal,0.5205
+Metal/Metal_22.jpg,metal,metal,0.9197
+Metal/Metal_220.jpg,metal,metal,0.5111
+Metal/Metal_221.jpg,metal,metal,0.9432
+Metal/Metal_222.jpg,metal,metal,0.3971
+Metal/Metal_223.jpg,metal,metal,0.84
+Metal/Metal_224.jpg,metal,metal,0.8849
+Metal/Metal_225.jpg,metal,metal,0.8066
+Metal/Metal_226.jpg,metal,metal,0.9134
+Metal/Metal_227.jpg,metal,metal,0.8409
+Metal/Metal_228.jpg,metal,metal,0.7178
+Metal/Metal_229.jpg,metal,metal,0.6185
+Metal/Metal_23.jpg,metal,metal,0.8179
+Metal/Metal_230.jpg,metal,trash,0.8845
+Metal/Metal_231.jpg,metal,metal,0.4495
+Metal/Metal_232.jpg,metal,plastic,0.9138
+Metal/Metal_233.jpg,metal,metal,0.9156
+Metal/Metal_234.jpg,metal,metal,0.9449
+Metal/Metal_235.jpg,metal,metal,0.9351
+Metal/Metal_236.jpg,metal,metal,0.9156
+Metal/Metal_237.jpg,metal,metal,0.6976
+Metal/Metal_238.jpg,metal,trash,0.73
+Metal/Metal_239.jpg,metal,metal,0.4962
+Metal/Metal_24.jpg,metal,plastic,0.4985
+Metal/Metal_240.jpg,metal,metal,0.8072
+Metal/Metal_241.jpg,metal,glass,0.4997
+Metal/Metal_242.jpg,metal,glass,0.3974
+Metal/Metal_243.jpg,metal,metal,0.5271
+Metal/Metal_244.jpg,metal,glass,0.515
+Metal/Metal_245.jpg,metal,glass,0.5077
+Metal/Metal_246.jpg,metal,metal,0.9477
+Metal/Metal_247.jpg,metal,metal,0.6102
+Metal/Metal_248.jpg,metal,plastic,0.5339
+Metal/Metal_249.jpg,metal,paper,0.2839
+Metal/Metal_25.jpg,metal,metal,0.8977
+Metal/Metal_250.jpg,metal,trash,0.4716
+Metal/Metal_251.jpg,metal,plastic,0.4142
+Metal/Metal_252.jpg,metal,metal,0.3669
+Metal/Metal_253.jpg,metal,plastic,0.4818
+Metal/Metal_254.jpg,metal,metal,0.542
+Metal/Metal_255.jpg,metal,plastic,0.7933
+Metal/Metal_256.jpg,metal,plastic,0.5892
+Metal/Metal_257.jpg,metal,metal,0.8991
+Metal/Metal_258.jpg,metal,plastic,0.6744
+Metal/Metal_259.jpg,metal,trash,0.3395
+Metal/Metal_26.jpg,metal,metal,0.8444
+Metal/Metal_260.jpg,metal,cardboard,0.237
+Metal/Metal_261.jpg,metal,metal,0.723
+Metal/Metal_262.jpg,metal,metal,0.774
+Metal/Metal_263.jpg,metal,metal,0.7465
+Metal/Metal_264.jpg,metal,metal,0.3501
+Metal/Metal_265.jpg,metal,paper,0.4461
+Metal/Metal_266.jpg,metal,paper,0.4054
+Metal/Metal_267.jpg,metal,metal,0.8236
+Metal/Metal_268.jpg,metal,trash,0.6076
+Metal/Metal_269.jpg,metal,plastic,0.4209
+Metal/Metal_27.jpg,metal,metal,0.5103
+Metal/Metal_270.jpg,metal,paper,0.6754
+Metal/Metal_271.jpg,metal,metal,0.8143
+Metal/Metal_272.jpg,metal,metal,0.9283
+Metal/Metal_273.jpg,metal,metal,0.8964
+Metal/Metal_274.jpg,metal,metal,0.8703
+Metal/Metal_275.jpg,metal,metal,0.8486
+Metal/Metal_276.jpg,metal,plastic,0.3475
+Metal/Metal_277.jpg,metal,metal,0.9174
+Metal/Metal_278.jpg,metal,plastic,0.4903
+Metal/Metal_279.jpg,metal,metal,0.7533
+Metal/Metal_28.jpg,metal,metal,0.889
+Metal/Metal_280.jpg,metal,metal,0.486
+Metal/Metal_281.jpg,metal,metal,0.8416
+Metal/Metal_282.jpg,metal,metal,0.4935
+Metal/Metal_283.jpg,metal,metal,0.8752
+Metal/Metal_284.jpg,metal,metal,0.5787
+Metal/Metal_285.jpg,metal,metal,0.5831
+Metal/Metal_286.jpg,metal,metal,0.8902
+Metal/Metal_287.jpg,metal,metal,0.8654
+Metal/Metal_288.jpg,metal,trash,0.5582
+Metal/Metal_289.jpg,metal,glass,0.553
+Metal/Metal_29.jpg,metal,metal,0.6951
+Metal/Metal_290.jpg,metal,metal,0.557
+Metal/Metal_291.jpg,metal,metal,0.8888
+Metal/Metal_292.jpg,metal,metal,0.6119
+Metal/Metal_293.jpg,metal,glass,0.3461
+Metal/Metal_294.jpg,metal,metal,0.947
+Metal/Metal_295.jpg,metal,metal,0.5947
+Metal/Metal_296.jpg,metal,metal,0.5374
+Metal/Metal_297.jpg,metal,metal,0.6234
+Metal/Metal_298.jpg,metal,metal,0.6008
+Metal/Metal_299.jpg,metal,metal,0.8497
+Metal/Metal_3.jpg,metal,metal,0.8778
+Metal/Metal_30.jpg,metal,plastic,0.3771
+Metal/Metal_300.jpg,metal,trash,0.8694
+Metal/Metal_301.jpg,metal,metal,0.4574
+Metal/Metal_302.jpg,metal,plastic,0.7789
+Metal/Metal_303.jpg,metal,paper,0.348
+Metal/Metal_304.jpg,metal,plastic,0.379
+Metal/Metal_305.jpg,metal,trash,0.401
+Metal/Metal_306.jpg,metal,metal,0.9095
+Metal/Metal_307.jpg,metal,metal,0.3813
+Metal/Metal_308.jpg,metal,trash,0.4874
+Metal/Metal_309.jpg,metal,metal,0.8398
+Metal/Metal_31.jpg,metal,metal,0.8865
+Metal/Metal_310.jpg,metal,trash,0.6269
+Metal/Metal_311.jpg,metal,metal,0.7184
+Metal/Metal_312.jpg,metal,metal,0.7801
+Metal/Metal_313.jpg,metal,metal,0.9003
+Metal/Metal_314.jpg,metal,metal,0.4751
+Metal/Metal_315.jpg,metal,metal,0.8003
+Metal/Metal_316.jpg,metal,trash,0.581
+Metal/Metal_317.jpg,metal,plastic,0.4644
+Metal/Metal_318.jpg,metal,trash,0.8535
+Metal/Metal_319.jpg,metal,trash,0.4049
+Metal/Metal_32.jpg,metal,metal,0.3157
+Metal/Metal_320.jpg,metal,metal,0.8413
+Metal/Metal_321.jpg,metal,trash,0.4156
+Metal/Metal_322.jpg,metal,trash,0.5703
+Metal/Metal_323.jpg,metal,metal,0.5373
+Metal/Metal_324.jpg,metal,metal,0.5905
+Metal/Metal_325.jpg,metal,metal,0.7149
+Metal/Metal_326.jpg,metal,metal,0.3417
+Metal/Metal_327.jpg,metal,metal,0.8682
+Metal/Metal_328.jpg,metal,paper,0.4315
+Metal/Metal_329.jpg,metal,metal,0.8674
+Metal/Metal_33.jpg,metal,metal,0.8551
+Metal/Metal_330.jpg,metal,metal,0.5475
+Metal/Metal_331.jpg,metal,metal,0.7885
+Metal/Metal_332.jpg,metal,trash,0.3291
+Metal/Metal_333.jpg,metal,metal,0.3876
+Metal/Metal_334.jpg,metal,trash,0.6931
+Metal/Metal_335.jpg,metal,metal,0.8185
+Metal/Metal_336.jpg,metal,plastic,0.3851
+Metal/Metal_337.jpg,metal,plastic,0.6706
+Metal/Metal_338.jpg,metal,plastic,0.5168
+Metal/Metal_339.jpg,metal,plastic,0.487
+Metal/Metal_34.jpg,metal,metal,0.7104
+Metal/Metal_340.jpg,metal,glass,0.5807
+Metal/Metal_341.jpg,metal,glass,0.7705
+Metal/Metal_342.jpg,metal,plastic,0.6137
+Metal/Metal_343.jpg,metal,glass,0.4001
+Metal/Metal_344.jpg,metal,plastic,0.4265
+Metal/Metal_345.jpg,metal,metal,0.5144
+Metal/Metal_346.jpg,metal,metal,0.9289
+Metal/Metal_347.jpg,metal,metal,0.7965
+Metal/Metal_348.jpg,metal,metal,0.6906
+Metal/Metal_349.jpg,metal,metal,0.7271
+Metal/Metal_35.jpg,metal,trash,0.3673
+Metal/Metal_350.jpg,metal,metal,0.8218
+Metal/Metal_351.jpg,metal,metal,0.7297
+Metal/Metal_352.jpg,metal,metal,0.7588
+Metal/Metal_353.jpg,metal,metal,0.8511
+Metal/Metal_354.jpg,metal,metal,0.898
+Metal/Metal_355.jpg,metal,metal,0.8071
+Metal/Metal_356.jpg,metal,metal,0.683
+Metal/Metal_357.jpg,metal,metal,0.8492
+Metal/Metal_358.jpg,metal,metal,0.8353
+Metal/Metal_359.jpg,metal,metal,0.6825
+Metal/Metal_36.jpg,metal,metal,0.8521
+Metal/Metal_360.jpg,metal,plastic,0.4719
+Metal/Metal_361.jpg,metal,plastic,0.5284
+Metal/Metal_362.jpg,metal,plastic,0.6932
+Metal/Metal_363.jpg,metal,plastic,0.4519
+Metal/Metal_364.jpg,metal,plastic,0.6384
+Metal/Metal_365.jpg,metal,plastic,0.6743
+Metal/Metal_366.jpg,metal,metal,0.9115
+Metal/Metal_367.jpg,metal,metal,0.733
+Metal/Metal_368.jpg,metal,metal,0.8507
+Metal/Metal_369.jpg,metal,metal,0.9058
+Metal/Metal_37.jpg,metal,metal,0.4847
+Metal/Metal_370.jpg,metal,metal,0.7353
+Metal/Metal_371.jpg,metal,metal,0.6763
+Metal/Metal_372.jpg,metal,metal,0.6963
+Metal/Metal_373.jpg,metal,metal,0.6571
+Metal/Metal_374.jpg,metal,metal,0.8304
+Metal/Metal_375.jpg,metal,plastic,0.6192
+Metal/Metal_376.jpg,metal,plastic,0.5237
+Metal/Metal_377.jpg,metal,plastic,0.5645
+Metal/Metal_378.jpg,metal,plastic,0.4854
+Metal/Metal_379.jpg,metal,metal,0.8529
+Metal/Metal_38.jpg,metal,metal,0.453
+Metal/Metal_380.jpg,metal,trash,0.3396
+Metal/Metal_381.jpg,metal,metal,0.4258
+Metal/Metal_382.jpg,metal,metal,0.4334
+Metal/Metal_383.jpg,metal,plastic,0.5777
+Metal/Metal_384.jpg,metal,plastic,0.7017
+Metal/Metal_385.jpg,metal,metal,0.5361
+Metal/Metal_386.jpg,metal,plastic,0.4951
+Metal/Metal_387.jpg,metal,plastic,0.6328
+Metal/Metal_388.jpg,metal,plastic,0.6336
+Metal/Metal_389.jpg,metal,metal,0.5455
+Metal/Metal_39.jpg,metal,trash,0.4441
+Metal/Metal_390.jpg,metal,metal,0.7226
+Metal/Metal_391.jpg,metal,trash,0.4417
+Metal/Metal_392.jpg,metal,plastic,0.5904
+Metal/Metal_393.jpg,metal,plastic,0.4388
+Metal/Metal_394.jpg,metal,paper,0.5061
+Metal/Metal_395.jpg,metal,paper,0.475
+Metal/Metal_396.jpg,metal,paper,0.3813
+Metal/Metal_397.jpg,metal,paper,0.366
+Metal/Metal_398.jpg,metal,trash,0.5364
+Metal/Metal_399.jpg,metal,trash,0.5734
+Metal/Metal_4.jpg,metal,metal,0.6794
+Metal/Metal_40.jpg,metal,trash,0.3773
+Metal/Metal_400.jpg,metal,plastic,0.4596
+Metal/Metal_401.jpg,metal,metal,0.8047
+Metal/Metal_402.jpg,metal,metal,0.6211
+Metal/Metal_403.jpg,metal,plastic,0.577
+Metal/Metal_404.jpg,metal,metal,0.6172
+Metal/Metal_405.jpg,metal,paper,0.4131
+Metal/Metal_406.jpg,metal,trash,0.5042
+Metal/Metal_407.jpg,metal,metal,0.641
+Metal/Metal_408.jpg,metal,metal,0.339
+Metal/Metal_409.jpg,metal,plastic,0.4575
+Metal/Metal_41.jpg,metal,metal,0.8424
+Metal/Metal_410.jpg,metal,plastic,0.8655
+Metal/Metal_411.jpg,metal,plastic,0.8887
+Metal/Metal_412.jpg,metal,metal,0.7668
+Metal/Metal_413.jpg,metal,metal,0.4563
+Metal/Metal_414.jpg,metal,metal,0.6663
+Metal/Metal_415.jpg,metal,metal,0.8184
+Metal/Metal_416.jpg,metal,metal,0.8506
+Metal/Metal_417.jpg,metal,metal,0.7819
+Metal/Metal_418.jpg,metal,metal,0.7885
+Metal/Metal_419.jpg,metal,metal,0.749
+Metal/Metal_42.jpg,metal,metal,0.4406
+Metal/Metal_420.jpg,metal,trash,0.6525
+Metal/Metal_421.jpg,metal,trash,0.7121
+Metal/Metal_422.jpg,metal,trash,0.6005
+Metal/Metal_423.jpg,metal,trash,0.812
+Metal/Metal_424.jpg,metal,metal,0.2939
+Metal/Metal_425.jpg,metal,trash,0.4449
+Metal/Metal_426.jpg,metal,metal,0.3939
+Metal/Metal_427.jpg,metal,plastic,0.4325
+Metal/Metal_428.jpg,metal,metal,0.314
+Metal/Metal_429.jpg,metal,metal,0.7313
+Metal/Metal_43.jpg,metal,metal,0.8199
+Metal/Metal_430.jpg,metal,metal,0.8085
+Metal/Metal_431.jpg,metal,metal,0.8848
+Metal/Metal_432.jpg,metal,metal,0.6955
+Metal/Metal_433.jpg,metal,metal,0.7843
+Metal/Metal_434.jpg,metal,trash,0.4843
+Metal/Metal_435.jpg,metal,metal,0.6972
+Metal/Metal_436.jpg,metal,metal,0.738
+Metal/Metal_437.jpg,metal,metal,0.7673
+Metal/Metal_438.jpg,metal,metal,0.7326
+Metal/Metal_439.jpg,metal,metal,0.9153
+Metal/Metal_44.jpg,metal,metal,0.7374
+Metal/Metal_440.jpg,metal,metal,0.628
+Metal/Metal_441.jpg,metal,metal,0.8602
+Metal/Metal_442.jpg,metal,metal,0.8405
+Metal/Metal_443.jpg,metal,metal,0.4823
+Metal/Metal_444.jpg,metal,metal,0.5364
+Metal/Metal_445.jpg,metal,metal,0.9351
+Metal/Metal_446.jpg,metal,plastic,0.6875
+Metal/Metal_447.jpg,metal,metal,0.9228
+Metal/Metal_448.jpg,metal,metal,0.8909
+Metal/Metal_449.jpg,metal,metal,0.9028
+Metal/Metal_45.jpg,metal,trash,0.5459
+Metal/Metal_450.jpg,metal,plastic,0.6836
+Metal/Metal_451.jpg,metal,metal,0.9036
+Metal/Metal_452.jpg,metal,metal,0.8918
+Metal/Metal_453.jpg,metal,trash,0.3542
+Metal/Metal_454.jpg,metal,metal,0.5114
+Metal/Metal_455.jpg,metal,metal,0.7286
+Metal/Metal_456.jpg,metal,metal,0.8919
+Metal/Metal_457.jpg,metal,plastic,0.3949
+Metal/Metal_458.jpg,metal,metal,0.845
+Metal/Metal_459.jpg,metal,trash,0.6087
+Metal/Metal_46.jpg,metal,metal,0.6511
+Metal/Metal_460.jpg,metal,metal,0.8548
+Metal/Metal_461.jpg,metal,plastic,0.3794
+Metal/Metal_462.jpg,metal,metal,0.4184
+Metal/Metal_463.jpg,metal,metal,0.266
+Metal/Metal_464.jpg,metal,metal,0.5216
+Metal/Metal_465.jpg,metal,metal,0.7357
+Metal/Metal_466.jpg,metal,metal,0.4942
+Metal/Metal_467.jpg,metal,metal,0.4571
+Metal/Metal_468.jpg,metal,metal,0.5156
+Metal/Metal_469.jpg,metal,metal,0.6403
+Metal/Metal_47.jpg,metal,metal,0.9027
+Metal/Metal_470.jpg,metal,plastic,0.6502
+Metal/Metal_471.jpg,metal,plastic,0.6651
+Metal/Metal_472.jpg,metal,metal,0.7548
+Metal/Metal_473.jpg,metal,plastic,0.5217
+Metal/Metal_474.jpg,metal,metal,0.5459
+Metal/Metal_475.jpg,metal,glass,0.5247
+Metal/Metal_476.jpg,metal,plastic,0.5664
+Metal/Metal_477.jpg,metal,metal,0.6197
+Metal/Metal_478.jpg,metal,metal,0.5192
+Metal/Metal_479.jpg,metal,metal,0.92
+Metal/Metal_48.jpg,metal,metal,0.5636
+Metal/Metal_480.jpg,metal,metal,0.503
+Metal/Metal_481.jpg,metal,plastic,0.4824
+Metal/Metal_482.jpg,metal,metal,0.5276
+Metal/Metal_483.jpg,metal,plastic,0.6472
+Metal/Metal_484.jpg,metal,metal,0.6955
+Metal/Metal_485.jpg,metal,metal,0.8222
+Metal/Metal_486.jpg,metal,metal,0.8854
+Metal/Metal_487.jpg,metal,metal,0.6693
+Metal/Metal_488.jpg,metal,metal,0.5894
+Metal/Metal_489.jpg,metal,metal,0.7498
+Metal/Metal_49.jpg,metal,metal,0.8489
+Metal/Metal_490.jpg,metal,metal,0.7966
+Metal/Metal_491.jpg,metal,metal,0.5125
+Metal/Metal_492.jpg,metal,metal,0.3967
+Metal/Metal_493.jpg,metal,metal,0.8844
+Metal/Metal_494.jpg,metal,metal,0.9029
+Metal/Metal_495.jpg,metal,metal,0.7393
+Metal/Metal_496.jpg,metal,plastic,0.6243
+Metal/Metal_497.jpg,metal,metal,0.6029
+Metal/Metal_498.jpg,metal,metal,0.8852
+Metal/Metal_499.jpg,metal,metal,0.9099
+Metal/Metal_5.jpg,metal,metal,0.8943
+Metal/Metal_50.jpg,metal,metal,0.8595
+Metal/Metal_500.jpg,metal,metal,0.9064
+Metal/Metal_501.jpg,metal,metal,0.8328
+Metal/Metal_502.jpg,metal,metal,0.9132
+Metal/Metal_503.jpg,metal,metal,0.9025
+Metal/Metal_504.jpg,metal,metal,0.8785
+Metal/Metal_505.jpg,metal,metal,0.502
+Metal/Metal_506.jpg,metal,metal,0.6461
+Metal/Metal_507.jpg,metal,metal,0.5827
+Metal/Metal_508.jpg,metal,metal,0.4525
+Metal/Metal_509.jpg,metal,plastic,0.515
+Metal/Metal_51.jpg,metal,metal,0.9217
+Metal/Metal_510.jpg,metal,metal,0.3724
+Metal/Metal_511.jpg,metal,plastic,0.5526
+Metal/Metal_512.jpg,metal,metal,0.8924
+Metal/Metal_513.jpg,metal,metal,0.913
+Metal/Metal_514.jpg,metal,paper,0.4984
+Metal/Metal_515.jpg,metal,paper,0.4886
+Metal/Metal_516.jpg,metal,paper,0.4462
+Metal/Metal_517.jpg,metal,metal,0.3871
+Metal/Metal_518.jpg,metal,metal,0.6014
+Metal/Metal_519.jpg,metal,metal,0.6647
+Metal/Metal_52.jpg,metal,metal,0.8747
+Metal/Metal_520.jpg,metal,plastic,0.634
+Metal/Metal_521.jpg,metal,plastic,0.692
+Metal/Metal_522.jpg,metal,plastic,0.4519
+Metal/Metal_523.jpg,metal,plastic,0.436
+Metal/Metal_524.jpg,metal,metal,0.5012
+Metal/Metal_525.jpg,metal,metal,0.6917
+Metal/Metal_526.jpg,metal,metal,0.3537
+Metal/Metal_527.jpg,metal,metal,0.639
+Metal/Metal_528.jpg,metal,metal,0.6928
+Metal/Metal_529.jpg,metal,plastic,0.412
+Metal/Metal_53.jpg,metal,metal,0.4835
+Metal/Metal_530.jpg,metal,metal,0.7046
+Metal/Metal_531.jpg,metal,plastic,0.6382
+Metal/Metal_532.jpg,metal,plastic,0.5259
+Metal/Metal_533.jpg,metal,metal,0.4077
+Metal/Metal_534.jpg,metal,metal,0.8261
+Metal/Metal_535.jpg,metal,plastic,0.4664
+Metal/Metal_536.jpg,metal,metal,0.8181
+Metal/Metal_537.jpg,metal,paper,0.4218
+Metal/Metal_538.jpg,metal,glass,0.3962
+Metal/Metal_539.jpg,metal,metal,0.7172
+Metal/Metal_54.jpg,metal,metal,0.8756
+Metal/Metal_540.jpg,metal,metal,0.9075
+Metal/Metal_541.jpg,metal,trash,0.5589
+Metal/Metal_542.jpg,metal,metal,0.5421
+Metal/Metal_543.jpg,metal,metal,0.4988
+Metal/Metal_544.jpg,metal,metal,0.8156
+Metal/Metal_545.jpg,metal,metal,0.9621
+Metal/Metal_546.jpg,metal,paper,0.5691
+Metal/Metal_547.jpg,metal,paper,0.4766
+Metal/Metal_548.jpg,metal,paper,0.4292
+Metal/Metal_549.jpg,metal,paper,0.665
+Metal/Metal_55.jpg,metal,metal,0.8766
+Metal/Metal_550.jpg,metal,metal,0.6748
+Metal/Metal_551.jpg,metal,metal,0.7652
+Metal/Metal_552.jpg,metal,metal,0.563
+Metal/Metal_553.jpg,metal,plastic,0.7443
+Metal/Metal_554.jpg,metal,plastic,0.6113
+Metal/Metal_555.jpg,metal,plastic,0.5832
+Metal/Metal_556.jpg,metal,metal,0.9108
+Metal/Metal_557.jpg,metal,metal,0.9433
+Metal/Metal_558.jpg,metal,metal,0.7735
+Metal/Metal_559.jpg,metal,metal,0.8676
+Metal/Metal_56.jpg,metal,metal,0.9366
+Metal/Metal_560.jpg,metal,cardboard,0.3753
+Metal/Metal_561.jpg,metal,metal,0.3522
+Metal/Metal_562.jpg,metal,metal,0.3796
+Metal/Metal_563.jpg,metal,metal,0.4058
+Metal/Metal_564.jpg,metal,metal,0.7068
+Metal/Metal_565.jpg,metal,metal,0.5302
+Metal/Metal_566.jpg,metal,cardboard,0.2277
+Metal/Metal_567.jpg,metal,metal,0.2707
+Metal/Metal_568.jpg,metal,metal,0.9272
+Metal/Metal_569.jpg,metal,metal,0.3448
+Metal/Metal_57.jpg,metal,metal,0.4384
+Metal/Metal_570.jpg,metal,metal,0.3298
+Metal/Metal_571.jpg,metal,paper,0.2592
+Metal/Metal_572.jpg,metal,metal,0.3461
+Metal/Metal_573.jpg,metal,paper,0.3031
+Metal/Metal_574.jpg,metal,metal,0.7342
+Metal/Metal_575.jpg,metal,metal,0.573
+Metal/Metal_576.jpg,metal,metal,0.9497
+Metal/Metal_577.jpg,metal,metal,0.877
+Metal/Metal_578.jpg,metal,metal,0.9243
+Metal/Metal_579.jpg,metal,metal,0.9387
+Metal/Metal_58.jpg,metal,metal,0.8112
+Metal/Metal_580.jpg,metal,metal,0.6034
+Metal/Metal_581.jpg,metal,metal,0.9294
+Metal/Metal_582.jpg,metal,metal,0.9064
+Metal/Metal_583.jpg,metal,metal,0.7493
+Metal/Metal_584.jpg,metal,metal,0.4505
+Metal/Metal_585.jpg,metal,metal,0.4192
+Metal/Metal_586.jpg,metal,metal,0.4503
+Metal/Metal_587.jpg,metal,plastic,0.5353
+Metal/Metal_588.jpg,metal,trash,0.4951
+Metal/Metal_589.jpg,metal,trash,0.7502
+Metal/Metal_59.jpg,metal,metal,0.7856
+Metal/Metal_590.jpg,metal,metal,0.9187
+Metal/Metal_591.jpg,metal,plastic,0.3517
+Metal/Metal_592.jpg,metal,plastic,0.6001
+Metal/Metal_593.jpg,metal,plastic,0.4525
+Metal/Metal_594.jpg,metal,plastic,0.6939
+Metal/Metal_595.jpg,metal,plastic,0.4431
+Metal/Metal_596.jpg,metal,metal,0.8633
+Metal/Metal_597.jpg,metal,plastic,0.6249
+Metal/Metal_598.jpg,metal,metal,0.7852
+Metal/Metal_599.jpg,metal,metal,0.5088
+Metal/Metal_6.jpg,metal,metal,0.9469
+Metal/Metal_60.jpg,metal,metal,0.8701
+Metal/Metal_600.jpg,metal,plastic,0.6744
+Metal/Metal_601.jpg,metal,metal,0.8684
+Metal/Metal_602.jpg,metal,plastic,0.7226
+Metal/Metal_603.jpg,metal,plastic,0.7256
+Metal/Metal_604.jpg,metal,metal,0.5713
+Metal/Metal_605.jpg,metal,metal,0.4566
+Metal/Metal_606.jpg,metal,metal,0.8054
+Metal/Metal_607.jpg,metal,metal,0.7869
+Metal/Metal_608.jpg,metal,metal,0.7331
+Metal/Metal_609.jpg,metal,metal,0.9066
+Metal/Metal_61.jpg,metal,metal,0.9187
+Metal/Metal_610.jpg,metal,metal,0.8832
+Metal/Metal_611.jpg,metal,metal,0.909
+Metal/Metal_612.jpg,metal,metal,0.9496
+Metal/Metal_613.jpg,metal,metal,0.2635
+Metal/Metal_614.jpg,metal,glass,0.4431
+Metal/Metal_615.jpg,metal,metal,0.4627
+Metal/Metal_616.jpg,metal,plastic,0.7524
+Metal/Metal_617.jpg,metal,plastic,0.4433
+Metal/Metal_618.jpg,metal,metal,0.6294
+Metal/Metal_619.jpg,metal,paper,0.5515
+Metal/Metal_62.jpg,metal,glass,0.4324
+Metal/Metal_620.jpg,metal,plastic,0.4401
+Metal/Metal_621.jpg,metal,metal,0.8033
+Metal/Metal_622.jpg,metal,trash,0.6654
+Metal/Metal_623.jpg,metal,metal,0.9223
+Metal/Metal_624.jpg,metal,plastic,0.5504
+Metal/Metal_625.jpg,metal,metal,0.7967
+Metal/Metal_626.jpg,metal,metal,0.5801
+Metal/Metal_627.jpg,metal,plastic,0.7851
+Metal/Metal_628.jpg,metal,metal,0.4978
+Metal/Metal_629.jpg,metal,metal,0.7686
+Metal/Metal_63.jpg,metal,metal,0.9091
+Metal/Metal_630.jpg,metal,metal,0.7283
+Metal/Metal_631.jpg,metal,metal,0.8064
+Metal/Metal_632.jpg,metal,metal,0.748
+Metal/Metal_633.jpg,metal,plastic,0.5987
+Metal/Metal_634.jpg,metal,metal,0.9218
+Metal/Metal_635.jpg,metal,plastic,0.5283
+Metal/Metal_636.jpg,metal,trash,0.5226
+Metal/Metal_637.jpg,metal,metal,0.4366
+Metal/Metal_638.jpg,metal,metal,0.506
+Metal/Metal_639.jpg,metal,plastic,0.6014
+Metal/Metal_64.jpg,metal,metal,0.692
+Metal/Metal_640.jpg,metal,plastic,0.6631
+Metal/Metal_641.jpg,metal,plastic,0.4747
+Metal/Metal_642.jpg,metal,metal,0.5046
+Metal/Metal_643.jpg,metal,metal,0.4351
+Metal/Metal_644.jpg,metal,plastic,0.4933
+Metal/Metal_645.jpg,metal,metal,0.8086
+Metal/Metal_646.jpg,metal,metal,0.9257
+Metal/Metal_647.jpg,metal,metal,0.909
+Metal/Metal_648.jpg,metal,metal,0.6772
+Metal/Metal_649.jpg,metal,metal,0.6782
+Metal/Metal_65.jpg,metal,metal,0.5471
+Metal/Metal_650.jpg,metal,metal,0.9137
+Metal/Metal_651.jpg,metal,metal,0.8524
+Metal/Metal_652.jpg,metal,metal,0.8764
+Metal/Metal_653.jpg,metal,metal,0.4569
+Metal/Metal_654.jpg,metal,metal,0.8714
+Metal/Metal_655.jpg,metal,metal,0.9015
+Metal/Metal_656.jpg,metal,metal,0.928
+Metal/Metal_657.jpg,metal,glass,0.4043
+Metal/Metal_658.jpg,metal,metal,0.8856
+Metal/Metal_659.jpg,metal,paper,0.3172
+Metal/Metal_66.jpg,metal,metal,0.8995
+Metal/Metal_660.jpg,metal,metal,0.7403
+Metal/Metal_661.jpg,metal,glass,0.3881
+Metal/Metal_662.jpg,metal,trash,0.3475
+Metal/Metal_663.jpg,metal,plastic,0.3616
+Metal/Metal_664.jpg,metal,paper,0.718
+Metal/Metal_665.jpg,metal,metal,0.5647
+Metal/Metal_666.jpg,metal,paper,0.6322
+Metal/Metal_667.jpg,metal,metal,0.9001
+Metal/Metal_668.jpg,metal,trash,0.7057
+Metal/Metal_669.jpg,metal,metal,0.3307
+Metal/Metal_67.jpg,metal,metal,0.4823
+Metal/Metal_670.jpg,metal,metal,0.5005
+Metal/Metal_671.jpg,metal,metal,0.5814
+Metal/Metal_672.jpg,metal,paper,0.729
+Metal/Metal_673.jpg,metal,paper,0.2986
+Metal/Metal_674.jpg,metal,metal,0.9226
+Metal/Metal_675.jpg,metal,trash,0.3933
+Metal/Metal_676.jpg,metal,trash,0.8255
+Metal/Metal_677.jpg,metal,plastic,0.4516
+Metal/Metal_678.jpg,metal,metal,0.4249
+Metal/Metal_679.jpg,metal,metal,0.809
+Metal/Metal_68.jpg,metal,metal,0.882
+Metal/Metal_680.jpg,metal,glass,0.3408
+Metal/Metal_681.jpg,metal,plastic,0.3771
+Metal/Metal_682.jpg,metal,metal,0.2885
+Metal/Metal_683.jpg,metal,metal,0.433
+Metal/Metal_684.jpg,metal,metal,0.3902
+Metal/Metal_685.jpg,metal,metal,0.4313
+Metal/Metal_686.jpg,metal,metal,0.9058
+Metal/Metal_687.jpg,metal,metal,0.9294
+Metal/Metal_688.jpg,metal,metal,0.744
+Metal/Metal_689.jpg,metal,metal,0.4397
+Metal/Metal_69.jpg,metal,glass,0.4732
+Metal/Metal_690.jpg,metal,metal,0.9281
+Metal/Metal_691.jpg,metal,trash,0.5368
+Metal/Metal_692.jpg,metal,metal,0.6549
+Metal/Metal_693.jpg,metal,metal,0.9001
+Metal/Metal_694.jpg,metal,metal,0.9374
+Metal/Metal_695.jpg,metal,metal,0.8634
+Metal/Metal_696.jpg,metal,trash,0.4495
+Metal/Metal_697.jpg,metal,metal,0.94
+Metal/Metal_698.jpg,metal,metal,0.9284
+Metal/Metal_699.jpg,metal,metal,0.844
+Metal/Metal_7.jpg,metal,metal,0.858
+Metal/Metal_70.jpg,metal,metal,0.93
+Metal/Metal_700.jpg,metal,trash,0.4984
+Metal/Metal_701.jpg,metal,metal,0.7424
+Metal/Metal_702.jpg,metal,metal,0.6705
+Metal/Metal_703.jpg,metal,metal,0.9157
+Metal/Metal_704.jpg,metal,metal,0.8569
+Metal/Metal_705.jpg,metal,metal,0.5249
+Metal/Metal_706.jpg,metal,metal,0.6108
+Metal/Metal_707.jpg,metal,metal,0.3077
+Metal/Metal_708.jpg,metal,trash,0.4944
+Metal/Metal_709.jpg,metal,metal,0.6588
+Metal/Metal_71.jpg,metal,metal,0.9005
+Metal/Metal_710.jpg,metal,metal,0.8255
+Metal/Metal_711.jpg,metal,metal,0.5405
+Metal/Metal_712.jpg,metal,metal,0.9009
+Metal/Metal_713.jpg,metal,metal,0.6166
+Metal/Metal_714.jpg,metal,trash,0.3323
+Metal/Metal_715.jpg,metal,plastic,0.4372
+Metal/Metal_716.jpg,metal,metal,0.5091
+Metal/Metal_717.jpg,metal,metal,0.7944
+Metal/Metal_718.jpg,metal,trash,0.5222
+Metal/Metal_719.jpg,metal,metal,0.88
+Metal/Metal_72.jpg,metal,metal,0.8705
+Metal/Metal_720.jpg,metal,trash,0.6559
+Metal/Metal_721.jpg,metal,glass,0.409
+Metal/Metal_722.jpg,metal,metal,0.6325
+Metal/Metal_723.jpg,metal,trash,0.6095
+Metal/Metal_724.jpg,metal,metal,0.8423
+Metal/Metal_725.jpg,metal,metal,0.9285
+Metal/Metal_726.jpg,metal,trash,0.4164
+Metal/Metal_727.jpg,metal,trash,0.6745
+Metal/Metal_728.jpg,metal,metal,0.7787
+Metal/Metal_729.jpg,metal,trash,0.3825
+Metal/Metal_73.jpg,metal,metal,0.7526
+Metal/Metal_730.jpg,metal,metal,0.8375
+Metal/Metal_731.jpg,metal,metal,0.6018
+Metal/Metal_732.jpg,metal,metal,0.8389
+Metal/Metal_733.jpg,metal,metal,0.3266
+Metal/Metal_734.jpg,metal,metal,0.6306
+Metal/Metal_735.jpg,metal,metal,0.9025
+Metal/Metal_736.jpg,metal,trash,0.4103
+Metal/Metal_737.jpg,metal,trash,0.4209
+Metal/Metal_738.jpg,metal,metal,0.7262
+Metal/Metal_739.jpg,metal,metal,0.9205
+Metal/Metal_74.jpg,metal,metal,0.6498
+Metal/Metal_740.jpg,metal,trash,0.8844
+Metal/Metal_741.jpg,metal,metal,0.66
+Metal/Metal_742.jpg,metal,metal,0.9287
+Metal/Metal_743.jpg,metal,metal,0.6302
+Metal/Metal_744.jpg,metal,metal,0.9285
+Metal/Metal_745.jpg,metal,metal,0.573
+Metal/Metal_746.jpg,metal,trash,0.5439
+Metal/Metal_747.jpg,metal,trash,0.5437
+Metal/Metal_748.jpg,metal,metal,0.4835
+Metal/Metal_749.jpg,metal,metal,0.4961
+Metal/Metal_75.jpg,metal,metal,0.8287
+Metal/Metal_750.jpg,metal,metal,0.9247
+Metal/Metal_751.jpg,metal,trash,0.6745
+Metal/Metal_752.jpg,metal,trash,0.8813
+Metal/Metal_753.jpg,metal,trash,0.8275
+Metal/Metal_754.jpg,metal,trash,0.7798
+Metal/Metal_755.jpg,metal,trash,0.5339
+Metal/Metal_756.jpg,metal,metal,0.8186
+Metal/Metal_757.jpg,metal,plastic,0.7784
+Metal/Metal_758.jpg,metal,metal,0.911
+Metal/Metal_759.jpg,metal,metal,0.9486
+Metal/Metal_76.jpg,metal,metal,0.8779
+Metal/Metal_760.jpg,metal,metal,0.4762
+Metal/Metal_761.jpg,metal,plastic,0.6535
+Metal/Metal_762.jpg,metal,metal,0.6618
+Metal/Metal_763.jpg,metal,metal,0.9405
+Metal/Metal_764.jpg,metal,metal,0.7179
+Metal/Metal_765.jpg,metal,metal,0.8613
+Metal/Metal_766.jpg,metal,metal,0.9315
+Metal/Metal_767.jpg,metal,metal,0.8811
+Metal/Metal_768.jpg,metal,trash,0.5181
+Metal/Metal_769.jpg,metal,trash,0.6544
+Metal/Metal_77.jpg,metal,metal,0.4459
+Metal/Metal_770.jpg,metal,metal,0.9232
+Metal/Metal_771.jpg,metal,metal,0.7605
+Metal/Metal_772.jpg,metal,metal,0.8344
+Metal/Metal_773.jpg,metal,metal,0.9423
+Metal/Metal_774.jpg,metal,metal,0.9308
+Metal/Metal_775.jpg,metal,metal,0.9501
+Metal/Metal_776.jpg,metal,metal,0.8216
+Metal/Metal_777.jpg,metal,metal,0.722
+Metal/Metal_778.jpg,metal,metal,0.588
+Metal/Metal_779.jpg,metal,metal,0.6326
+Metal/Metal_78.jpg,metal,metal,0.8366
+Metal/Metal_780.jpg,metal,trash,0.8916
+Metal/Metal_781.jpg,metal,metal,0.8305
+Metal/Metal_782.jpg,metal,metal,0.7616
+Metal/Metal_783.jpg,metal,trash,0.6642
+Metal/Metal_784.jpg,metal,metal,0.7256
+Metal/Metal_785.jpg,metal,metal,0.8235
+Metal/Metal_786.jpg,metal,metal,0.7819
+Metal/Metal_787.jpg,metal,metal,0.436
+Metal/Metal_788.jpg,metal,metal,0.9365
+Metal/Metal_789.jpg,metal,metal,0.8817
+Metal/Metal_79.jpg,metal,metal,0.42
+Metal/Metal_790.jpg,metal,metal,0.8674
+Metal/Metal_8.jpg,metal,metal,0.8463
+Metal/Metal_80.jpg,metal,metal,0.7919
+Metal/Metal_81.jpg,metal,metal,0.8883
+Metal/Metal_82.jpg,metal,metal,0.5783
+Metal/Metal_83.jpg,metal,plastic,0.2946
+Metal/Metal_84.jpg,metal,metal,0.9148
+Metal/Metal_85.jpg,metal,metal,0.8982
+Metal/Metal_86.jpg,metal,metal,0.8575
+Metal/Metal_87.jpg,metal,metal,0.8705
+Metal/Metal_88.jpg,metal,metal,0.8748
+Metal/Metal_89.jpg,metal,metal,0.5109
+Metal/Metal_9.jpg,metal,metal,0.9195
+Metal/Metal_90.jpg,metal,metal,0.4276
+Metal/Metal_91.jpg,metal,metal,0.935
+Metal/Metal_92.jpg,metal,metal,0.9258
+Metal/Metal_93.jpg,metal,metal,0.9103
+Metal/Metal_94.jpg,metal,metal,0.8946
+Metal/Metal_95.jpg,metal,metal,0.9104
+Metal/Metal_96.jpg,metal,metal,0.9301
+Metal/Metal_97.jpg,metal,metal,0.8916
+Metal/Metal_98.jpg,metal,metal,0.8788
+Metal/Metal_99.jpg,metal,trash,0.8262
+Paper/Paper_1.jpg,paper,paper,0.4764
+Paper/Paper_10.jpg,paper,paper,0.8865
+Paper/Paper_100.jpg,paper,plastic,0.4402
+Paper/Paper_101.jpg,paper,paper,0.918
+Paper/Paper_102.jpg,paper,cardboard,0.3929
+Paper/Paper_103.jpg,paper,paper,0.71
+Paper/Paper_104.jpg,paper,paper,0.8784
+Paper/Paper_105.jpg,paper,paper,0.3889
+Paper/Paper_106.jpg,paper,trash,0.5964
+Paper/Paper_107.jpg,paper,paper,0.6311
+Paper/Paper_108.jpg,paper,trash,0.7586
+Paper/Paper_109.jpg,paper,trash,0.4279
+Paper/Paper_11.jpg,paper,trash,0.7587
+Paper/Paper_110.jpg,paper,paper,0.8373
+Paper/Paper_111.jpg,paper,paper,0.8282
+Paper/Paper_112.jpg,paper,paper,0.6558
+Paper/Paper_113.jpg,paper,paper,0.9031
+Paper/Paper_114.jpg,paper,paper,0.972
+Paper/Paper_115.jpg,paper,paper,0.8572
+Paper/Paper_116.jpg,paper,paper,0.8495
+Paper/Paper_117.jpg,paper,paper,0.8833
+Paper/Paper_118.jpg,paper,paper,0.9234
+Paper/Paper_119.jpg,paper,paper,0.8257
+Paper/Paper_12.jpg,paper,paper,0.8706
+Paper/Paper_120.jpg,paper,paper,0.8783
+Paper/Paper_121.jpg,paper,paper,0.8201
+Paper/Paper_122.jpg,paper,cardboard,0.4666
+Paper/Paper_123.jpg,paper,trash,0.7704
+Paper/Paper_124.jpg,paper,paper,0.916
+Paper/Paper_125.jpg,paper,trash,0.5266
+Paper/Paper_126.jpg,paper,trash,0.5263
+Paper/Paper_127.jpg,paper,paper,0.6412
+Paper/Paper_128.jpg,paper,trash,0.7925
+Paper/Paper_129.jpg,paper,paper,0.4026
+Paper/Paper_13.jpg,paper,paper,0.9363
+Paper/Paper_130.jpg,paper,paper,0.6536
+Paper/Paper_131.jpg,paper,paper,0.9006
+Paper/Paper_132.jpg,paper,paper,0.7327
+Paper/Paper_133.jpg,paper,paper,0.7032
+Paper/Paper_134.jpg,paper,paper,0.9359
+Paper/Paper_135.jpg,paper,paper,0.9299
+Paper/Paper_136.jpg,paper,paper,0.3768
+Paper/Paper_137.jpg,paper,paper,0.6295
+Paper/Paper_138.jpg,paper,metal,0.5074
+Paper/Paper_139.jpg,paper,metal,0.3229
+Paper/Paper_14.jpg,paper,paper,0.911
+Paper/Paper_140.jpg,paper,paper,0.5707
+Paper/Paper_141.jpg,paper,paper,0.8936
+Paper/Paper_142.jpg,paper,paper,0.5684
+Paper/Paper_143.jpg,paper,metal,0.7205
+Paper/Paper_144.jpg,paper,paper,0.5836
+Paper/Paper_145.jpg,paper,plastic,0.4161
+Paper/Paper_146.jpg,paper,paper,0.9148
+Paper/Paper_147.jpg,paper,plastic,0.8269
+Paper/Paper_148.jpg,paper,paper,0.8243
+Paper/Paper_149.jpg,paper,paper,0.4706
+Paper/Paper_15.jpg,paper,paper,0.9024
+Paper/Paper_150.jpg,paper,plastic,0.4523
+Paper/Paper_151.jpg,paper,paper,0.9335
+Paper/Paper_152.jpg,paper,plastic,0.5889
+Paper/Paper_153.jpg,paper,trash,0.6081
+Paper/Paper_154.jpg,paper,trash,0.8079
+Paper/Paper_155.jpg,paper,paper,0.615
+Paper/Paper_156.jpg,paper,paper,0.4062
+Paper/Paper_157.jpg,paper,paper,0.9465
+Paper/Paper_158.jpg,paper,paper,0.5379
+Paper/Paper_159.jpg,paper,paper,0.7599
+Paper/Paper_16.jpg,paper,paper,0.6858
+Paper/Paper_160.jpg,paper,paper,0.4237
+Paper/Paper_161.jpg,paper,paper,0.6096
+Paper/Paper_162.jpg,paper,paper,0.7031
+Paper/Paper_163.jpg,paper,trash,0.8571
+Paper/Paper_164.jpg,paper,paper,0.8757
+Paper/Paper_165.jpg,paper,trash,0.7441
+Paper/Paper_166.jpg,paper,trash,0.6632
+Paper/Paper_167.jpg,paper,trash,0.6562
+Paper/Paper_168.jpg,paper,paper,0.6584
+Paper/Paper_169.jpg,paper,trash,0.6145
+Paper/Paper_17.jpg,paper,trash,0.4293
+Paper/Paper_170.jpg,paper,paper,0.7994
+Paper/Paper_171.jpg,paper,plastic,0.4701
+Paper/Paper_172.jpg,paper,paper,0.5112
+Paper/Paper_173.jpg,paper,trash,0.6218
+Paper/Paper_174.jpg,paper,paper,0.4339
+Paper/Paper_175.jpg,paper,trash,0.4702
+Paper/Paper_176.jpg,paper,paper,0.7559
+Paper/Paper_177.jpg,paper,paper,0.8761
+Paper/Paper_178.jpg,paper,cardboard,0.4471
+Paper/Paper_179.jpg,paper,paper,0.9074
+Paper/Paper_18.jpg,paper,paper,0.9602
+Paper/Paper_180.jpg,paper,paper,0.7367
+Paper/Paper_181.jpg,paper,paper,0.4814
+Paper/Paper_182.jpg,paper,paper,0.8206
+Paper/Paper_183.jpg,paper,paper,0.4873
+Paper/Paper_184.jpg,paper,paper,0.8298
+Paper/Paper_185.jpg,paper,paper,0.4912
+Paper/Paper_186.jpg,paper,paper,0.4878
+Paper/Paper_187.jpg,paper,plastic,0.5377
+Paper/Paper_188.jpg,paper,plastic,0.3837
+Paper/Paper_189.jpg,paper,paper,0.5231
+Paper/Paper_19.jpg,paper,paper,0.9263
+Paper/Paper_190.jpg,paper,paper,0.7185
+Paper/Paper_191.jpg,paper,paper,0.8767
+Paper/Paper_192.jpg,paper,plastic,0.3647
+Paper/Paper_193.jpg,paper,paper,0.6361
+Paper/Paper_194.jpg,paper,paper,0.7203
+Paper/Paper_195.jpg,paper,plastic,0.4243
+Paper/Paper_196.jpg,paper,plastic,0.5098
+Paper/Paper_197.jpg,paper,paper,0.3398
+Paper/Paper_198.jpg,paper,paper,0.757
+Paper/Paper_199.jpg,paper,trash,0.7092
+Paper/Paper_2.jpg,paper,paper,0.9107
+Paper/Paper_20.jpg,paper,paper,0.8021
+Paper/Paper_200.jpg,paper,paper,0.753
+Paper/Paper_201.jpg,paper,paper,0.8464
+Paper/Paper_202.jpg,paper,paper,0.7187
+Paper/Paper_203.jpg,paper,paper,0.283
+Paper/Paper_204.jpg,paper,metal,0.373
+Paper/Paper_205.jpg,paper,paper,0.727
+Paper/Paper_206.jpg,paper,trash,0.6749
+Paper/Paper_207.jpg,paper,paper,0.8992
+Paper/Paper_208.jpg,paper,paper,0.7764
+Paper/Paper_209.jpg,paper,trash,0.7165
+Paper/Paper_21.jpg,paper,paper,0.7439
+Paper/Paper_210.jpg,paper,trash,0.4449
+Paper/Paper_211.jpg,paper,paper,0.8578
+Paper/Paper_212.jpg,paper,paper,0.915
+Paper/Paper_213.jpg,paper,trash,0.5665
+Paper/Paper_214.jpg,paper,paper,0.8143
+Paper/Paper_215.jpg,paper,paper,0.8236
+Paper/Paper_216.jpg,paper,paper,0.8642
+Paper/Paper_217.jpg,paper,paper,0.7774
+Paper/Paper_218.jpg,paper,trash,0.5786
+Paper/Paper_219.jpg,paper,paper,0.8286
+Paper/Paper_22.jpg,paper,paper,0.6685
+Paper/Paper_220.jpg,paper,paper,0.8784
+Paper/Paper_221.jpg,paper,paper,0.7377
+Paper/Paper_222.jpg,paper,trash,0.8986
+Paper/Paper_223.jpg,paper,paper,0.8654
+Paper/Paper_224.jpg,paper,paper,0.7662
+Paper/Paper_225.jpg,paper,trash,0.9605
+Paper/Paper_226.jpg,paper,paper,0.6129
+Paper/Paper_227.jpg,paper,paper,0.5997
+Paper/Paper_228.jpg,paper,paper,0.9247
+Paper/Paper_229.jpg,paper,paper,0.4111
+Paper/Paper_23.jpg,paper,paper,0.6954
+Paper/Paper_230.jpg,paper,trash,0.5711
+Paper/Paper_231.jpg,paper,paper,0.9132
+Paper/Paper_232.jpg,paper,trash,0.3706
+Paper/Paper_233.jpg,paper,cardboard,0.4639
+Paper/Paper_234.jpg,paper,trash,0.6496
+Paper/Paper_235.jpg,paper,paper,0.9133
+Paper/Paper_236.jpg,paper,paper,0.584
+Paper/Paper_237.jpg,paper,paper,0.8632
+Paper/Paper_238.jpg,paper,metal,0.5478
+Paper/Paper_239.jpg,paper,paper,0.7214
+Paper/Paper_24.jpg,paper,paper,0.8482
+Paper/Paper_240.jpg,paper,metal,0.7576
+Paper/Paper_241.jpg,paper,paper,0.9517
+Paper/Paper_242.jpg,paper,trash,0.8508
+Paper/Paper_243.jpg,paper,trash,0.485
+Paper/Paper_244.jpg,paper,trash,0.5559
+Paper/Paper_245.jpg,paper,trash,0.4452
+Paper/Paper_246.jpg,paper,paper,0.5747
+Paper/Paper_247.jpg,paper,trash,0.4655
+Paper/Paper_248.jpg,paper,trash,0.5923
+Paper/Paper_249.jpg,paper,trash,0.4236
+Paper/Paper_25.jpg,paper,paper,0.8746
+Paper/Paper_250.jpg,paper,trash,0.4614
+Paper/Paper_251.jpg,paper,trash,0.436
+Paper/Paper_252.jpg,paper,trash,0.9526
+Paper/Paper_253.jpg,paper,trash,0.878
+Paper/Paper_254.jpg,paper,trash,0.9457
+Paper/Paper_255.jpg,paper,paper,0.467
+Paper/Paper_256.jpg,paper,trash,0.7384
+Paper/Paper_257.jpg,paper,paper,0.5687
+Paper/Paper_258.jpg,paper,plastic,0.3273
+Paper/Paper_259.jpg,paper,trash,0.4497
+Paper/Paper_26.jpg,paper,paper,0.2921
+Paper/Paper_260.jpg,paper,metal,0.3336
+Paper/Paper_261.jpg,paper,trash,0.8346
+Paper/Paper_262.jpg,paper,trash,0.9115
+Paper/Paper_263.jpg,paper,trash,0.9568
+Paper/Paper_264.jpg,paper,paper,0.5182
+Paper/Paper_265.jpg,paper,paper,0.4644
+Paper/Paper_266.jpg,paper,trash,0.6454
+Paper/Paper_267.jpg,paper,paper,0.5556
+Paper/Paper_268.jpg,paper,paper,0.921
+Paper/Paper_269.jpg,paper,trash,0.519
+Paper/Paper_27.jpg,paper,trash,0.5704
+Paper/Paper_270.jpg,paper,paper,0.6962
+Paper/Paper_271.jpg,paper,trash,0.5405
+Paper/Paper_272.jpg,paper,trash,0.7478
+Paper/Paper_273.jpg,paper,trash,0.6545
+Paper/Paper_274.jpg,paper,paper,0.8875
+Paper/Paper_275.jpg,paper,trash,0.7357
+Paper/Paper_276.jpg,paper,trash,0.8284
+Paper/Paper_277.jpg,paper,trash,0.5494
+Paper/Paper_278.jpg,paper,trash,0.574
+Paper/Paper_279.jpg,paper,paper,0.7087
+Paper/Paper_28.jpg,paper,paper,0.856
+Paper/Paper_280.jpg,paper,trash,0.6475
+Paper/Paper_281.jpg,paper,paper,0.7583
+Paper/Paper_282.jpg,paper,paper,0.7752
+Paper/Paper_283.jpg,paper,cardboard,0.5612
+Paper/Paper_284.jpg,paper,cardboard,0.8782
+Paper/Paper_285.jpg,paper,trash,0.6352
+Paper/Paper_286.jpg,paper,trash,0.8654
+Paper/Paper_287.jpg,paper,cardboard,0.6786
+Paper/Paper_288.jpg,paper,paper,0.8741
+Paper/Paper_289.jpg,paper,paper,0.9695
+Paper/Paper_29.jpg,paper,paper,0.7451
+Paper/Paper_290.jpg,paper,paper,0.8469
+Paper/Paper_291.jpg,paper,paper,0.8801
+Paper/Paper_292.jpg,paper,metal,0.4004
+Paper/Paper_293.jpg,paper,trash,0.8173
+Paper/Paper_294.jpg,paper,trash,0.6865
+Paper/Paper_295.jpg,paper,plastic,0.5065
+Paper/Paper_296.jpg,paper,paper,0.8739
+Paper/Paper_297.jpg,paper,paper,0.7716
+Paper/Paper_298.jpg,paper,paper,0.6862
+Paper/Paper_299.jpg,paper,paper,0.748
+Paper/Paper_3.jpg,paper,paper,0.7568
+Paper/Paper_30.jpg,paper,trash,0.8949
+Paper/Paper_300.jpg,paper,trash,0.6274
+Paper/Paper_301.jpg,paper,paper,0.9305
+Paper/Paper_302.jpg,paper,paper,0.81
+Paper/Paper_303.jpg,paper,paper,0.5348
+Paper/Paper_304.jpg,paper,trash,0.9285
+Paper/Paper_305.jpg,paper,paper,0.8115
+Paper/Paper_306.jpg,paper,trash,0.6965
+Paper/Paper_307.jpg,paper,paper,0.9413
+Paper/Paper_308.jpg,paper,paper,0.8758
+Paper/Paper_309.jpg,paper,metal,0.7106
+Paper/Paper_31.jpg,paper,paper,0.892
+Paper/Paper_310.jpg,paper,cardboard,0.2529
+Paper/Paper_311.jpg,paper,paper,0.9058
+Paper/Paper_312.jpg,paper,paper,0.8882
+Paper/Paper_313.jpg,paper,paper,0.8428
+Paper/Paper_314.jpg,paper,paper,0.9051
+Paper/Paper_315.jpg,paper,paper,0.8893
+Paper/Paper_316.jpg,paper,paper,0.8045
+Paper/Paper_317.jpg,paper,paper,0.4748
+Paper/Paper_318.jpg,paper,paper,0.673
+Paper/Paper_319.jpg,paper,paper,0.8576
+Paper/Paper_32.jpg,paper,paper,0.8528
+Paper/Paper_320.jpg,paper,trash,0.7617
+Paper/Paper_321.jpg,paper,paper,0.5643
+Paper/Paper_322.jpg,paper,paper,0.6117
+Paper/Paper_323.jpg,paper,paper,0.7764
+Paper/Paper_324.jpg,paper,trash,0.6846
+Paper/Paper_325.jpg,paper,paper,0.4469
+Paper/Paper_326.jpg,paper,trash,0.924
+Paper/Paper_327.jpg,paper,trash,0.9093
+Paper/Paper_328.jpg,paper,paper,0.6188
+Paper/Paper_329.jpg,paper,paper,0.9139
+Paper/Paper_33.jpg,paper,paper,0.537
+Paper/Paper_330.jpg,paper,trash,0.4368
+Paper/Paper_331.jpg,paper,trash,0.8801
+Paper/Paper_332.jpg,paper,trash,0.9086
+Paper/Paper_333.jpg,paper,paper,0.7592
+Paper/Paper_334.jpg,paper,paper,0.8998
+Paper/Paper_335.jpg,paper,paper,0.7687
+Paper/Paper_336.jpg,paper,paper,0.4946
+Paper/Paper_337.jpg,paper,trash,0.5694
+Paper/Paper_338.jpg,paper,paper,0.8088
+Paper/Paper_339.jpg,paper,paper,0.674
+Paper/Paper_34.jpg,paper,paper,0.878
+Paper/Paper_340.jpg,paper,trash,0.8831
+Paper/Paper_341.jpg,paper,paper,0.8884
+Paper/Paper_342.jpg,paper,cardboard,0.4857
+Paper/Paper_343.jpg,paper,paper,0.8853
+Paper/Paper_344.jpg,paper,paper,0.3754
+Paper/Paper_345.jpg,paper,plastic,0.4608
+Paper/Paper_346.jpg,paper,paper,0.7933
+Paper/Paper_347.jpg,paper,paper,0.7207
+Paper/Paper_348.jpg,paper,paper,0.9375
+Paper/Paper_349.jpg,paper,paper,0.7074
+Paper/Paper_35.jpg,paper,paper,0.536
+Paper/Paper_350.jpg,paper,paper,0.5294
+Paper/Paper_351.jpg,paper,paper,0.5375
+Paper/Paper_352.jpg,paper,paper,0.924
+Paper/Paper_353.jpg,paper,paper,0.9389
+Paper/Paper_354.jpg,paper,trash,0.4447
+Paper/Paper_355.jpg,paper,paper,0.4564
+Paper/Paper_356.jpg,paper,paper,0.8926
+Paper/Paper_357.jpg,paper,paper,0.8398
+Paper/Paper_358.jpg,paper,paper,0.9154
+Paper/Paper_359.jpg,paper,paper,0.9533
+Paper/Paper_36.jpg,paper,paper,0.8149
+Paper/Paper_360.jpg,paper,paper,0.6982
+Paper/Paper_361.jpg,paper,paper,0.9537
+Paper/Paper_362.jpg,paper,paper,0.9101
+Paper/Paper_363.jpg,paper,paper,0.9238
+Paper/Paper_364.jpg,paper,paper,0.9338
+Paper/Paper_365.jpg,paper,trash,0.3747
+Paper/Paper_366.jpg,paper,paper,0.857
+Paper/Paper_367.jpg,paper,plastic,0.4648
+Paper/Paper_368.jpg,paper,paper,0.6886
+Paper/Paper_369.jpg,paper,paper,0.8146
+Paper/Paper_37.jpg,paper,paper,0.8538
+Paper/Paper_370.jpg,paper,paper,0.8802
+Paper/Paper_371.jpg,paper,paper,0.8523
+Paper/Paper_372.jpg,paper,paper,0.8249
+Paper/Paper_373.jpg,paper,paper,0.9476
+Paper/Paper_374.jpg,paper,paper,0.486
+Paper/Paper_375.jpg,paper,paper,0.8809
+Paper/Paper_376.jpg,paper,paper,0.9549
+Paper/Paper_377.jpg,paper,trash,0.4452
+Paper/Paper_378.jpg,paper,paper,0.9538
+Paper/Paper_379.jpg,paper,paper,0.9087
+Paper/Paper_38.jpg,paper,paper,0.4653
+Paper/Paper_380.jpg,paper,paper,0.9123
+Paper/Paper_381.jpg,paper,paper,0.9003
+Paper/Paper_382.jpg,paper,paper,0.9435
+Paper/Paper_383.jpg,paper,paper,0.8972
+Paper/Paper_384.jpg,paper,paper,0.9477
+Paper/Paper_385.jpg,paper,paper,0.5104
+Paper/Paper_386.jpg,paper,paper,0.7699
+Paper/Paper_387.jpg,paper,paper,0.6543
+Paper/Paper_388.jpg,paper,trash,0.7619
+Paper/Paper_389.jpg,paper,plastic,0.2833
+Paper/Paper_39.jpg,paper,paper,0.7296
+Paper/Paper_390.jpg,paper,paper,0.814
+Paper/Paper_391.jpg,paper,paper,0.9185
+Paper/Paper_392.jpg,paper,paper,0.679
+Paper/Paper_393.jpg,paper,paper,0.9291
+Paper/Paper_394.jpg,paper,paper,0.9546
+Paper/Paper_395.jpg,paper,paper,0.8057
+Paper/Paper_396.jpg,paper,paper,0.8013
+Paper/Paper_397.jpg,paper,trash,0.5343
+Paper/Paper_398.jpg,paper,paper,0.9333
+Paper/Paper_399.jpg,paper,paper,0.8604
+Paper/Paper_4.jpg,paper,paper,0.8616
+Paper/Paper_40.jpg,paper,trash,0.4876
+Paper/Paper_400.jpg,paper,paper,0.7176
+Paper/Paper_401.jpg,paper,paper,0.8085
+Paper/Paper_402.jpg,paper,paper,0.6285
+Paper/Paper_403.jpg,paper,trash,0.8631
+Paper/Paper_404.jpg,paper,trash,0.5263
+Paper/Paper_405.jpg,paper,trash,0.7196
+Paper/Paper_406.jpg,paper,trash,0.8711
+Paper/Paper_407.jpg,paper,paper,0.3855
+Paper/Paper_408.jpg,paper,paper,0.5184
+Paper/Paper_409.jpg,paper,trash,0.3603
+Paper/Paper_41.jpg,paper,paper,0.8095
+Paper/Paper_410.jpg,paper,cardboard,0.3892
+Paper/Paper_411.jpg,paper,paper,0.8501
+Paper/Paper_412.jpg,paper,paper,0.9429
+Paper/Paper_413.jpg,paper,cardboard,0.3419
+Paper/Paper_414.jpg,paper,paper,0.9409
+Paper/Paper_415.jpg,paper,paper,0.7846
+Paper/Paper_416.jpg,paper,paper,0.9028
+Paper/Paper_417.jpg,paper,paper,0.4537
+Paper/Paper_418.jpg,paper,paper,0.7739
+Paper/Paper_419.jpg,paper,paper,0.8458
+Paper/Paper_42.jpg,paper,paper,0.9401
+Paper/Paper_420.jpg,paper,paper,0.8266
+Paper/Paper_421.jpg,paper,paper,0.8696
+Paper/Paper_422.jpg,paper,paper,0.7567
+Paper/Paper_423.jpg,paper,paper,0.8514
+Paper/Paper_424.jpg,paper,trash,0.6861
+Paper/Paper_425.jpg,paper,trash,0.6436
+Paper/Paper_426.jpg,paper,plastic,0.4374
+Paper/Paper_427.jpg,paper,paper,0.9183
+Paper/Paper_428.jpg,paper,plastic,0.4043
+Paper/Paper_429.jpg,paper,paper,0.667
+Paper/Paper_43.jpg,paper,paper,0.9382
+Paper/Paper_430.jpg,paper,paper,0.3867
+Paper/Paper_431.jpg,paper,paper,0.737
+Paper/Paper_432.jpg,paper,plastic,0.3743
+Paper/Paper_433.jpg,paper,paper,0.4651
+Paper/Paper_434.jpg,paper,paper,0.879
+Paper/Paper_435.jpg,paper,paper,0.8772
+Paper/Paper_436.jpg,paper,paper,0.9462
+Paper/Paper_437.jpg,paper,paper,0.7927
+Paper/Paper_438.jpg,paper,paper,0.7643
+Paper/Paper_439.jpg,paper,paper,0.9382
+Paper/Paper_44.jpg,paper,paper,0.9579
+Paper/Paper_440.jpg,paper,paper,0.8865
+Paper/Paper_441.jpg,paper,paper,0.9419
+Paper/Paper_442.jpg,paper,paper,0.6325
+Paper/Paper_443.jpg,paper,paper,0.6515
+Paper/Paper_444.jpg,paper,paper,0.8382
+Paper/Paper_445.jpg,paper,paper,0.8917
+Paper/Paper_446.jpg,paper,paper,0.8059
+Paper/Paper_447.jpg,paper,paper,0.8897
+Paper/Paper_448.jpg,paper,paper,0.8071
+Paper/Paper_449.jpg,paper,paper,0.7887
+Paper/Paper_45.jpg,paper,paper,0.8295
+Paper/Paper_450.jpg,paper,paper,0.8141
+Paper/Paper_451.jpg,paper,plastic,0.5999
+Paper/Paper_452.jpg,paper,paper,0.8873
+Paper/Paper_453.jpg,paper,paper,0.9054
+Paper/Paper_454.jpg,paper,paper,0.4928
+Paper/Paper_455.jpg,paper,trash,0.7885
+Paper/Paper_456.jpg,paper,paper,0.3924
+Paper/Paper_457.jpg,paper,paper,0.7931
+Paper/Paper_458.jpg,paper,trash,0.9706
+Paper/Paper_459.jpg,paper,paper,0.9683
+Paper/Paper_46.jpg,paper,paper,0.9194
+Paper/Paper_460.jpg,paper,paper,0.8466
+Paper/Paper_461.jpg,paper,trash,0.4912
+Paper/Paper_462.jpg,paper,paper,0.7701
+Paper/Paper_463.jpg,paper,paper,0.83
+Paper/Paper_464.jpg,paper,paper,0.7369
+Paper/Paper_465.jpg,paper,paper,0.7935
+Paper/Paper_466.jpg,paper,cardboard,0.455
+Paper/Paper_467.jpg,paper,paper,0.8849
+Paper/Paper_468.jpg,paper,paper,0.9313
+Paper/Paper_469.jpg,paper,paper,0.8688
+Paper/Paper_47.jpg,paper,paper,0.9231
+Paper/Paper_470.jpg,paper,paper,0.7731
+Paper/Paper_471.jpg,paper,paper,0.8995
+Paper/Paper_472.jpg,paper,paper,0.9095
+Paper/Paper_473.jpg,paper,trash,0.9108
+Paper/Paper_474.jpg,paper,paper,0.9595
+Paper/Paper_475.jpg,paper,paper,0.9382
+Paper/Paper_476.jpg,paper,paper,0.8272
+Paper/Paper_477.jpg,paper,trash,0.4867
+Paper/Paper_478.jpg,paper,paper,0.753
+Paper/Paper_479.jpg,paper,paper,0.574
+Paper/Paper_48.jpg,paper,paper,0.947
+Paper/Paper_480.jpg,paper,trash,0.7609
+Paper/Paper_481.jpg,paper,paper,0.782
+Paper/Paper_482.jpg,paper,paper,0.6622
+Paper/Paper_483.jpg,paper,paper,0.6669
+Paper/Paper_484.jpg,paper,paper,0.564
+Paper/Paper_485.jpg,paper,paper,0.9513
+Paper/Paper_486.jpg,paper,paper,0.8831
+Paper/Paper_487.jpg,paper,paper,0.6513
+Paper/Paper_488.jpg,paper,paper,0.581
+Paper/Paper_489.jpg,paper,trash,0.7497
+Paper/Paper_49.jpg,paper,paper,0.7813
+Paper/Paper_490.jpg,paper,paper,0.7815
+Paper/Paper_491.jpg,paper,trash,0.6937
+Paper/Paper_492.jpg,paper,paper,0.4511
+Paper/Paper_493.jpg,paper,trash,0.4572
+Paper/Paper_494.jpg,paper,trash,0.8667
+Paper/Paper_495.jpg,paper,trash,0.7714
+Paper/Paper_496.jpg,paper,trash,0.7402
+Paper/Paper_497.jpg,paper,paper,0.873
+Paper/Paper_498.jpg,paper,paper,0.8838
+Paper/Paper_499.jpg,paper,trash,0.3453
+Paper/Paper_5.jpg,paper,paper,0.8247
+Paper/Paper_50.jpg,paper,paper,0.9023
+Paper/Paper_500.jpg,paper,trash,0.4462
+Paper/Paper_51.jpg,paper,paper,0.7785
+Paper/Paper_52.jpg,paper,paper,0.8659
+Paper/Paper_53.jpg,paper,paper,0.9671
+Paper/Paper_54.jpg,paper,paper,0.888
+Paper/Paper_55.jpg,paper,paper,0.9603
+Paper/Paper_56.jpg,paper,paper,0.9089
+Paper/Paper_57.jpg,paper,paper,0.8501
+Paper/Paper_58.jpg,paper,trash,0.478
+Paper/Paper_59.jpg,paper,paper,0.5283
+Paper/Paper_6.jpg,paper,paper,0.9532
+Paper/Paper_60.jpg,paper,paper,0.9089
+Paper/Paper_61.jpg,paper,paper,0.9333
+Paper/Paper_62.jpg,paper,paper,0.8277
+Paper/Paper_63.jpg,paper,paper,0.5637
+Paper/Paper_64.jpg,paper,paper,0.8301
+Paper/Paper_65.jpg,paper,paper,0.8036
+Paper/Paper_66.jpg,paper,paper,0.7856
+Paper/Paper_67.jpg,paper,paper,0.5396
+Paper/Paper_68.jpg,paper,paper,0.9006
+Paper/Paper_69.jpg,paper,paper,0.8475
+Paper/Paper_7.jpg,paper,paper,0.803
+Paper/Paper_70.jpg,paper,paper,0.928
+Paper/Paper_71.jpg,paper,paper,0.8903
+Paper/Paper_72.jpg,paper,paper,0.8306
+Paper/Paper_73.jpg,paper,paper,0.5411
+Paper/Paper_74.jpg,paper,trash,0.5216
+Paper/Paper_75.jpg,paper,paper,0.6435
+Paper/Paper_76.jpg,paper,paper,0.9562
+Paper/Paper_77.jpg,paper,paper,0.9608
+Paper/Paper_78.jpg,paper,paper,0.9599
+Paper/Paper_79.jpg,paper,trash,0.4579
+Paper/Paper_8.jpg,paper,trash,0.3743
+Paper/Paper_80.jpg,paper,trash,0.8633
+Paper/Paper_81.jpg,paper,paper,0.8858
+Paper/Paper_82.jpg,paper,paper,0.9292
+Paper/Paper_83.jpg,paper,paper,0.9299
+Paper/Paper_84.jpg,paper,trash,0.6463
+Paper/Paper_85.jpg,paper,paper,0.9155
+Paper/Paper_86.jpg,paper,paper,0.3932
+Paper/Paper_87.jpg,paper,paper,0.7898
+Paper/Paper_88.jpg,paper,paper,0.8665
+Paper/Paper_89.jpg,paper,paper,0.7398
+Paper/Paper_9.jpg,paper,paper,0.9498
+Paper/Paper_90.jpg,paper,paper,0.9556
+Paper/Paper_91.jpg,paper,paper,0.7923
+Paper/Paper_92.jpg,paper,paper,0.8678
+Paper/Paper_93.jpg,paper,paper,0.5267
+Paper/Paper_94.jpg,paper,paper,0.553
+Paper/Paper_95.jpg,paper,paper,0.9022
+Paper/Paper_96.jpg,paper,paper,0.8559
+Paper/Paper_97.jpg,paper,trash,0.4635
+Paper/Paper_98.jpg,paper,paper,0.7923
+Paper/Paper_99.jpg,paper,paper,0.6485
+Plastic/Plastic_1.jpg,plastic,plastic,0.8748
+Plastic/Plastic_10.jpg,plastic,glass,0.6072
+Plastic/Plastic_100.jpg,plastic,plastic,0.8179
+Plastic/Plastic_101.jpg,plastic,plastic,0.9328
+Plastic/Plastic_102.jpg,plastic,plastic,0.5382
+Plastic/Plastic_103.jpg,plastic,plastic,0.6514
+Plastic/Plastic_104.jpg,plastic,plastic,0.8854
+Plastic/Plastic_105.jpg,plastic,plastic,0.7228
+Plastic/Plastic_106.jpg,plastic,glass,0.4082
+Plastic/Plastic_107.jpg,plastic,plastic,0.6277
+Plastic/Plastic_108.jpg,plastic,metal,0.3255
+Plastic/Plastic_109.jpg,plastic,trash,0.3673
+Plastic/Plastic_11.jpg,plastic,plastic,0.7879
+Plastic/Plastic_110.jpg,plastic,paper,0.8094
+Plastic/Plastic_111.jpg,plastic,paper,0.6492
+Plastic/Plastic_112.jpg,plastic,plastic,0.5044
+Plastic/Plastic_113.jpg,plastic,plastic,0.8442
+Plastic/Plastic_114.jpg,plastic,paper,0.5138
+Plastic/Plastic_115.jpg,plastic,plastic,0.4808
+Plastic/Plastic_116.jpg,plastic,plastic,0.7088
+Plastic/Plastic_117.jpg,plastic,paper,0.4464
+Plastic/Plastic_118.jpg,plastic,paper,0.429
+Plastic/Plastic_119.jpg,plastic,trash,0.502
+Plastic/Plastic_12.jpg,plastic,metal,0.6019
+Plastic/Plastic_120.jpg,plastic,glass,0.4759
+Plastic/Plastic_121.jpg,plastic,metal,0.3775
+Plastic/Plastic_122.jpg,plastic,trash,0.8968
+Plastic/Plastic_123.jpg,plastic,trash,0.3476
+Plastic/Plastic_124.jpg,plastic,plastic,0.3048
+Plastic/Plastic_125.jpg,plastic,trash,0.5325
+Plastic/Plastic_126.jpg,plastic,trash,0.5904
+Plastic/Plastic_127.jpg,plastic,trash,0.3485
+Plastic/Plastic_128.jpg,plastic,plastic,0.4068
+Plastic/Plastic_129.jpg,plastic,plastic,0.5119
+Plastic/Plastic_13.jpg,plastic,plastic,0.538
+Plastic/Plastic_130.jpg,plastic,trash,0.5603
+Plastic/Plastic_131.jpg,plastic,plastic,0.6149
+Plastic/Plastic_132.jpg,plastic,paper,0.4804
+Plastic/Plastic_133.jpg,plastic,trash,0.408
+Plastic/Plastic_134.jpg,plastic,plastic,0.6056
+Plastic/Plastic_135.jpg,plastic,plastic,0.9077
+Plastic/Plastic_136.jpg,plastic,plastic,0.7205
+Plastic/Plastic_137.jpg,plastic,metal,0.4074
+Plastic/Plastic_138.jpg,plastic,metal,0.3046
+Plastic/Plastic_139.jpg,plastic,metal,0.7199
+Plastic/Plastic_14.jpg,plastic,glass,0.5014
+Plastic/Plastic_140.jpg,plastic,trash,0.7888
+Plastic/Plastic_141.jpg,plastic,metal,0.7935
+Plastic/Plastic_142.jpg,plastic,trash,0.5958
+Plastic/Plastic_143.jpg,plastic,metal,0.921
+Plastic/Plastic_144.jpg,plastic,metal,0.8511
+Plastic/Plastic_145.jpg,plastic,plastic,0.5006
+Plastic/Plastic_146.jpg,plastic,plastic,0.8811
+Plastic/Plastic_147.jpg,plastic,glass,0.4468
+Plastic/Plastic_148.jpg,plastic,glass,0.264
+Plastic/Plastic_149.jpg,plastic,metal,0.6056
+Plastic/Plastic_15.jpg,plastic,glass,0.4435
+Plastic/Plastic_150.jpg,plastic,trash,0.4461
+Plastic/Plastic_151.jpg,plastic,trash,0.5104
+Plastic/Plastic_152.jpg,plastic,trash,0.4395
+Plastic/Plastic_153.jpg,plastic,trash,0.6096
+Plastic/Plastic_154.jpg,plastic,trash,0.6009
+Plastic/Plastic_155.jpg,plastic,plastic,0.759
+Plastic/Plastic_156.jpg,plastic,trash,0.738
+Plastic/Plastic_157.jpg,plastic,plastic,0.8398
+Plastic/Plastic_158.jpg,plastic,trash,0.4544
+Plastic/Plastic_159.jpg,plastic,trash,0.6563
+Plastic/Plastic_16.jpg,plastic,trash,0.7256
+Plastic/Plastic_160.jpg,plastic,trash,0.9268
+Plastic/Plastic_161.jpg,plastic,metal,0.7803
+Plastic/Plastic_162.jpg,plastic,metal,0.8724
+Plastic/Plastic_163.jpg,plastic,metal,0.7346
+Plastic/Plastic_164.jpg,plastic,plastic,0.4192
+Plastic/Plastic_165.jpg,plastic,paper,0.5844
+Plastic/Plastic_166.jpg,plastic,trash,0.5049
+Plastic/Plastic_167.jpg,plastic,paper,0.4979
+Plastic/Plastic_168.jpg,plastic,plastic,0.9018
+Plastic/Plastic_169.jpg,plastic,trash,0.468
+Plastic/Plastic_17.jpg,plastic,plastic,0.7244
+Plastic/Plastic_170.jpg,plastic,plastic,0.6918
+Plastic/Plastic_171.jpg,plastic,metal,0.7348
+Plastic/Plastic_172.jpg,plastic,paper,0.433
+Plastic/Plastic_173.jpg,plastic,plastic,0.4638
+Plastic/Plastic_174.jpg,plastic,plastic,0.6587
+Plastic/Plastic_175.jpg,plastic,trash,0.5517
+Plastic/Plastic_176.jpg,plastic,paper,0.5261
+Plastic/Plastic_177.jpg,plastic,plastic,0.7407
+Plastic/Plastic_178.jpg,plastic,plastic,0.9305
+Plastic/Plastic_179.jpg,plastic,glass,0.7633
+Plastic/Plastic_18.jpg,plastic,plastic,0.7729
+Plastic/Plastic_180.jpg,plastic,plastic,0.7029
+Plastic/Plastic_181.jpg,plastic,plastic,0.628
+Plastic/Plastic_182.jpg,plastic,trash,0.4456
+Plastic/Plastic_183.jpg,plastic,plastic,0.3185
+Plastic/Plastic_184.jpg,plastic,trash,0.484
+Plastic/Plastic_185.jpg,plastic,plastic,0.5026
+Plastic/Plastic_186.jpg,plastic,metal,0.8496
+Plastic/Plastic_187.jpg,plastic,trash,0.8128
+Plastic/Plastic_188.jpg,plastic,paper,0.3655
+Plastic/Plastic_189.jpg,plastic,trash,0.9515
+Plastic/Plastic_19.jpg,plastic,plastic,0.486
+Plastic/Plastic_190.jpg,plastic,plastic,0.8636
+Plastic/Plastic_191.jpg,plastic,plastic,0.585
+Plastic/Plastic_192.jpg,plastic,metal,0.8157
+Plastic/Plastic_193.jpg,plastic,trash,0.4908
+Plastic/Plastic_194.jpg,plastic,trash,0.4955
+Plastic/Plastic_195.jpg,plastic,trash,0.8398
+Plastic/Plastic_196.jpg,plastic,trash,0.6357
+Plastic/Plastic_197.jpg,plastic,metal,0.5495
+Plastic/Plastic_198.jpg,plastic,trash,0.9233
+Plastic/Plastic_199.jpg,plastic,trash,0.9013
+Plastic/Plastic_2.jpg,plastic,plastic,0.933
+Plastic/Plastic_20.jpg,plastic,paper,0.411
+Plastic/Plastic_200.jpg,plastic,metal,0.6796
+Plastic/Plastic_201.jpg,plastic,plastic,0.8389
+Plastic/Plastic_202.jpg,plastic,metal,0.6915
+Plastic/Plastic_203.jpg,plastic,trash,0.7456
+Plastic/Plastic_204.jpg,plastic,metal,0.6764
+Plastic/Plastic_205.jpg,plastic,metal,0.8502
+Plastic/Plastic_206.jpg,plastic,metal,0.6787
+Plastic/Plastic_207.jpg,plastic,plastic,0.896
+Plastic/Plastic_208.jpg,plastic,plastic,0.8017
+Plastic/Plastic_209.jpg,plastic,plastic,0.5607
+Plastic/Plastic_21.jpg,plastic,glass,0.8746
+Plastic/Plastic_210.jpg,plastic,plastic,0.4813
+Plastic/Plastic_211.jpg,plastic,plastic,0.4319
+Plastic/Plastic_212.jpg,plastic,metal,0.9018
+Plastic/Plastic_213.jpg,plastic,trash,0.7485
+Plastic/Plastic_214.jpg,plastic,metal,0.7792
+Plastic/Plastic_215.jpg,plastic,plastic,0.4241
+Plastic/Plastic_216.jpg,plastic,plastic,0.8896
+Plastic/Plastic_217.jpg,plastic,plastic,0.8859
+Plastic/Plastic_218.jpg,plastic,plastic,0.4622
+Plastic/Plastic_219.jpg,plastic,trash,0.5653
+Plastic/Plastic_22.jpg,plastic,trash,0.8351
+Plastic/Plastic_220.jpg,plastic,metal,0.3875
+Plastic/Plastic_221.jpg,plastic,paper,0.3629
+Plastic/Plastic_222.jpg,plastic,plastic,0.3793
+Plastic/Plastic_223.jpg,plastic,plastic,0.784
+Plastic/Plastic_224.jpg,plastic,metal,0.3983
+Plastic/Plastic_225.jpg,plastic,plastic,0.4241
+Plastic/Plastic_226.jpg,plastic,plastic,0.3032
+Plastic/Plastic_227.jpg,plastic,plastic,0.5457
+Plastic/Plastic_228.jpg,plastic,plastic,0.3428
+Plastic/Plastic_229.jpg,plastic,metal,0.8398
+Plastic/Plastic_23.jpg,plastic,glass,0.478
+Plastic/Plastic_230.jpg,plastic,trash,0.3948
+Plastic/Plastic_231.jpg,plastic,trash,0.3935
+Plastic/Plastic_232.jpg,plastic,plastic,0.438
+Plastic/Plastic_233.jpg,plastic,plastic,0.6082
+Plastic/Plastic_234.jpg,plastic,plastic,0.7275
+Plastic/Plastic_235.jpg,plastic,plastic,0.8559
+Plastic/Plastic_236.jpg,plastic,plastic,0.7164
+Plastic/Plastic_237.jpg,plastic,plastic,0.4817
+Plastic/Plastic_238.jpg,plastic,plastic,0.3182
+Plastic/Plastic_239.jpg,plastic,plastic,0.6973
+Plastic/Plastic_24.jpg,plastic,metal,0.8498
+Plastic/Plastic_240.jpg,plastic,metal,0.5839
+Plastic/Plastic_241.jpg,plastic,paper,0.6053
+Plastic/Plastic_242.jpg,plastic,metal,0.698
+Plastic/Plastic_243.jpg,plastic,plastic,0.2875
+Plastic/Plastic_244.jpg,plastic,plastic,0.6324
+Plastic/Plastic_245.jpg,plastic,plastic,0.6277
+Plastic/Plastic_246.jpg,plastic,metal,0.8039
+Plastic/Plastic_247.jpg,plastic,metal,0.6797
+Plastic/Plastic_248.jpg,plastic,metal,0.5251
+Plastic/Plastic_249.jpg,plastic,plastic,0.5046
+Plastic/Plastic_25.jpg,plastic,paper,0.3003
+Plastic/Plastic_250.jpg,plastic,metal,0.4925
+Plastic/Plastic_251.jpg,plastic,metal,0.7518
+Plastic/Plastic_252.jpg,plastic,trash,0.5095
+Plastic/Plastic_253.jpg,plastic,trash,0.5643
+Plastic/Plastic_254.jpg,plastic,plastic,0.4537
+Plastic/Plastic_255.jpg,plastic,metal,0.7417
+Plastic/Plastic_256.jpg,plastic,metal,0.5725
+Plastic/Plastic_257.jpg,plastic,plastic,0.9262
+Plastic/Plastic_258.jpg,plastic,metal,0.5662
+Plastic/Plastic_259.jpg,plastic,paper,0.5691
+Plastic/Plastic_26.jpg,plastic,glass,0.8012
+Plastic/Plastic_260.jpg,plastic,paper,0.7937
+Plastic/Plastic_261.jpg,plastic,paper,0.6137
+Plastic/Plastic_262.jpg,plastic,metal,0.5728
+Plastic/Plastic_263.jpg,plastic,glass,0.4417
+Plastic/Plastic_264.jpg,plastic,plastic,0.641
+Plastic/Plastic_265.jpg,plastic,plastic,0.8883
+Plastic/Plastic_266.jpg,plastic,plastic,0.4387
+Plastic/Plastic_267.jpg,plastic,trash,0.298
+Plastic/Plastic_268.jpg,plastic,paper,0.5354
+Plastic/Plastic_269.jpg,plastic,plastic,0.6515
+Plastic/Plastic_27.jpg,plastic,plastic,0.6795
+Plastic/Plastic_270.jpg,plastic,plastic,0.5909
+Plastic/Plastic_271.jpg,plastic,trash,0.5216
+Plastic/Plastic_272.jpg,plastic,trash,0.335
+Plastic/Plastic_273.jpg,plastic,trash,0.3762
+Plastic/Plastic_274.jpg,plastic,plastic,0.5148
+Plastic/Plastic_275.jpg,plastic,plastic,0.4929
+Plastic/Plastic_276.jpg,plastic,plastic,0.5254
+Plastic/Plastic_277.jpg,plastic,paper,0.3525
+Plastic/Plastic_278.jpg,plastic,trash,0.6928
+Plastic/Plastic_279.jpg,plastic,paper,0.78
+Plastic/Plastic_28.jpg,plastic,plastic,0.3591
+Plastic/Plastic_280.jpg,plastic,trash,0.6321
+Plastic/Plastic_281.jpg,plastic,glass,0.5866
+Plastic/Plastic_282.jpg,plastic,trash,0.6448
+Plastic/Plastic_283.jpg,plastic,plastic,0.8004
+Plastic/Plastic_284.jpg,plastic,plastic,0.7095
+Plastic/Plastic_285.jpg,plastic,plastic,0.7314
+Plastic/Plastic_286.jpg,plastic,metal,0.6252
+Plastic/Plastic_287.jpg,plastic,plastic,0.525
+Plastic/Plastic_288.jpg,plastic,glass,0.2768
+Plastic/Plastic_289.jpg,plastic,trash,0.5247
+Plastic/Plastic_29.jpg,plastic,plastic,0.66
+Plastic/Plastic_290.jpg,plastic,metal,0.5361
+Plastic/Plastic_291.jpg,plastic,glass,0.7481
+Plastic/Plastic_292.jpg,plastic,paper,0.749
+Plastic/Plastic_293.jpg,plastic,plastic,0.7816
+Plastic/Plastic_294.jpg,plastic,metal,0.7603
+Plastic/Plastic_295.jpg,plastic,glass,0.6926
+Plastic/Plastic_296.jpg,plastic,trash,0.4209
+Plastic/Plastic_297.jpg,plastic,plastic,0.4909
+Plastic/Plastic_298.jpg,plastic,glass,0.3406
+Plastic/Plastic_299.jpg,plastic,plastic,0.6866
+Plastic/Plastic_3.jpg,plastic,plastic,0.8331
+Plastic/Plastic_30.jpg,plastic,metal,0.6118
+Plastic/Plastic_300.jpg,plastic,plastic,0.7886
+Plastic/Plastic_301.jpg,plastic,plastic,0.8478
+Plastic/Plastic_302.jpg,plastic,plastic,0.7889
+Plastic/Plastic_303.jpg,plastic,metal,0.3051
+Plastic/Plastic_304.jpg,plastic,trash,0.4148
+Plastic/Plastic_305.jpg,plastic,plastic,0.5527
+Plastic/Plastic_306.jpg,plastic,trash,0.5244
+Plastic/Plastic_307.jpg,plastic,glass,0.8723
+Plastic/Plastic_308.jpg,plastic,plastic,0.5372
+Plastic/Plastic_309.jpg,plastic,trash,0.4329
+Plastic/Plastic_31.jpg,plastic,trash,0.5387
+Plastic/Plastic_310.jpg,plastic,plastic,0.8905
+Plastic/Plastic_311.jpg,plastic,trash,0.5592
+Plastic/Plastic_312.jpg,plastic,glass,0.4803
+Plastic/Plastic_313.jpg,plastic,metal,0.6979
+Plastic/Plastic_314.jpg,plastic,metal,0.8648
+Plastic/Plastic_315.jpg,plastic,plastic,0.4737
+Plastic/Plastic_316.jpg,plastic,plastic,0.551
+Plastic/Plastic_317.jpg,plastic,plastic,0.4827
+Plastic/Plastic_318.jpg,plastic,plastic,0.431
+Plastic/Plastic_319.jpg,plastic,metal,0.3936
+Plastic/Plastic_32.jpg,plastic,metal,0.7557
+Plastic/Plastic_320.jpg,plastic,trash,0.729
+Plastic/Plastic_321.jpg,plastic,metal,0.825
+Plastic/Plastic_322.jpg,plastic,metal,0.3904
+Plastic/Plastic_323.jpg,plastic,plastic,0.6835
+Plastic/Plastic_324.jpg,plastic,metal,0.8747
+Plastic/Plastic_325.jpg,plastic,plastic,0.6202
+Plastic/Plastic_326.jpg,plastic,paper,0.4589
+Plastic/Plastic_327.jpg,plastic,trash,0.4457
+Plastic/Plastic_328.jpg,plastic,trash,0.6049
+Plastic/Plastic_329.jpg,plastic,glass,0.8887
+Plastic/Plastic_33.jpg,plastic,metal,0.5852
+Plastic/Plastic_330.jpg,plastic,plastic,0.41
+Plastic/Plastic_331.jpg,plastic,plastic,0.5457
+Plastic/Plastic_332.jpg,plastic,plastic,0.8191
+Plastic/Plastic_333.jpg,plastic,plastic,0.6753
+Plastic/Plastic_334.jpg,plastic,plastic,0.9066
+Plastic/Plastic_335.jpg,plastic,paper,0.4323
+Plastic/Plastic_336.jpg,plastic,glass,0.4855
+Plastic/Plastic_337.jpg,plastic,metal,0.2775
+Plastic/Plastic_338.jpg,plastic,plastic,0.7768
+Plastic/Plastic_339.jpg,plastic,plastic,0.6416
+Plastic/Plastic_34.jpg,plastic,metal,0.845
+Plastic/Plastic_340.jpg,plastic,plastic,0.5055
+Plastic/Plastic_341.jpg,plastic,trash,0.3972
+Plastic/Plastic_342.jpg,plastic,metal,0.7911
+Plastic/Plastic_343.jpg,plastic,metal,0.6054
+Plastic/Plastic_344.jpg,plastic,plastic,0.3953
+Plastic/Plastic_345.jpg,plastic,plastic,0.44
+Plastic/Plastic_346.jpg,plastic,plastic,0.4467
+Plastic/Plastic_347.jpg,plastic,plastic,0.5394
+Plastic/Plastic_348.jpg,plastic,trash,0.3846
+Plastic/Plastic_349.jpg,plastic,plastic,0.7162
+Plastic/Plastic_35.jpg,plastic,plastic,0.8362
+Plastic/Plastic_350.jpg,plastic,trash,0.3612
+Plastic/Plastic_351.jpg,plastic,metal,0.5783
+Plastic/Plastic_352.jpg,plastic,metal,0.9006
+Plastic/Plastic_353.jpg,plastic,metal,0.8212
+Plastic/Plastic_354.jpg,plastic,metal,0.6038
+Plastic/Plastic_355.jpg,plastic,glass,0.8797
+Plastic/Plastic_356.jpg,plastic,paper,0.3702
+Plastic/Plastic_357.jpg,plastic,plastic,0.5238
+Plastic/Plastic_358.jpg,plastic,trash,0.88
+Plastic/Plastic_359.jpg,plastic,glass,0.9337
+Plastic/Plastic_36.jpg,plastic,plastic,0.7928
+Plastic/Plastic_360.jpg,plastic,plastic,0.5944
+Plastic/Plastic_361.jpg,plastic,paper,0.4914
+Plastic/Plastic_362.jpg,plastic,trash,0.5286
+Plastic/Plastic_363.jpg,plastic,paper,0.2583
+Plastic/Plastic_364.jpg,plastic,trash,0.5618
+Plastic/Plastic_365.jpg,plastic,plastic,0.4646
+Plastic/Plastic_366.jpg,plastic,metal,0.681
+Plastic/Plastic_367.jpg,plastic,plastic,0.3259
+Plastic/Plastic_368.jpg,plastic,plastic,0.5389
+Plastic/Plastic_369.jpg,plastic,plastic,0.5439
+Plastic/Plastic_37.jpg,plastic,plastic,0.695
+Plastic/Plastic_370.jpg,plastic,paper,0.8894
+Plastic/Plastic_371.jpg,plastic,paper,0.7404
+Plastic/Plastic_372.jpg,plastic,paper,0.8428
+Plastic/Plastic_373.jpg,plastic,paper,0.7792
+Plastic/Plastic_374.jpg,plastic,paper,0.7298
+Plastic/Plastic_375.jpg,plastic,paper,0.8109
+Plastic/Plastic_376.jpg,plastic,paper,0.7848
+Plastic/Plastic_377.jpg,plastic,paper,0.8148
+Plastic/Plastic_378.jpg,plastic,paper,0.7694
+Plastic/Plastic_379.jpg,plastic,plastic,0.825
+Plastic/Plastic_38.jpg,plastic,trash,0.7209
+Plastic/Plastic_380.jpg,plastic,paper,0.8127
+Plastic/Plastic_381.jpg,plastic,metal,0.7732
+Plastic/Plastic_382.jpg,plastic,metal,0.381
+Plastic/Plastic_383.jpg,plastic,metal,0.5827
+Plastic/Plastic_384.jpg,plastic,metal,0.5983
+Plastic/Plastic_385.jpg,plastic,paper,0.5189
+Plastic/Plastic_386.jpg,plastic,metal,0.6136
+Plastic/Plastic_387.jpg,plastic,metal,0.4335
+Plastic/Plastic_388.jpg,plastic,trash,0.4128
+Plastic/Plastic_389.jpg,plastic,paper,0.5734
+Plastic/Plastic_39.jpg,plastic,plastic,0.8987
+Plastic/Plastic_390.jpg,plastic,metal,0.4849
+Plastic/Plastic_391.jpg,plastic,paper,0.6454
+Plastic/Plastic_392.jpg,plastic,metal,0.6732
+Plastic/Plastic_393.jpg,plastic,paper,0.745
+Plastic/Plastic_394.jpg,plastic,metal,0.5937
+Plastic/Plastic_395.jpg,plastic,metal,0.8099
+Plastic/Plastic_396.jpg,plastic,metal,0.8991
+Plastic/Plastic_397.jpg,plastic,metal,0.9183
+Plastic/Plastic_398.jpg,plastic,plastic,0.7884
+Plastic/Plastic_399.jpg,plastic,metal,0.3826
+Plastic/Plastic_4.jpg,plastic,metal,0.308
+Plastic/Plastic_40.jpg,plastic,plastic,0.6171
+Plastic/Plastic_400.jpg,plastic,plastic,0.7663
+Plastic/Plastic_401.jpg,plastic,plastic,0.6099
+Plastic/Plastic_402.jpg,plastic,metal,0.9033
+Plastic/Plastic_403.jpg,plastic,metal,0.637
+Plastic/Plastic_404.jpg,plastic,metal,0.9588
+Plastic/Plastic_405.jpg,plastic,metal,0.6186
+Plastic/Plastic_406.jpg,plastic,trash,0.3364
+Plastic/Plastic_407.jpg,plastic,trash,0.5359
+Plastic/Plastic_408.jpg,plastic,plastic,0.5498
+Plastic/Plastic_409.jpg,plastic,metal,0.3846
+Plastic/Plastic_41.jpg,plastic,trash,0.8029
+Plastic/Plastic_410.jpg,plastic,plastic,0.6764
+Plastic/Plastic_411.jpg,plastic,plastic,0.422
+Plastic/Plastic_412.jpg,plastic,plastic,0.5613
+Plastic/Plastic_413.jpg,plastic,plastic,0.6491
+Plastic/Plastic_414.jpg,plastic,plastic,0.6577
+Plastic/Plastic_415.jpg,plastic,trash,0.717
+Plastic/Plastic_416.jpg,plastic,trash,0.6835
+Plastic/Plastic_417.jpg,plastic,metal,0.6432
+Plastic/Plastic_418.jpg,plastic,plastic,0.8696
+Plastic/Plastic_419.jpg,plastic,plastic,0.9009
+Plastic/Plastic_42.jpg,plastic,metal,0.5788
+Plastic/Plastic_420.jpg,plastic,plastic,0.8248
+Plastic/Plastic_421.jpg,plastic,plastic,0.5746
+Plastic/Plastic_422.jpg,plastic,paper,0.4078
+Plastic/Plastic_423.jpg,plastic,trash,0.7351
+Plastic/Plastic_424.jpg,plastic,plastic,0.5377
+Plastic/Plastic_425.jpg,plastic,plastic,0.5802
+Plastic/Plastic_426.jpg,plastic,plastic,0.4894
+Plastic/Plastic_427.jpg,plastic,plastic,0.418
+Plastic/Plastic_428.jpg,plastic,plastic,0.4586
+Plastic/Plastic_429.jpg,plastic,plastic,0.4926
+Plastic/Plastic_43.jpg,plastic,metal,0.8713
+Plastic/Plastic_430.jpg,plastic,plastic,0.6581
+Plastic/Plastic_431.jpg,plastic,plastic,0.4524
+Plastic/Plastic_432.jpg,plastic,plastic,0.5477
+Plastic/Plastic_433.jpg,plastic,glass,0.643
+Plastic/Plastic_434.jpg,plastic,plastic,0.5195
+Plastic/Plastic_435.jpg,plastic,plastic,0.6566
+Plastic/Plastic_436.jpg,plastic,glass,0.4837
+Plastic/Plastic_437.jpg,plastic,plastic,0.84
+Plastic/Plastic_438.jpg,plastic,plastic,0.7396
+Plastic/Plastic_439.jpg,plastic,plastic,0.6917
+Plastic/Plastic_44.jpg,plastic,trash,0.5991
+Plastic/Plastic_440.jpg,plastic,plastic,0.5059
+Plastic/Plastic_441.jpg,plastic,metal,0.4446
+Plastic/Plastic_442.jpg,plastic,plastic,0.7002
+Plastic/Plastic_443.jpg,plastic,plastic,0.7108
+Plastic/Plastic_444.jpg,plastic,plastic,0.8065
+Plastic/Plastic_445.jpg,plastic,plastic,0.963
+Plastic/Plastic_446.jpg,plastic,paper,0.5161
+Plastic/Plastic_447.jpg,plastic,plastic,0.8326
+Plastic/Plastic_448.jpg,plastic,plastic,0.9338
+Plastic/Plastic_449.jpg,plastic,plastic,0.8423
+Plastic/Plastic_45.jpg,plastic,plastic,0.9177
+Plastic/Plastic_450.jpg,plastic,plastic,0.7828
+Plastic/Plastic_451.jpg,plastic,plastic,0.6464
+Plastic/Plastic_452.jpg,plastic,plastic,0.7335
+Plastic/Plastic_453.jpg,plastic,plastic,0.4368
+Plastic/Plastic_454.jpg,plastic,plastic,0.7856
+Plastic/Plastic_455.jpg,plastic,plastic,0.8429
+Plastic/Plastic_456.jpg,plastic,plastic,0.5368
+Plastic/Plastic_457.jpg,plastic,metal,0.7403
+Plastic/Plastic_458.jpg,plastic,plastic,0.8538
+Plastic/Plastic_459.jpg,plastic,plastic,0.9238
+Plastic/Plastic_46.jpg,plastic,metal,0.4573
+Plastic/Plastic_460.jpg,plastic,plastic,0.6784
+Plastic/Plastic_461.jpg,plastic,glass,0.4853
+Plastic/Plastic_462.jpg,plastic,trash,0.3791
+Plastic/Plastic_463.jpg,plastic,paper,0.4137
+Plastic/Plastic_464.jpg,plastic,paper,0.5768
+Plastic/Plastic_465.jpg,plastic,paper,0.4293
+Plastic/Plastic_466.jpg,plastic,paper,0.4987
+Plastic/Plastic_467.jpg,plastic,plastic,0.9082
+Plastic/Plastic_468.jpg,plastic,metal,0.8698
+Plastic/Plastic_469.jpg,plastic,plastic,0.7066
+Plastic/Plastic_47.jpg,plastic,plastic,0.5836
+Plastic/Plastic_470.jpg,plastic,paper,0.5796
+Plastic/Plastic_471.jpg,plastic,plastic,0.6938
+Plastic/Plastic_472.jpg,plastic,paper,0.4175
+Plastic/Plastic_473.jpg,plastic,plastic,0.7165
+Plastic/Plastic_474.jpg,plastic,plastic,0.6521
+Plastic/Plastic_475.jpg,plastic,plastic,0.8805
+Plastic/Plastic_476.jpg,plastic,plastic,0.7382
+Plastic/Plastic_477.jpg,plastic,plastic,0.797
+Plastic/Plastic_478.jpg,plastic,plastic,0.8884
+Plastic/Plastic_479.jpg,plastic,paper,0.3329
+Plastic/Plastic_48.jpg,plastic,paper,0.4035
+Plastic/Plastic_480.jpg,plastic,plastic,0.4858
+Plastic/Plastic_481.jpg,plastic,plastic,0.5754
+Plastic/Plastic_482.jpg,plastic,trash,0.6949
+Plastic/Plastic_483.jpg,plastic,trash,0.6121
+Plastic/Plastic_484.jpg,plastic,trash,0.4455
+Plastic/Plastic_485.jpg,plastic,plastic,0.8935
+Plastic/Plastic_486.jpg,plastic,plastic,0.9135
+Plastic/Plastic_487.jpg,plastic,paper,0.6669
+Plastic/Plastic_488.jpg,plastic,paper,0.5712
+Plastic/Plastic_489.jpg,plastic,plastic,0.4187
+Plastic/Plastic_49.jpg,plastic,metal,0.8613
+Plastic/Plastic_490.jpg,plastic,plastic,0.5536
+Plastic/Plastic_491.jpg,plastic,trash,0.3302
+Plastic/Plastic_492.jpg,plastic,plastic,0.5736
+Plastic/Plastic_493.jpg,plastic,plastic,0.6813
+Plastic/Plastic_494.jpg,plastic,plastic,0.791
+Plastic/Plastic_495.jpg,plastic,plastic,0.6991
+Plastic/Plastic_496.jpg,plastic,glass,0.5332
+Plastic/Plastic_497.jpg,plastic,plastic,0.8991
+Plastic/Plastic_498.jpg,plastic,plastic,0.332
+Plastic/Plastic_499.jpg,plastic,paper,0.4976
+Plastic/Plastic_5.jpg,plastic,metal,0.4031
+Plastic/Plastic_50.jpg,plastic,paper,0.8251
+Plastic/Plastic_500.jpg,plastic,glass,0.5278
+Plastic/Plastic_501.jpg,plastic,trash,0.456
+Plastic/Plastic_502.jpg,plastic,plastic,0.4904
+Plastic/Plastic_503.jpg,plastic,plastic,0.6611
+Plastic/Plastic_504.jpg,plastic,plastic,0.8648
+Plastic/Plastic_505.jpg,plastic,plastic,0.8923
+Plastic/Plastic_506.jpg,plastic,glass,0.4347
+Plastic/Plastic_507.jpg,plastic,plastic,0.7986
+Plastic/Plastic_508.jpg,plastic,plastic,0.9104
+Plastic/Plastic_509.jpg,plastic,plastic,0.5712
+Plastic/Plastic_51.jpg,plastic,plastic,0.6258
+Plastic/Plastic_510.jpg,plastic,plastic,0.6858
+Plastic/Plastic_511.jpg,plastic,plastic,0.6635
+Plastic/Plastic_512.jpg,plastic,trash,0.3874
+Plastic/Plastic_513.jpg,plastic,plastic,0.8822
+Plastic/Plastic_514.jpg,plastic,plastic,0.7272
+Plastic/Plastic_515.jpg,plastic,plastic,0.8359
+Plastic/Plastic_516.jpg,plastic,plastic,0.8619
+Plastic/Plastic_517.jpg,plastic,plastic,0.8357
+Plastic/Plastic_518.jpg,plastic,plastic,0.8912
+Plastic/Plastic_519.jpg,plastic,plastic,0.7096
+Plastic/Plastic_52.jpg,plastic,metal,0.6461
+Plastic/Plastic_520.jpg,plastic,plastic,0.7574
+Plastic/Plastic_521.jpg,plastic,plastic,0.6139
+Plastic/Plastic_522.jpg,plastic,plastic,0.9222
+Plastic/Plastic_523.jpg,plastic,trash,0.8039
+Plastic/Plastic_524.jpg,plastic,plastic,0.8726
+Plastic/Plastic_525.jpg,plastic,plastic,0.8564
+Plastic/Plastic_526.jpg,plastic,plastic,0.8511
+Plastic/Plastic_527.jpg,plastic,plastic,0.7244
+Plastic/Plastic_528.jpg,plastic,plastic,0.9153
+Plastic/Plastic_529.jpg,plastic,plastic,0.7884
+Plastic/Plastic_53.jpg,plastic,trash,0.5882
+Plastic/Plastic_530.jpg,plastic,plastic,0.8555
+Plastic/Plastic_531.jpg,plastic,glass,0.9174
+Plastic/Plastic_532.jpg,plastic,plastic,0.8792
+Plastic/Plastic_533.jpg,plastic,plastic,0.7668
+Plastic/Plastic_534.jpg,plastic,trash,0.8725
+Plastic/Plastic_535.jpg,plastic,plastic,0.7653
+Plastic/Plastic_536.jpg,plastic,plastic,0.9033
+Plastic/Plastic_537.jpg,plastic,plastic,0.9584
+Plastic/Plastic_538.jpg,plastic,plastic,0.9348
+Plastic/Plastic_539.jpg,plastic,plastic,0.9007
+Plastic/Plastic_54.jpg,plastic,paper,0.4108
+Plastic/Plastic_540.jpg,plastic,plastic,0.8278
+Plastic/Plastic_541.jpg,plastic,plastic,0.4356
+Plastic/Plastic_542.jpg,plastic,plastic,0.316
+Plastic/Plastic_543.jpg,plastic,glass,0.4302
+Plastic/Plastic_544.jpg,plastic,plastic,0.7755
+Plastic/Plastic_545.jpg,plastic,metal,0.374
+Plastic/Plastic_546.jpg,plastic,plastic,0.8905
+Plastic/Plastic_547.jpg,plastic,plastic,0.6095
+Plastic/Plastic_548.jpg,plastic,glass,0.3919
+Plastic/Plastic_549.jpg,plastic,plastic,0.8112
+Plastic/Plastic_55.jpg,plastic,trash,0.4691
+Plastic/Plastic_550.jpg,plastic,plastic,0.6661
+Plastic/Plastic_551.jpg,plastic,plastic,0.8831
+Plastic/Plastic_552.jpg,plastic,plastic,0.8518
+Plastic/Plastic_553.jpg,plastic,plastic,0.6368
+Plastic/Plastic_554.jpg,plastic,plastic,0.7432
+Plastic/Plastic_555.jpg,plastic,plastic,0.9842
+Plastic/Plastic_556.jpg,plastic,plastic,0.9133
+Plastic/Plastic_557.jpg,plastic,plastic,0.9555
+Plastic/Plastic_558.jpg,plastic,plastic,0.8163
+Plastic/Plastic_559.jpg,plastic,plastic,0.675
+Plastic/Plastic_56.jpg,plastic,trash,0.9519
+Plastic/Plastic_560.jpg,plastic,plastic,0.5368
+Plastic/Plastic_561.jpg,plastic,plastic,0.8005
+Plastic/Plastic_562.jpg,plastic,plastic,0.7635
+Plastic/Plastic_563.jpg,plastic,plastic,0.5101
+Plastic/Plastic_564.jpg,plastic,plastic,0.839
+Plastic/Plastic_565.jpg,plastic,plastic,0.5448
+Plastic/Plastic_566.jpg,plastic,plastic,0.6599
+Plastic/Plastic_567.jpg,plastic,glass,0.7623
+Plastic/Plastic_568.jpg,plastic,plastic,0.9076
+Plastic/Plastic_569.jpg,plastic,plastic,0.8718
+Plastic/Plastic_57.jpg,plastic,paper,0.5864
+Plastic/Plastic_570.jpg,plastic,plastic,0.8496
+Plastic/Plastic_571.jpg,plastic,plastic,0.9088
+Plastic/Plastic_572.jpg,plastic,plastic,0.8311
+Plastic/Plastic_573.jpg,plastic,plastic,0.9
+Plastic/Plastic_574.jpg,plastic,plastic,0.8679
+Plastic/Plastic_575.jpg,plastic,plastic,0.9355
+Plastic/Plastic_576.jpg,plastic,plastic,0.8142
+Plastic/Plastic_577.jpg,plastic,plastic,0.7895
+Plastic/Plastic_578.jpg,plastic,plastic,0.9336
+Plastic/Plastic_579.jpg,plastic,plastic,0.396
+Plastic/Plastic_58.jpg,plastic,cardboard,0.4477
+Plastic/Plastic_580.jpg,plastic,plastic,0.8756
+Plastic/Plastic_581.jpg,plastic,plastic,0.8027
+Plastic/Plastic_582.jpg,plastic,plastic,0.935
+Plastic/Plastic_583.jpg,plastic,plastic,0.921
+Plastic/Plastic_584.jpg,plastic,plastic,0.6287
+Plastic/Plastic_585.jpg,plastic,plastic,0.9641
+Plastic/Plastic_586.jpg,plastic,plastic,0.8117
+Plastic/Plastic_587.jpg,plastic,plastic,0.8908
+Plastic/Plastic_588.jpg,plastic,plastic,0.9037
+Plastic/Plastic_589.jpg,plastic,plastic,0.8925
+Plastic/Plastic_59.jpg,plastic,metal,0.6519
+Plastic/Plastic_590.jpg,plastic,plastic,0.8572
+Plastic/Plastic_591.jpg,plastic,plastic,0.8064
+Plastic/Plastic_592.jpg,plastic,plastic,0.4953
+Plastic/Plastic_593.jpg,plastic,plastic,0.8251
+Plastic/Plastic_594.jpg,plastic,plastic,0.9291
+Plastic/Plastic_595.jpg,plastic,plastic,0.8103
+Plastic/Plastic_596.jpg,plastic,plastic,0.8278
+Plastic/Plastic_597.jpg,plastic,plastic,0.9064
+Plastic/Plastic_598.jpg,plastic,plastic,0.769
+Plastic/Plastic_599.jpg,plastic,plastic,0.8896
+Plastic/Plastic_6.jpg,plastic,metal,0.5645
+Plastic/Plastic_60.jpg,plastic,trash,0.8725
+Plastic/Plastic_600.jpg,plastic,trash,0.6843
+Plastic/Plastic_601.jpg,plastic,plastic,0.6925
+Plastic/Plastic_602.jpg,plastic,plastic,0.8402
+Plastic/Plastic_603.jpg,plastic,plastic,0.8493
+Plastic/Plastic_604.jpg,plastic,plastic,0.7749
+Plastic/Plastic_605.jpg,plastic,plastic,0.898
+Plastic/Plastic_606.jpg,plastic,plastic,0.8583
+Plastic/Plastic_607.jpg,plastic,plastic,0.7021
+Plastic/Plastic_608.jpg,plastic,plastic,0.9071
+Plastic/Plastic_609.jpg,plastic,plastic,0.929
+Plastic/Plastic_61.jpg,plastic,trash,0.8294
+Plastic/Plastic_610.jpg,plastic,plastic,0.9332
+Plastic/Plastic_611.jpg,plastic,plastic,0.5532
+Plastic/Plastic_612.jpg,plastic,plastic,0.3739
+Plastic/Plastic_613.jpg,plastic,plastic,0.8584
+Plastic/Plastic_614.jpg,plastic,plastic,0.8681
+Plastic/Plastic_615.jpg,plastic,plastic,0.7991
+Plastic/Plastic_616.jpg,plastic,plastic,0.8874
+Plastic/Plastic_617.jpg,plastic,plastic,0.4644
+Plastic/Plastic_618.jpg,plastic,plastic,0.7537
+Plastic/Plastic_619.jpg,plastic,plastic,0.5839
+Plastic/Plastic_62.jpg,plastic,plastic,0.908
+Plastic/Plastic_620.jpg,plastic,plastic,0.4859
+Plastic/Plastic_621.jpg,plastic,plastic,0.3942
+Plastic/Plastic_622.jpg,plastic,plastic,0.3472
+Plastic/Plastic_623.jpg,plastic,trash,0.5101
+Plastic/Plastic_624.jpg,plastic,plastic,0.4118
+Plastic/Plastic_625.jpg,plastic,metal,0.7652
+Plastic/Plastic_626.jpg,plastic,plastic,0.7164
+Plastic/Plastic_627.jpg,plastic,plastic,0.675
+Plastic/Plastic_628.jpg,plastic,plastic,0.9193
+Plastic/Plastic_629.jpg,plastic,plastic,0.9607
+Plastic/Plastic_63.jpg,plastic,plastic,0.6052
+Plastic/Plastic_630.jpg,plastic,plastic,0.4316
+Plastic/Plastic_631.jpg,plastic,plastic,0.4846
+Plastic/Plastic_632.jpg,plastic,plastic,0.789
+Plastic/Plastic_633.jpg,plastic,plastic,0.8689
+Plastic/Plastic_634.jpg,plastic,metal,0.4213
+Plastic/Plastic_635.jpg,plastic,plastic,0.4856
+Plastic/Plastic_636.jpg,plastic,plastic,0.8978
+Plastic/Plastic_637.jpg,plastic,paper,0.7038
+Plastic/Plastic_638.jpg,plastic,paper,0.522
+Plastic/Plastic_639.jpg,plastic,paper,0.4421
+Plastic/Plastic_64.jpg,plastic,plastic,0.4114
+Plastic/Plastic_640.jpg,plastic,paper,0.4305
+Plastic/Plastic_641.jpg,plastic,plastic,0.5692
+Plastic/Plastic_642.jpg,plastic,plastic,0.6364
+Plastic/Plastic_643.jpg,plastic,plastic,0.358
+Plastic/Plastic_644.jpg,plastic,plastic,0.6017
+Plastic/Plastic_645.jpg,plastic,plastic,0.5863
+Plastic/Plastic_646.jpg,plastic,plastic,0.39
+Plastic/Plastic_647.jpg,plastic,plastic,0.9054
+Plastic/Plastic_648.jpg,plastic,plastic,0.8481
+Plastic/Plastic_649.jpg,plastic,plastic,0.7885
+Plastic/Plastic_65.jpg,plastic,plastic,0.598
+Plastic/Plastic_650.jpg,plastic,plastic,0.7795
+Plastic/Plastic_651.jpg,plastic,plastic,0.7001
+Plastic/Plastic_652.jpg,plastic,paper,0.5975
+Plastic/Plastic_653.jpg,plastic,metal,0.4678
+Plastic/Plastic_654.jpg,plastic,plastic,0.8744
+Plastic/Plastic_655.jpg,plastic,paper,0.3544
+Plastic/Plastic_656.jpg,plastic,metal,0.752
+Plastic/Plastic_657.jpg,plastic,plastic,0.8929
+Plastic/Plastic_658.jpg,plastic,plastic,0.8656
+Plastic/Plastic_659.jpg,plastic,plastic,0.8407
+Plastic/Plastic_66.jpg,plastic,trash,0.4014
+Plastic/Plastic_660.jpg,plastic,plastic,0.6286
+Plastic/Plastic_661.jpg,plastic,glass,0.5441
+Plastic/Plastic_662.jpg,plastic,paper,0.6557
+Plastic/Plastic_663.jpg,plastic,plastic,0.9396
+Plastic/Plastic_664.jpg,plastic,plastic,0.9367
+Plastic/Plastic_665.jpg,plastic,glass,0.6283
+Plastic/Plastic_666.jpg,plastic,plastic,0.777
+Plastic/Plastic_667.jpg,plastic,plastic,0.9069
+Plastic/Plastic_668.jpg,plastic,plastic,0.8268
+Plastic/Plastic_669.jpg,plastic,glass,0.8735
+Plastic/Plastic_67.jpg,plastic,paper,0.6872
+Plastic/Plastic_670.jpg,plastic,plastic,0.3838
+Plastic/Plastic_671.jpg,plastic,plastic,0.4921
+Plastic/Plastic_672.jpg,plastic,paper,0.3574
+Plastic/Plastic_673.jpg,plastic,plastic,0.4161
+Plastic/Plastic_674.jpg,plastic,plastic,0.341
+Plastic/Plastic_675.jpg,plastic,plastic,0.6372
+Plastic/Plastic_676.jpg,plastic,plastic,0.4549
+Plastic/Plastic_677.jpg,plastic,plastic,0.7312
+Plastic/Plastic_678.jpg,plastic,plastic,0.6873
+Plastic/Plastic_679.jpg,plastic,plastic,0.4091
+Plastic/Plastic_68.jpg,plastic,plastic,0.42
+Plastic/Plastic_680.jpg,plastic,plastic,0.6131
+Plastic/Plastic_681.jpg,plastic,plastic,0.8143
+Plastic/Plastic_682.jpg,plastic,plastic,0.8756
+Plastic/Plastic_683.jpg,plastic,plastic,0.9149
+Plastic/Plastic_684.jpg,plastic,plastic,0.7691
+Plastic/Plastic_685.jpg,plastic,plastic,0.6945
+Plastic/Plastic_686.jpg,plastic,plastic,0.9223
+Plastic/Plastic_687.jpg,plastic,plastic,0.8452
+Plastic/Plastic_688.jpg,plastic,plastic,0.8786
+Plastic/Plastic_689.jpg,plastic,plastic,0.8959
+Plastic/Plastic_69.jpg,plastic,metal,0.6205
+Plastic/Plastic_690.jpg,plastic,paper,0.3539
+Plastic/Plastic_691.jpg,plastic,plastic,0.662
+Plastic/Plastic_692.jpg,plastic,paper,0.4003
+Plastic/Plastic_693.jpg,plastic,plastic,0.5158
+Plastic/Plastic_694.jpg,plastic,plastic,0.5436
+Plastic/Plastic_695.jpg,plastic,plastic,0.6907
+Plastic/Plastic_696.jpg,plastic,plastic,0.3736
+Plastic/Plastic_697.jpg,plastic,plastic,0.4649
+Plastic/Plastic_698.jpg,plastic,plastic,0.8219
+Plastic/Plastic_699.jpg,plastic,paper,0.7229
+Plastic/Plastic_7.jpg,plastic,metal,0.4352
+Plastic/Plastic_70.jpg,plastic,paper,0.3117
+Plastic/Plastic_700.jpg,plastic,paper,0.8246
+Plastic/Plastic_701.jpg,plastic,plastic,0.3543
+Plastic/Plastic_702.jpg,plastic,plastic,0.7233
+Plastic/Plastic_703.jpg,plastic,plastic,0.5982
+Plastic/Plastic_704.jpg,plastic,plastic,0.8179
+Plastic/Plastic_705.jpg,plastic,plastic,0.3828
+Plastic/Plastic_706.jpg,plastic,paper,0.7164
+Plastic/Plastic_707.jpg,plastic,plastic,0.8636
+Plastic/Plastic_708.jpg,plastic,plastic,0.8194
+Plastic/Plastic_709.jpg,plastic,plastic,0.3456
+Plastic/Plastic_71.jpg,plastic,metal,0.5397
+Plastic/Plastic_710.jpg,plastic,plastic,0.7392
+Plastic/Plastic_711.jpg,plastic,metal,0.376
+Plastic/Plastic_712.jpg,plastic,paper,0.5317
+Plastic/Plastic_713.jpg,plastic,plastic,0.9011
+Plastic/Plastic_714.jpg,plastic,paper,0.4601
+Plastic/Plastic_715.jpg,plastic,plastic,0.7971
+Plastic/Plastic_716.jpg,plastic,plastic,0.7754
+Plastic/Plastic_717.jpg,plastic,plastic,0.7986
+Plastic/Plastic_718.jpg,plastic,plastic,0.8177
+Plastic/Plastic_719.jpg,plastic,plastic,0.7411
+Plastic/Plastic_72.jpg,plastic,paper,0.3762
+Plastic/Plastic_720.jpg,plastic,plastic,0.8196
+Plastic/Plastic_721.jpg,plastic,plastic,0.9498
+Plastic/Plastic_722.jpg,plastic,plastic,0.8344
+Plastic/Plastic_723.jpg,plastic,trash,0.6604
+Plastic/Plastic_724.jpg,plastic,plastic,0.8044
+Plastic/Plastic_725.jpg,plastic,plastic,0.9234
+Plastic/Plastic_726.jpg,plastic,plastic,0.4824
+Plastic/Plastic_727.jpg,plastic,plastic,0.8212
+Plastic/Plastic_728.jpg,plastic,plastic,0.8134
+Plastic/Plastic_729.jpg,plastic,plastic,0.4791
+Plastic/Plastic_73.jpg,plastic,trash,0.5278
+Plastic/Plastic_730.jpg,plastic,plastic,0.5734
+Plastic/Plastic_731.jpg,plastic,metal,0.2662
+Plastic/Plastic_732.jpg,plastic,plastic,0.5507
+Plastic/Plastic_733.jpg,plastic,plastic,0.5025
+Plastic/Plastic_734.jpg,plastic,trash,0.89
+Plastic/Plastic_735.jpg,plastic,plastic,0.6009
+Plastic/Plastic_736.jpg,plastic,glass,0.4482
+Plastic/Plastic_737.jpg,plastic,paper,0.4897
+Plastic/Plastic_738.jpg,plastic,plastic,0.4327
+Plastic/Plastic_739.jpg,plastic,plastic,0.521
+Plastic/Plastic_74.jpg,plastic,trash,0.702
+Plastic/Plastic_740.jpg,plastic,plastic,0.7234
+Plastic/Plastic_741.jpg,plastic,metal,0.589
+Plastic/Plastic_742.jpg,plastic,plastic,0.8462
+Plastic/Plastic_743.jpg,plastic,glass,0.8405
+Plastic/Plastic_744.jpg,plastic,glass,0.4803
+Plastic/Plastic_745.jpg,plastic,plastic,0.4569
+Plastic/Plastic_746.jpg,plastic,plastic,0.5843
+Plastic/Plastic_747.jpg,plastic,paper,0.6347
+Plastic/Plastic_748.jpg,plastic,plastic,0.4579
+Plastic/Plastic_749.jpg,plastic,paper,0.5655
+Plastic/Plastic_75.jpg,plastic,paper,0.8469
+Plastic/Plastic_750.jpg,plastic,paper,0.5927
+Plastic/Plastic_751.jpg,plastic,paper,0.6921
+Plastic/Plastic_752.jpg,plastic,paper,0.7186
+Plastic/Plastic_753.jpg,plastic,plastic,0.4796
+Plastic/Plastic_754.jpg,plastic,plastic,0.6888
+Plastic/Plastic_755.jpg,plastic,plastic,0.5867
+Plastic/Plastic_756.jpg,plastic,plastic,0.6761
+Plastic/Plastic_757.jpg,plastic,plastic,0.458
+Plastic/Plastic_758.jpg,plastic,plastic,0.7841
+Plastic/Plastic_759.jpg,plastic,trash,0.4992
+Plastic/Plastic_76.jpg,plastic,paper,0.7231
+Plastic/Plastic_760.jpg,plastic,trash,0.908
+Plastic/Plastic_761.jpg,plastic,trash,0.6283
+Plastic/Plastic_762.jpg,plastic,metal,0.7924
+Plastic/Plastic_763.jpg,plastic,plastic,0.4817
+Plastic/Plastic_764.jpg,plastic,metal,0.3464
+Plastic/Plastic_765.jpg,plastic,plastic,0.8256
+Plastic/Plastic_766.jpg,plastic,glass,0.6448
+Plastic/Plastic_767.jpg,plastic,plastic,0.5796
+Plastic/Plastic_768.jpg,plastic,metal,0.9338
+Plastic/Plastic_769.jpg,plastic,plastic,0.5863
+Plastic/Plastic_77.jpg,plastic,paper,0.7141
+Plastic/Plastic_770.jpg,plastic,plastic,0.3831
+Plastic/Plastic_771.jpg,plastic,metal,0.6816
+Plastic/Plastic_772.jpg,plastic,plastic,0.6694
+Plastic/Plastic_773.jpg,plastic,plastic,0.514
+Plastic/Plastic_774.jpg,plastic,trash,0.8133
+Plastic/Plastic_775.jpg,plastic,trash,0.3346
+Plastic/Plastic_776.jpg,plastic,metal,0.2701
+Plastic/Plastic_777.jpg,plastic,plastic,0.6559
+Plastic/Plastic_778.jpg,plastic,plastic,0.6395
+Plastic/Plastic_779.jpg,plastic,trash,0.6231
+Plastic/Plastic_78.jpg,plastic,paper,0.6216
+Plastic/Plastic_780.jpg,plastic,plastic,0.4279
+Plastic/Plastic_781.jpg,plastic,plastic,0.8615
+Plastic/Plastic_782.jpg,plastic,plastic,0.9224
+Plastic/Plastic_783.jpg,plastic,trash,0.834
+Plastic/Plastic_784.jpg,plastic,plastic,0.5457
+Plastic/Plastic_785.jpg,plastic,plastic,0.5606
+Plastic/Plastic_786.jpg,plastic,plastic,0.4618
+Plastic/Plastic_787.jpg,plastic,plastic,0.7624
+Plastic/Plastic_788.jpg,plastic,plastic,0.8227
+Plastic/Plastic_789.jpg,plastic,plastic,0.8403
+Plastic/Plastic_79.jpg,plastic,plastic,0.8134
+Plastic/Plastic_790.jpg,plastic,metal,0.6775
+Plastic/Plastic_791.jpg,plastic,glass,0.3789
+Plastic/Plastic_792.jpg,plastic,plastic,0.7079
+Plastic/Plastic_793.jpg,plastic,glass,0.7976
+Plastic/Plastic_794.jpg,plastic,plastic,0.8266
+Plastic/Plastic_795.jpg,plastic,trash,0.4275
+Plastic/Plastic_796.jpg,plastic,plastic,0.4834
+Plastic/Plastic_797.jpg,plastic,plastic,0.851
+Plastic/Plastic_798.jpg,plastic,metal,0.5726
+Plastic/Plastic_799.jpg,plastic,plastic,0.9302
+Plastic/Plastic_8.jpg,plastic,metal,0.3874
+Plastic/Plastic_80.jpg,plastic,metal,0.3959
+Plastic/Plastic_800.jpg,plastic,metal,0.6265
+Plastic/Plastic_801.jpg,plastic,metal,0.9164
+Plastic/Plastic_802.jpg,plastic,plastic,0.8596
+Plastic/Plastic_803.jpg,plastic,plastic,0.8478
+Plastic/Plastic_804.jpg,plastic,plastic,0.6124
+Plastic/Plastic_805.jpg,plastic,plastic,0.614
+Plastic/Plastic_806.jpg,plastic,trash,0.7773
+Plastic/Plastic_807.jpg,plastic,plastic,0.9031
+Plastic/Plastic_808.jpg,plastic,metal,0.4361
+Plastic/Plastic_809.jpg,plastic,plastic,0.768
+Plastic/Plastic_81.jpg,plastic,trash,0.4556
+Plastic/Plastic_810.jpg,plastic,plastic,0.7627
+Plastic/Plastic_811.jpg,plastic,plastic,0.8472
+Plastic/Plastic_812.jpg,plastic,trash,0.5685
+Plastic/Plastic_813.jpg,plastic,plastic,0.8226
+Plastic/Plastic_814.jpg,plastic,plastic,0.811
+Plastic/Plastic_815.jpg,plastic,plastic,0.868
+Plastic/Plastic_816.jpg,plastic,plastic,0.703
+Plastic/Plastic_817.jpg,plastic,plastic,0.8568
+Plastic/Plastic_818.jpg,plastic,plastic,0.7007
+Plastic/Plastic_819.jpg,plastic,plastic,0.828
+Plastic/Plastic_82.jpg,plastic,metal,0.731
+Plastic/Plastic_820.jpg,plastic,plastic,0.8509
+Plastic/Plastic_821.jpg,plastic,plastic,0.7378
+Plastic/Plastic_822.jpg,plastic,plastic,0.8185
+Plastic/Plastic_823.jpg,plastic,trash,0.6243
+Plastic/Plastic_824.jpg,plastic,plastic,0.6126
+Plastic/Plastic_825.jpg,plastic,plastic,0.819
+Plastic/Plastic_826.jpg,plastic,plastic,0.8307
+Plastic/Plastic_827.jpg,plastic,plastic,0.6328
+Plastic/Plastic_828.jpg,plastic,plastic,0.7674
+Plastic/Plastic_829.jpg,plastic,plastic,0.6293
+Plastic/Plastic_83.jpg,plastic,trash,0.328
+Plastic/Plastic_830.jpg,plastic,plastic,0.8371
+Plastic/Plastic_831.jpg,plastic,plastic,0.7186
+Plastic/Plastic_832.jpg,plastic,plastic,0.7063
+Plastic/Plastic_833.jpg,plastic,plastic,0.6182
+Plastic/Plastic_834.jpg,plastic,glass,0.9087
+Plastic/Plastic_835.jpg,plastic,trash,0.423
+Plastic/Plastic_836.jpg,plastic,metal,0.3789
+Plastic/Plastic_837.jpg,plastic,plastic,0.7328
+Plastic/Plastic_838.jpg,plastic,plastic,0.9247
+Plastic/Plastic_839.jpg,plastic,trash,0.5206
+Plastic/Plastic_84.jpg,plastic,metal,0.8321
+Plastic/Plastic_840.jpg,plastic,plastic,0.6746
+Plastic/Plastic_841.jpg,plastic,plastic,0.8239
+Plastic/Plastic_842.jpg,plastic,plastic,0.827
+Plastic/Plastic_843.jpg,plastic,paper,0.3972
+Plastic/Plastic_844.jpg,plastic,paper,0.5514
+Plastic/Plastic_845.jpg,plastic,metal,0.4574
+Plastic/Plastic_846.jpg,plastic,paper,0.6404
+Plastic/Plastic_847.jpg,plastic,plastic,0.7092
+Plastic/Plastic_848.jpg,plastic,paper,0.6748
+Plastic/Plastic_849.jpg,plastic,paper,0.5291
+Plastic/Plastic_85.jpg,plastic,metal,0.4965
+Plastic/Plastic_850.jpg,plastic,plastic,0.7611
+Plastic/Plastic_851.jpg,plastic,plastic,0.5982
+Plastic/Plastic_852.jpg,plastic,plastic,0.9619
+Plastic/Plastic_853.jpg,plastic,glass,0.7802
+Plastic/Plastic_854.jpg,plastic,plastic,0.4133
+Plastic/Plastic_855.jpg,plastic,plastic,0.6956
+Plastic/Plastic_856.jpg,plastic,trash,0.5677
+Plastic/Plastic_857.jpg,plastic,plastic,0.7825
+Plastic/Plastic_858.jpg,plastic,plastic,0.8787
+Plastic/Plastic_859.jpg,plastic,plastic,0.5175
+Plastic/Plastic_86.jpg,plastic,paper,0.5305
+Plastic/Plastic_860.jpg,plastic,plastic,0.791
+Plastic/Plastic_861.jpg,plastic,plastic,0.7431
+Plastic/Plastic_862.jpg,plastic,plastic,0.8282
+Plastic/Plastic_863.jpg,plastic,plastic,0.7319
+Plastic/Plastic_864.jpg,plastic,plastic,0.651
+Plastic/Plastic_865.jpg,plastic,plastic,0.7578
+Plastic/Plastic_866.jpg,plastic,plastic,0.7509
+Plastic/Plastic_867.jpg,plastic,trash,0.7606
+Plastic/Plastic_868.jpg,plastic,trash,0.2892
+Plastic/Plastic_869.jpg,plastic,paper,0.4408
+Plastic/Plastic_87.jpg,plastic,paper,0.4151
+Plastic/Plastic_870.jpg,plastic,plastic,0.802
+Plastic/Plastic_871.jpg,plastic,plastic,0.7144
+Plastic/Plastic_872.jpg,plastic,plastic,0.8283
+Plastic/Plastic_873.jpg,plastic,plastic,0.6429
+Plastic/Plastic_874.jpg,plastic,paper,0.3874
+Plastic/Plastic_875.jpg,plastic,glass,0.4672
+Plastic/Plastic_876.jpg,plastic,plastic,0.6874
+Plastic/Plastic_877.jpg,plastic,trash,0.5591
+Plastic/Plastic_878.jpg,plastic,trash,0.9618
+Plastic/Plastic_879.jpg,plastic,trash,0.3232
+Plastic/Plastic_88.jpg,plastic,metal,0.3965
+Plastic/Plastic_880.jpg,plastic,plastic,0.696
+Plastic/Plastic_881.jpg,plastic,paper,0.4256
+Plastic/Plastic_882.jpg,plastic,plastic,0.8767
+Plastic/Plastic_883.jpg,plastic,plastic,0.787
+Plastic/Plastic_884.jpg,plastic,plastic,0.5621
+Plastic/Plastic_885.jpg,plastic,plastic,0.6591
+Plastic/Plastic_886.jpg,plastic,plastic,0.726
+Plastic/Plastic_887.jpg,plastic,plastic,0.7968
+Plastic/Plastic_888.jpg,plastic,plastic,0.6846
+Plastic/Plastic_889.jpg,plastic,plastic,0.7362
+Plastic/Plastic_89.jpg,plastic,metal,0.7061
+Plastic/Plastic_890.jpg,plastic,paper,0.4158
+Plastic/Plastic_891.jpg,plastic,plastic,0.7929
+Plastic/Plastic_892.jpg,plastic,plastic,0.3048
+Plastic/Plastic_893.jpg,plastic,plastic,0.3529
+Plastic/Plastic_894.jpg,plastic,plastic,0.5641
+Plastic/Plastic_895.jpg,plastic,plastic,0.4643
+Plastic/Plastic_896.jpg,plastic,plastic,0.8429
+Plastic/Plastic_897.jpg,plastic,plastic,0.8693
+Plastic/Plastic_898.jpg,plastic,plastic,0.7276
+Plastic/Plastic_899.jpg,plastic,plastic,0.6422
+Plastic/Plastic_9.jpg,plastic,plastic,0.4128
+Plastic/Plastic_90.jpg,plastic,plastic,0.8112
+Plastic/Plastic_900.jpg,plastic,plastic,0.8425
+Plastic/Plastic_901.jpg,plastic,trash,0.8571
+Plastic/Plastic_902.jpg,plastic,plastic,0.9401
+Plastic/Plastic_903.jpg,plastic,plastic,0.8692
+Plastic/Plastic_904.jpg,plastic,plastic,0.6045
+Plastic/Plastic_905.jpg,plastic,plastic,0.8846
+Plastic/Plastic_906.jpg,plastic,plastic,0.91
+Plastic/Plastic_907.jpg,plastic,plastic,0.8899
+Plastic/Plastic_908.jpg,plastic,plastic,0.7776
+Plastic/Plastic_909.jpg,plastic,plastic,0.5838
+Plastic/Plastic_91.jpg,plastic,metal,0.4753
+Plastic/Plastic_910.jpg,plastic,plastic,0.7172
+Plastic/Plastic_911.jpg,plastic,plastic,0.8089
+Plastic/Plastic_912.jpg,plastic,trash,0.5301
+Plastic/Plastic_913.jpg,plastic,plastic,0.9405
+Plastic/Plastic_914.jpg,plastic,trash,0.4497
+Plastic/Plastic_915.jpg,plastic,plastic,0.3816
+Plastic/Plastic_916.jpg,plastic,paper,0.473
+Plastic/Plastic_917.jpg,plastic,plastic,0.7764
+Plastic/Plastic_918.jpg,plastic,plastic,0.7586
+Plastic/Plastic_919.jpg,plastic,plastic,0.9048
+Plastic/Plastic_92.jpg,plastic,plastic,0.4711
+Plastic/Plastic_920.jpg,plastic,glass,0.784
+Plastic/Plastic_921.jpg,plastic,plastic,0.8037
+Plastic/Plastic_93.jpg,plastic,plastic,0.3927
+Plastic/Plastic_94.jpg,plastic,trash,0.3897
+Plastic/Plastic_95.jpg,plastic,trash,0.6872
+Plastic/Plastic_96.jpg,plastic,plastic,0.6258
+Plastic/Plastic_97.jpg,plastic,plastic,0.6188
+Plastic/Plastic_98.jpg,plastic,plastic,0.757
+Plastic/Plastic_99.jpg,plastic,metal,0.8392
+Miscellaneous Trash/Miscellaneous Trash_1.jpg,trash,paper,0.895
+Miscellaneous Trash/Miscellaneous Trash_10.jpg,trash,trash,0.3732
+Miscellaneous Trash/Miscellaneous Trash_100.jpg,trash,paper,0.323
+Miscellaneous Trash/Miscellaneous Trash_101.jpg,trash,paper,0.7635
+Miscellaneous Trash/Miscellaneous Trash_102.jpg,trash,trash,0.5012
+Miscellaneous Trash/Miscellaneous Trash_103.jpg,trash,trash,0.4864
+Miscellaneous Trash/Miscellaneous Trash_104.jpg,trash,plastic,0.4023
+Miscellaneous Trash/Miscellaneous Trash_105.jpg,trash,trash,0.8047
+Miscellaneous Trash/Miscellaneous Trash_106.jpg,trash,plastic,0.4614
+Miscellaneous Trash/Miscellaneous Trash_107.jpg,trash,trash,0.7411
+Miscellaneous Trash/Miscellaneous Trash_108.jpg,trash,trash,0.4948
+Miscellaneous Trash/Miscellaneous Trash_109.jpg,trash,plastic,0.3997
+Miscellaneous Trash/Miscellaneous Trash_11.jpg,trash,paper,0.6795
+Miscellaneous Trash/Miscellaneous Trash_110.jpg,trash,trash,0.7459
+Miscellaneous Trash/Miscellaneous Trash_111.jpg,trash,trash,0.9187
+Miscellaneous Trash/Miscellaneous Trash_112.jpg,trash,trash,0.5878
+Miscellaneous Trash/Miscellaneous Trash_113.jpg,trash,plastic,0.4561
+Miscellaneous Trash/Miscellaneous Trash_114.jpg,trash,trash,0.7193
+Miscellaneous Trash/Miscellaneous Trash_115.jpg,trash,trash,0.389
+Miscellaneous Trash/Miscellaneous Trash_116.jpg,trash,plastic,0.3422
+Miscellaneous Trash/Miscellaneous Trash_117.jpg,trash,paper,0.4518
+Miscellaneous Trash/Miscellaneous Trash_118.jpg,trash,paper,0.8986
+Miscellaneous Trash/Miscellaneous Trash_119.jpg,trash,trash,0.424
+Miscellaneous Trash/Miscellaneous Trash_12.jpg,trash,paper,0.2642
+Miscellaneous Trash/Miscellaneous Trash_120.jpg,trash,plastic,0.3587
+Miscellaneous Trash/Miscellaneous Trash_121.jpg,trash,metal,0.4562
+Miscellaneous Trash/Miscellaneous Trash_122.jpg,trash,metal,0.7062
+Miscellaneous Trash/Miscellaneous Trash_123.jpg,trash,glass,0.5525
+Miscellaneous Trash/Miscellaneous Trash_124.jpg,trash,metal,0.6027
+Miscellaneous Trash/Miscellaneous Trash_125.jpg,trash,cardboard,0.3181
+Miscellaneous Trash/Miscellaneous Trash_126.jpg,trash,trash,0.7235
+Miscellaneous Trash/Miscellaneous Trash_127.jpg,trash,metal,0.5223
+Miscellaneous Trash/Miscellaneous Trash_128.jpg,trash,metal,0.354
+Miscellaneous Trash/Miscellaneous Trash_129.jpg,trash,trash,0.4367
+Miscellaneous Trash/Miscellaneous Trash_13.jpg,trash,metal,0.8318
+Miscellaneous Trash/Miscellaneous Trash_130.jpg,trash,trash,0.3138
+Miscellaneous Trash/Miscellaneous Trash_131.jpg,trash,trash,0.3683
+Miscellaneous Trash/Miscellaneous Trash_132.jpg,trash,paper,0.5204
+Miscellaneous Trash/Miscellaneous Trash_133.jpg,trash,metal,0.3376
+Miscellaneous Trash/Miscellaneous Trash_134.jpg,trash,metal,0.5122
+Miscellaneous Trash/Miscellaneous Trash_135.jpg,trash,metal,0.4659
+Miscellaneous Trash/Miscellaneous Trash_136.jpg,trash,paper,0.4339
+Miscellaneous Trash/Miscellaneous Trash_137.jpg,trash,trash,0.6098
+Miscellaneous Trash/Miscellaneous Trash_138.jpg,trash,trash,0.56
+Miscellaneous Trash/Miscellaneous Trash_139.jpg,trash,paper,0.7965
+Miscellaneous Trash/Miscellaneous Trash_14.jpg,trash,trash,0.5415
+Miscellaneous Trash/Miscellaneous Trash_140.jpg,trash,metal,0.2824
+Miscellaneous Trash/Miscellaneous Trash_141.jpg,trash,paper,0.7658
+Miscellaneous Trash/Miscellaneous Trash_142.jpg,trash,paper,0.5951
+Miscellaneous Trash/Miscellaneous Trash_143.jpg,trash,paper,0.724
+Miscellaneous Trash/Miscellaneous Trash_144.jpg,trash,paper,0.8131
+Miscellaneous Trash/Miscellaneous Trash_145.jpg,trash,paper,0.3273
+Miscellaneous Trash/Miscellaneous Trash_146.jpg,trash,plastic,0.3963
+Miscellaneous Trash/Miscellaneous Trash_147.jpg,trash,paper,0.4061
+Miscellaneous Trash/Miscellaneous Trash_148.jpg,trash,paper,0.8182
+Miscellaneous Trash/Miscellaneous Trash_149.jpg,trash,paper,0.6187
+Miscellaneous Trash/Miscellaneous Trash_15.jpg,trash,paper,0.4832
+Miscellaneous Trash/Miscellaneous Trash_150.jpg,trash,paper,0.7598
+Miscellaneous Trash/Miscellaneous Trash_151.jpg,trash,paper,0.5083
+Miscellaneous Trash/Miscellaneous Trash_152.jpg,trash,paper,0.7341
+Miscellaneous Trash/Miscellaneous Trash_153.jpg,trash,paper,0.7673
+Miscellaneous Trash/Miscellaneous Trash_154.jpg,trash,paper,0.3665
+Miscellaneous Trash/Miscellaneous Trash_155.jpg,trash,paper,0.9167
+Miscellaneous Trash/Miscellaneous Trash_156.jpg,trash,metal,0.3509
+Miscellaneous Trash/Miscellaneous Trash_157.jpg,trash,metal,0.4334
+Miscellaneous Trash/Miscellaneous Trash_158.jpg,trash,metal,0.2536
+Miscellaneous Trash/Miscellaneous Trash_159.jpg,trash,paper,0.4394
+Miscellaneous Trash/Miscellaneous Trash_16.jpg,trash,paper,0.5686
+Miscellaneous Trash/Miscellaneous Trash_160.jpg,trash,paper,0.4809
+Miscellaneous Trash/Miscellaneous Trash_161.jpg,trash,paper,0.418
+Miscellaneous Trash/Miscellaneous Trash_162.jpg,trash,paper,0.8122
+Miscellaneous Trash/Miscellaneous Trash_163.jpg,trash,metal,0.4259
+Miscellaneous Trash/Miscellaneous Trash_164.jpg,trash,paper,0.5071
+Miscellaneous Trash/Miscellaneous Trash_165.jpg,trash,paper,0.8017
+Miscellaneous Trash/Miscellaneous Trash_166.jpg,trash,paper,0.9217
+Miscellaneous Trash/Miscellaneous Trash_167.jpg,trash,paper,0.3786
+Miscellaneous Trash/Miscellaneous Trash_168.jpg,trash,metal,0.4251
+Miscellaneous Trash/Miscellaneous Trash_169.jpg,trash,trash,0.3648
+Miscellaneous Trash/Miscellaneous Trash_17.jpg,trash,trash,0.5757
+Miscellaneous Trash/Miscellaneous Trash_170.jpg,trash,metal,0.4628
+Miscellaneous Trash/Miscellaneous Trash_171.jpg,trash,metal,0.4263
+Miscellaneous Trash/Miscellaneous Trash_172.jpg,trash,trash,0.6815
+Miscellaneous Trash/Miscellaneous Trash_173.jpg,trash,trash,0.461
+Miscellaneous Trash/Miscellaneous Trash_174.jpg,trash,metal,0.3892
+Miscellaneous Trash/Miscellaneous Trash_175.jpg,trash,trash,0.5398
+Miscellaneous Trash/Miscellaneous Trash_176.jpg,trash,plastic,0.381
+Miscellaneous Trash/Miscellaneous Trash_177.jpg,trash,paper,0.8639
+Miscellaneous Trash/Miscellaneous Trash_178.jpg,trash,trash,0.7808
+Miscellaneous Trash/Miscellaneous Trash_179.jpg,trash,metal,0.3181
+Miscellaneous Trash/Miscellaneous Trash_18.jpg,trash,trash,0.5326
+Miscellaneous Trash/Miscellaneous Trash_180.jpg,trash,paper,0.9003
+Miscellaneous Trash/Miscellaneous Trash_181.jpg,trash,paper,0.5833
+Miscellaneous Trash/Miscellaneous Trash_182.jpg,trash,cardboard,0.3891
+Miscellaneous Trash/Miscellaneous Trash_183.jpg,trash,paper,0.9147
+Miscellaneous Trash/Miscellaneous Trash_184.jpg,trash,paper,0.8827
+Miscellaneous Trash/Miscellaneous Trash_185.jpg,trash,paper,0.8006
+Miscellaneous Trash/Miscellaneous Trash_186.jpg,trash,paper,0.699
+Miscellaneous Trash/Miscellaneous Trash_187.jpg,trash,paper,0.7264
+Miscellaneous Trash/Miscellaneous Trash_188.jpg,trash,plastic,0.3627
+Miscellaneous Trash/Miscellaneous Trash_189.jpg,trash,paper,0.4644
+Miscellaneous Trash/Miscellaneous Trash_19.jpg,trash,trash,0.7558
+Miscellaneous Trash/Miscellaneous Trash_190.jpg,trash,trash,0.5786
+Miscellaneous Trash/Miscellaneous Trash_191.jpg,trash,paper,0.4865
+Miscellaneous Trash/Miscellaneous Trash_192.jpg,trash,metal,0.638
+Miscellaneous Trash/Miscellaneous Trash_193.jpg,trash,paper,0.4699
+Miscellaneous Trash/Miscellaneous Trash_194.jpg,trash,paper,0.2999
+Miscellaneous Trash/Miscellaneous Trash_195.jpg,trash,paper,0.6905
+Miscellaneous Trash/Miscellaneous Trash_196.jpg,trash,glass,0.4629
+Miscellaneous Trash/Miscellaneous Trash_197.jpg,trash,plastic,0.3618
+Miscellaneous Trash/Miscellaneous Trash_198.jpg,trash,paper,0.7474
+Miscellaneous Trash/Miscellaneous Trash_199.jpg,trash,paper,0.9378
+Miscellaneous Trash/Miscellaneous Trash_2.jpg,trash,paper,0.4331
+Miscellaneous Trash/Miscellaneous Trash_20.jpg,trash,trash,0.2451
+Miscellaneous Trash/Miscellaneous Trash_200.jpg,trash,paper,0.9187
+Miscellaneous Trash/Miscellaneous Trash_201.jpg,trash,trash,0.4822
+Miscellaneous Trash/Miscellaneous Trash_202.jpg,trash,paper,0.9215
+Miscellaneous Trash/Miscellaneous Trash_203.jpg,trash,paper,0.7955
+Miscellaneous Trash/Miscellaneous Trash_204.jpg,trash,paper,0.6501
+Miscellaneous Trash/Miscellaneous Trash_205.jpg,trash,plastic,0.5553
+Miscellaneous Trash/Miscellaneous Trash_206.jpg,trash,paper,0.8824
+Miscellaneous Trash/Miscellaneous Trash_207.jpg,trash,paper,0.9194
+Miscellaneous Trash/Miscellaneous Trash_208.jpg,trash,paper,0.9167
+Miscellaneous Trash/Miscellaneous Trash_209.jpg,trash,plastic,0.3404
+Miscellaneous Trash/Miscellaneous Trash_21.jpg,trash,paper,0.4831
+Miscellaneous Trash/Miscellaneous Trash_210.jpg,trash,trash,0.684
+Miscellaneous Trash/Miscellaneous Trash_211.jpg,trash,paper,0.958
+Miscellaneous Trash/Miscellaneous Trash_212.jpg,trash,trash,0.6674
+Miscellaneous Trash/Miscellaneous Trash_213.jpg,trash,paper,0.9118
+Miscellaneous Trash/Miscellaneous Trash_214.jpg,trash,paper,0.7514
+Miscellaneous Trash/Miscellaneous Trash_215.jpg,trash,trash,0.7429
+Miscellaneous Trash/Miscellaneous Trash_216.jpg,trash,trash,0.7919
+Miscellaneous Trash/Miscellaneous Trash_217.jpg,trash,trash,0.5285
+Miscellaneous Trash/Miscellaneous Trash_218.jpg,trash,plastic,0.4257
+Miscellaneous Trash/Miscellaneous Trash_219.jpg,trash,paper,0.7185
+Miscellaneous Trash/Miscellaneous Trash_22.jpg,trash,paper,0.6078
+Miscellaneous Trash/Miscellaneous Trash_220.jpg,trash,metal,0.434
+Miscellaneous Trash/Miscellaneous Trash_221.jpg,trash,paper,0.5948
+Miscellaneous Trash/Miscellaneous Trash_222.jpg,trash,metal,0.6346
+Miscellaneous Trash/Miscellaneous Trash_223.jpg,trash,paper,0.6386
+Miscellaneous Trash/Miscellaneous Trash_224.jpg,trash,trash,0.7767
+Miscellaneous Trash/Miscellaneous Trash_225.jpg,trash,metal,0.4892
+Miscellaneous Trash/Miscellaneous Trash_226.jpg,trash,paper,0.4231
+Miscellaneous Trash/Miscellaneous Trash_227.jpg,trash,paper,0.3251
+Miscellaneous Trash/Miscellaneous Trash_228.jpg,trash,metal,0.5371
+Miscellaneous Trash/Miscellaneous Trash_229.jpg,trash,metal,0.8096
+Miscellaneous Trash/Miscellaneous Trash_23.jpg,trash,plastic,0.6559
+Miscellaneous Trash/Miscellaneous Trash_230.jpg,trash,metal,0.7054
+Miscellaneous Trash/Miscellaneous Trash_231.jpg,trash,cardboard,0.2879
+Miscellaneous Trash/Miscellaneous Trash_232.jpg,trash,plastic,0.6874
+Miscellaneous Trash/Miscellaneous Trash_233.jpg,trash,cardboard,0.3725
+Miscellaneous Trash/Miscellaneous Trash_234.jpg,trash,paper,0.793
+Miscellaneous Trash/Miscellaneous Trash_235.jpg,trash,metal,0.5488
+Miscellaneous Trash/Miscellaneous Trash_236.jpg,trash,paper,0.7967
+Miscellaneous Trash/Miscellaneous Trash_237.jpg,trash,paper,0.9198
+Miscellaneous Trash/Miscellaneous Trash_238.jpg,trash,paper,0.8902
+Miscellaneous Trash/Miscellaneous Trash_239.jpg,trash,paper,0.7851
+Miscellaneous Trash/Miscellaneous Trash_24.jpg,trash,metal,0.7986
+Miscellaneous Trash/Miscellaneous Trash_240.jpg,trash,paper,0.9257
+Miscellaneous Trash/Miscellaneous Trash_241.jpg,trash,paper,0.8558
+Miscellaneous Trash/Miscellaneous Trash_242.jpg,trash,paper,0.952
+Miscellaneous Trash/Miscellaneous Trash_243.jpg,trash,paper,0.952
+Miscellaneous Trash/Miscellaneous Trash_244.jpg,trash,paper,0.9441
+Miscellaneous Trash/Miscellaneous Trash_245.jpg,trash,trash,0.8778
+Miscellaneous Trash/Miscellaneous Trash_246.jpg,trash,metal,0.3367
+Miscellaneous Trash/Miscellaneous Trash_247.jpg,trash,paper,0.3107
+Miscellaneous Trash/Miscellaneous Trash_248.jpg,trash,plastic,0.3174
+Miscellaneous Trash/Miscellaneous Trash_249.jpg,trash,paper,0.564
+Miscellaneous Trash/Miscellaneous Trash_25.jpg,trash,trash,0.5191
+Miscellaneous Trash/Miscellaneous Trash_250.jpg,trash,paper,0.302
+Miscellaneous Trash/Miscellaneous Trash_251.jpg,trash,metal,0.4239
+Miscellaneous Trash/Miscellaneous Trash_252.jpg,trash,trash,0.8225
+Miscellaneous Trash/Miscellaneous Trash_253.jpg,trash,metal,0.4389
+Miscellaneous Trash/Miscellaneous Trash_254.jpg,trash,paper,0.3127
+Miscellaneous Trash/Miscellaneous Trash_255.jpg,trash,trash,0.4851
+Miscellaneous Trash/Miscellaneous Trash_256.jpg,trash,paper,0.6904
+Miscellaneous Trash/Miscellaneous Trash_257.jpg,trash,metal,0.7136
+Miscellaneous Trash/Miscellaneous Trash_258.jpg,trash,paper,0.4301
+Miscellaneous Trash/Miscellaneous Trash_259.jpg,trash,plastic,0.5225
+Miscellaneous Trash/Miscellaneous Trash_26.jpg,trash,plastic,0.4724
+Miscellaneous Trash/Miscellaneous Trash_260.jpg,trash,paper,0.474
+Miscellaneous Trash/Miscellaneous Trash_261.jpg,trash,plastic,0.3804
+Miscellaneous Trash/Miscellaneous Trash_262.jpg,trash,plastic,0.2873
+Miscellaneous Trash/Miscellaneous Trash_263.jpg,trash,metal,0.4171
+Miscellaneous Trash/Miscellaneous Trash_264.jpg,trash,paper,0.4748
+Miscellaneous Trash/Miscellaneous Trash_265.jpg,trash,paper,0.5378
+Miscellaneous Trash/Miscellaneous Trash_266.jpg,trash,paper,0.4793
+Miscellaneous Trash/Miscellaneous Trash_267.jpg,trash,plastic,0.3654
+Miscellaneous Trash/Miscellaneous Trash_268.jpg,trash,metal,0.541
+Miscellaneous Trash/Miscellaneous Trash_269.jpg,trash,plastic,0.407
+Miscellaneous Trash/Miscellaneous Trash_27.jpg,trash,trash,0.557
+Miscellaneous Trash/Miscellaneous Trash_270.jpg,trash,plastic,0.3793
+Miscellaneous Trash/Miscellaneous Trash_271.jpg,trash,plastic,0.4242
+Miscellaneous Trash/Miscellaneous Trash_272.jpg,trash,metal,0.846
+Miscellaneous Trash/Miscellaneous Trash_273.jpg,trash,cardboard,0.5598
+Miscellaneous Trash/Miscellaneous Trash_274.jpg,trash,metal,0.7032
+Miscellaneous Trash/Miscellaneous Trash_275.jpg,trash,metal,0.8849
+Miscellaneous Trash/Miscellaneous Trash_276.jpg,trash,metal,0.7311
+Miscellaneous Trash/Miscellaneous Trash_277.jpg,trash,glass,0.2693
+Miscellaneous Trash/Miscellaneous Trash_278.jpg,trash,paper,0.316
+Miscellaneous Trash/Miscellaneous Trash_279.jpg,trash,plastic,0.5368
+Miscellaneous Trash/Miscellaneous Trash_28.jpg,trash,paper,0.6008
+Miscellaneous Trash/Miscellaneous Trash_280.jpg,trash,cardboard,0.2819
+Miscellaneous Trash/Miscellaneous Trash_281.jpg,trash,paper,0.5908
+Miscellaneous Trash/Miscellaneous Trash_282.jpg,trash,paper,0.4391
+Miscellaneous Trash/Miscellaneous Trash_283.jpg,trash,paper,0.7259
+Miscellaneous Trash/Miscellaneous Trash_284.jpg,trash,paper,0.6693
+Miscellaneous Trash/Miscellaneous Trash_285.jpg,trash,paper,0.6844
+Miscellaneous Trash/Miscellaneous Trash_286.jpg,trash,metal,0.8763
+Miscellaneous Trash/Miscellaneous Trash_287.jpg,trash,paper,0.4103
+Miscellaneous Trash/Miscellaneous Trash_288.jpg,trash,paper,0.8859
+Miscellaneous Trash/Miscellaneous Trash_289.jpg,trash,paper,0.8966
+Miscellaneous Trash/Miscellaneous Trash_29.jpg,trash,paper,0.6352
+Miscellaneous Trash/Miscellaneous Trash_290.jpg,trash,metal,0.8137
+Miscellaneous Trash/Miscellaneous Trash_291.jpg,trash,paper,0.9187
+Miscellaneous Trash/Miscellaneous Trash_292.jpg,trash,paper,0.824
+Miscellaneous Trash/Miscellaneous Trash_293.jpg,trash,paper,0.7384
+Miscellaneous Trash/Miscellaneous Trash_294.jpg,trash,paper,0.5523
+Miscellaneous Trash/Miscellaneous Trash_295.jpg,trash,paper,0.9045
+Miscellaneous Trash/Miscellaneous Trash_296.jpg,trash,paper,0.7306
+Miscellaneous Trash/Miscellaneous Trash_297.jpg,trash,paper,0.5228
+Miscellaneous Trash/Miscellaneous Trash_298.jpg,trash,paper,0.6473
+Miscellaneous Trash/Miscellaneous Trash_299.jpg,trash,trash,0.5641
+Miscellaneous Trash/Miscellaneous Trash_3.jpg,trash,trash,0.3695
+Miscellaneous Trash/Miscellaneous Trash_30.jpg,trash,paper,0.4473
+Miscellaneous Trash/Miscellaneous Trash_300.jpg,trash,cardboard,0.4673
+Miscellaneous Trash/Miscellaneous Trash_301.jpg,trash,paper,0.4051
+Miscellaneous Trash/Miscellaneous Trash_302.jpg,trash,paper,0.7334
+Miscellaneous Trash/Miscellaneous Trash_303.jpg,trash,trash,0.4571
+Miscellaneous Trash/Miscellaneous Trash_304.jpg,trash,trash,0.7828
+Miscellaneous Trash/Miscellaneous Trash_305.jpg,trash,trash,0.792
+Miscellaneous Trash/Miscellaneous Trash_306.jpg,trash,trash,0.9028
+Miscellaneous Trash/Miscellaneous Trash_307.jpg,trash,trash,0.7272
+Miscellaneous Trash/Miscellaneous Trash_308.jpg,trash,plastic,0.4291
+Miscellaneous Trash/Miscellaneous Trash_309.jpg,trash,trash,0.3428
+Miscellaneous Trash/Miscellaneous Trash_31.jpg,trash,paper,0.4265
+Miscellaneous Trash/Miscellaneous Trash_310.jpg,trash,trash,0.3276
+Miscellaneous Trash/Miscellaneous Trash_311.jpg,trash,metal,0.5421
+Miscellaneous Trash/Miscellaneous Trash_312.jpg,trash,plastic,0.4351
+Miscellaneous Trash/Miscellaneous Trash_313.jpg,trash,glass,0.3749
+Miscellaneous Trash/Miscellaneous Trash_314.jpg,trash,paper,0.3773
+Miscellaneous Trash/Miscellaneous Trash_315.jpg,trash,metal,0.5093
+Miscellaneous Trash/Miscellaneous Trash_316.jpg,trash,paper,0.9412
+Miscellaneous Trash/Miscellaneous Trash_317.jpg,trash,paper,0.9615
+Miscellaneous Trash/Miscellaneous Trash_318.jpg,trash,paper,0.2747
+Miscellaneous Trash/Miscellaneous Trash_319.jpg,trash,metal,0.2348
+Miscellaneous Trash/Miscellaneous Trash_32.jpg,trash,paper,0.3574
+Miscellaneous Trash/Miscellaneous Trash_320.jpg,trash,cardboard,0.3126
+Miscellaneous Trash/Miscellaneous Trash_321.jpg,trash,paper,0.5392
+Miscellaneous Trash/Miscellaneous Trash_322.jpg,trash,trash,0.8494
+Miscellaneous Trash/Miscellaneous Trash_323.jpg,trash,metal,0.6407
+Miscellaneous Trash/Miscellaneous Trash_324.jpg,trash,trash,0.6944
+Miscellaneous Trash/Miscellaneous Trash_325.jpg,trash,trash,0.8458
+Miscellaneous Trash/Miscellaneous Trash_326.jpg,trash,trash,0.9243
+Miscellaneous Trash/Miscellaneous Trash_327.jpg,trash,trash,0.6234
+Miscellaneous Trash/Miscellaneous Trash_328.jpg,trash,trash,0.8934
+Miscellaneous Trash/Miscellaneous Trash_329.jpg,trash,trash,0.4416
+Miscellaneous Trash/Miscellaneous Trash_33.jpg,trash,trash,0.2529
+Miscellaneous Trash/Miscellaneous Trash_330.jpg,trash,trash,0.4739
+Miscellaneous Trash/Miscellaneous Trash_331.jpg,trash,trash,0.8833
+Miscellaneous Trash/Miscellaneous Trash_332.jpg,trash,paper,0.7137
+Miscellaneous Trash/Miscellaneous Trash_333.jpg,trash,paper,0.5342
+Miscellaneous Trash/Miscellaneous Trash_334.jpg,trash,paper,0.5477
+Miscellaneous Trash/Miscellaneous Trash_335.jpg,trash,metal,0.6016
+Miscellaneous Trash/Miscellaneous Trash_336.jpg,trash,trash,0.4551
+Miscellaneous Trash/Miscellaneous Trash_337.jpg,trash,paper,0.6885
+Miscellaneous Trash/Miscellaneous Trash_338.jpg,trash,metal,0.4144
+Miscellaneous Trash/Miscellaneous Trash_339.jpg,trash,paper,0.6351
+Miscellaneous Trash/Miscellaneous Trash_34.jpg,trash,trash,0.2594
+Miscellaneous Trash/Miscellaneous Trash_340.jpg,trash,paper,0.7675
+Miscellaneous Trash/Miscellaneous Trash_341.jpg,trash,paper,0.9102
+Miscellaneous Trash/Miscellaneous Trash_342.jpg,trash,paper,0.9447
+Miscellaneous Trash/Miscellaneous Trash_343.jpg,trash,paper,0.9162
+Miscellaneous Trash/Miscellaneous Trash_344.jpg,trash,paper,0.7986
+Miscellaneous Trash/Miscellaneous Trash_345.jpg,trash,paper,0.9336
+Miscellaneous Trash/Miscellaneous Trash_346.jpg,trash,plastic,0.3835
+Miscellaneous Trash/Miscellaneous Trash_347.jpg,trash,paper,0.7779
+Miscellaneous Trash/Miscellaneous Trash_348.jpg,trash,paper,0.4297
+Miscellaneous Trash/Miscellaneous Trash_349.jpg,trash,paper,0.7911
+Miscellaneous Trash/Miscellaneous Trash_35.jpg,trash,trash,0.4704
+Miscellaneous Trash/Miscellaneous Trash_350.jpg,trash,paper,0.8757
+Miscellaneous Trash/Miscellaneous Trash_351.jpg,trash,paper,0.9056
+Miscellaneous Trash/Miscellaneous Trash_352.jpg,trash,paper,0.6863
+Miscellaneous Trash/Miscellaneous Trash_353.jpg,trash,paper,0.8116
+Miscellaneous Trash/Miscellaneous Trash_354.jpg,trash,paper,0.8358
+Miscellaneous Trash/Miscellaneous Trash_355.jpg,trash,paper,0.8977
+Miscellaneous Trash/Miscellaneous Trash_356.jpg,trash,paper,0.3852
+Miscellaneous Trash/Miscellaneous Trash_357.jpg,trash,paper,0.5458
+Miscellaneous Trash/Miscellaneous Trash_358.jpg,trash,metal,0.7439
+Miscellaneous Trash/Miscellaneous Trash_359.jpg,trash,trash,0.6294
+Miscellaneous Trash/Miscellaneous Trash_36.jpg,trash,metal,0.3288
+Miscellaneous Trash/Miscellaneous Trash_360.jpg,trash,trash,0.5904
+Miscellaneous Trash/Miscellaneous Trash_361.jpg,trash,paper,0.8006
+Miscellaneous Trash/Miscellaneous Trash_362.jpg,trash,paper,0.9477
+Miscellaneous Trash/Miscellaneous Trash_363.jpg,trash,paper,0.9042
+Miscellaneous Trash/Miscellaneous Trash_364.jpg,trash,trash,0.9162
+Miscellaneous Trash/Miscellaneous Trash_365.jpg,trash,trash,0.8768
+Miscellaneous Trash/Miscellaneous Trash_366.jpg,trash,paper,0.8877
+Miscellaneous Trash/Miscellaneous Trash_367.jpg,trash,trash,0.8445
+Miscellaneous Trash/Miscellaneous Trash_368.jpg,trash,metal,0.6622
+Miscellaneous Trash/Miscellaneous Trash_369.jpg,trash,paper,0.906
+Miscellaneous Trash/Miscellaneous Trash_37.jpg,trash,trash,0.5593
+Miscellaneous Trash/Miscellaneous Trash_370.jpg,trash,paper,0.8639
+Miscellaneous Trash/Miscellaneous Trash_371.jpg,trash,metal,0.5258
+Miscellaneous Trash/Miscellaneous Trash_372.jpg,trash,paper,0.4462
+Miscellaneous Trash/Miscellaneous Trash_373.jpg,trash,paper,0.6764
+Miscellaneous Trash/Miscellaneous Trash_374.jpg,trash,paper,0.8716
+Miscellaneous Trash/Miscellaneous Trash_375.jpg,trash,paper,0.4425
+Miscellaneous Trash/Miscellaneous Trash_376.jpg,trash,paper,0.6151
+Miscellaneous Trash/Miscellaneous Trash_377.jpg,trash,paper,0.2674
+Miscellaneous Trash/Miscellaneous Trash_378.jpg,trash,paper,0.4397
+Miscellaneous Trash/Miscellaneous Trash_379.jpg,trash,paper,0.3909
+Miscellaneous Trash/Miscellaneous Trash_38.jpg,trash,plastic,0.5484
+Miscellaneous Trash/Miscellaneous Trash_380.jpg,trash,metal,0.4336
+Miscellaneous Trash/Miscellaneous Trash_381.jpg,trash,metal,0.4838
+Miscellaneous Trash/Miscellaneous Trash_382.jpg,trash,paper,0.7597
+Miscellaneous Trash/Miscellaneous Trash_383.jpg,trash,paper,0.7051
+Miscellaneous Trash/Miscellaneous Trash_384.jpg,trash,paper,0.7098
+Miscellaneous Trash/Miscellaneous Trash_385.jpg,trash,paper,0.6705
+Miscellaneous Trash/Miscellaneous Trash_386.jpg,trash,paper,0.8226
+Miscellaneous Trash/Miscellaneous Trash_387.jpg,trash,paper,0.6831
+Miscellaneous Trash/Miscellaneous Trash_388.jpg,trash,metal,0.3202
+Miscellaneous Trash/Miscellaneous Trash_389.jpg,trash,paper,0.4302
+Miscellaneous Trash/Miscellaneous Trash_39.jpg,trash,paper,0.3468
+Miscellaneous Trash/Miscellaneous Trash_390.jpg,trash,trash,0.7106
+Miscellaneous Trash/Miscellaneous Trash_391.jpg,trash,metal,0.375
+Miscellaneous Trash/Miscellaneous Trash_392.jpg,trash,paper,0.4034
+Miscellaneous Trash/Miscellaneous Trash_393.jpg,trash,paper,0.4679
+Miscellaneous Trash/Miscellaneous Trash_394.jpg,trash,metal,0.6658
+Miscellaneous Trash/Miscellaneous Trash_395.jpg,trash,metal,0.5199
+Miscellaneous Trash/Miscellaneous Trash_396.jpg,trash,paper,0.7356
+Miscellaneous Trash/Miscellaneous Trash_397.jpg,trash,paper,0.904
+Miscellaneous Trash/Miscellaneous Trash_398.jpg,trash,paper,0.8586
+Miscellaneous Trash/Miscellaneous Trash_399.jpg,trash,paper,0.5895
+Miscellaneous Trash/Miscellaneous Trash_4.jpg,trash,paper,0.4699
+Miscellaneous Trash/Miscellaneous Trash_40.jpg,trash,cardboard,0.5689
+Miscellaneous Trash/Miscellaneous Trash_400.jpg,trash,paper,0.3568
+Miscellaneous Trash/Miscellaneous Trash_401.jpg,trash,trash,0.5177
+Miscellaneous Trash/Miscellaneous Trash_402.jpg,trash,trash,0.344
+Miscellaneous Trash/Miscellaneous Trash_403.jpg,trash,trash,0.5466
+Miscellaneous Trash/Miscellaneous Trash_404.jpg,trash,plastic,0.6387
+Miscellaneous Trash/Miscellaneous Trash_405.jpg,trash,trash,0.5726
+Miscellaneous Trash/Miscellaneous Trash_406.jpg,trash,trash,0.4654
+Miscellaneous Trash/Miscellaneous Trash_407.jpg,trash,trash,0.409
+Miscellaneous Trash/Miscellaneous Trash_408.jpg,trash,plastic,0.5698
+Miscellaneous Trash/Miscellaneous Trash_409.jpg,trash,plastic,0.2763
+Miscellaneous Trash/Miscellaneous Trash_41.jpg,trash,metal,0.2528
+Miscellaneous Trash/Miscellaneous Trash_410.jpg,trash,glass,0.4317
+Miscellaneous Trash/Miscellaneous Trash_411.jpg,trash,plastic,0.4999
+Miscellaneous Trash/Miscellaneous Trash_412.jpg,trash,paper,0.6733
+Miscellaneous Trash/Miscellaneous Trash_413.jpg,trash,paper,0.9264
+Miscellaneous Trash/Miscellaneous Trash_414.jpg,trash,paper,0.8237
+Miscellaneous Trash/Miscellaneous Trash_415.jpg,trash,paper,0.5416
+Miscellaneous Trash/Miscellaneous Trash_416.jpg,trash,metal,0.7755
+Miscellaneous Trash/Miscellaneous Trash_417.jpg,trash,plastic,0.6319
+Miscellaneous Trash/Miscellaneous Trash_418.jpg,trash,plastic,0.3072
+Miscellaneous Trash/Miscellaneous Trash_419.jpg,trash,plastic,0.4548
+Miscellaneous Trash/Miscellaneous Trash_42.jpg,trash,glass,0.6581
+Miscellaneous Trash/Miscellaneous Trash_420.jpg,trash,plastic,0.6408
+Miscellaneous Trash/Miscellaneous Trash_421.jpg,trash,paper,0.4857
+Miscellaneous Trash/Miscellaneous Trash_422.jpg,trash,plastic,0.3761
+Miscellaneous Trash/Miscellaneous Trash_423.jpg,trash,paper,0.4056
+Miscellaneous Trash/Miscellaneous Trash_424.jpg,trash,metal,0.6777
+Miscellaneous Trash/Miscellaneous Trash_425.jpg,trash,plastic,0.6531
+Miscellaneous Trash/Miscellaneous Trash_426.jpg,trash,plastic,0.658
+Miscellaneous Trash/Miscellaneous Trash_427.jpg,trash,paper,0.9549
+Miscellaneous Trash/Miscellaneous Trash_428.jpg,trash,metal,0.4963
+Miscellaneous Trash/Miscellaneous Trash_429.jpg,trash,metal,0.825
+Miscellaneous Trash/Miscellaneous Trash_43.jpg,trash,glass,0.6928
+Miscellaneous Trash/Miscellaneous Trash_430.jpg,trash,paper,0.8348
+Miscellaneous Trash/Miscellaneous Trash_431.jpg,trash,trash,0.2731
+Miscellaneous Trash/Miscellaneous Trash_432.jpg,trash,paper,0.6055
+Miscellaneous Trash/Miscellaneous Trash_433.jpg,trash,paper,0.6025
+Miscellaneous Trash/Miscellaneous Trash_434.jpg,trash,paper,0.322
+Miscellaneous Trash/Miscellaneous Trash_435.jpg,trash,plastic,0.259
+Miscellaneous Trash/Miscellaneous Trash_436.jpg,trash,metal,0.5108
+Miscellaneous Trash/Miscellaneous Trash_437.jpg,trash,paper,0.6941
+Miscellaneous Trash/Miscellaneous Trash_438.jpg,trash,plastic,0.4188
+Miscellaneous Trash/Miscellaneous Trash_439.jpg,trash,plastic,0.4001
+Miscellaneous Trash/Miscellaneous Trash_44.jpg,trash,paper,0.4533
+Miscellaneous Trash/Miscellaneous Trash_440.jpg,trash,plastic,0.5684
+Miscellaneous Trash/Miscellaneous Trash_441.jpg,trash,paper,0.7407
+Miscellaneous Trash/Miscellaneous Trash_442.jpg,trash,metal,0.7752
+Miscellaneous Trash/Miscellaneous Trash_443.jpg,trash,metal,0.4803
+Miscellaneous Trash/Miscellaneous Trash_444.jpg,trash,metal,0.737
+Miscellaneous Trash/Miscellaneous Trash_445.jpg,trash,metal,0.7244
+Miscellaneous Trash/Miscellaneous Trash_446.jpg,trash,metal,0.5506
+Miscellaneous Trash/Miscellaneous Trash_447.jpg,trash,paper,0.788
+Miscellaneous Trash/Miscellaneous Trash_448.jpg,trash,metal,0.6589
+Miscellaneous Trash/Miscellaneous Trash_449.jpg,trash,metal,0.4526
+Miscellaneous Trash/Miscellaneous Trash_45.jpg,trash,paper,0.5282
+Miscellaneous Trash/Miscellaneous Trash_450.jpg,trash,paper,0.6506
+Miscellaneous Trash/Miscellaneous Trash_451.jpg,trash,paper,0.5441
+Miscellaneous Trash/Miscellaneous Trash_452.jpg,trash,paper,0.4906
+Miscellaneous Trash/Miscellaneous Trash_453.jpg,trash,paper,0.7876
+Miscellaneous Trash/Miscellaneous Trash_454.jpg,trash,paper,0.6857
+Miscellaneous Trash/Miscellaneous Trash_455.jpg,trash,paper,0.7353
+Miscellaneous Trash/Miscellaneous Trash_456.jpg,trash,paper,0.6047
+Miscellaneous Trash/Miscellaneous Trash_457.jpg,trash,paper,0.4505
+Miscellaneous Trash/Miscellaneous Trash_458.jpg,trash,metal,0.5419
+Miscellaneous Trash/Miscellaneous Trash_459.jpg,trash,paper,0.4717
+Miscellaneous Trash/Miscellaneous Trash_46.jpg,trash,paper,0.7344
+Miscellaneous Trash/Miscellaneous Trash_460.jpg,trash,paper,0.7494
+Miscellaneous Trash/Miscellaneous Trash_461.jpg,trash,trash,0.597
+Miscellaneous Trash/Miscellaneous Trash_462.jpg,trash,paper,0.4383
+Miscellaneous Trash/Miscellaneous Trash_463.jpg,trash,trash,0.3923
+Miscellaneous Trash/Miscellaneous Trash_464.jpg,trash,paper,0.3987
+Miscellaneous Trash/Miscellaneous Trash_465.jpg,trash,paper,0.5888
+Miscellaneous Trash/Miscellaneous Trash_466.jpg,trash,metal,0.6318
+Miscellaneous Trash/Miscellaneous Trash_467.jpg,trash,paper,0.4695
+Miscellaneous Trash/Miscellaneous Trash_468.jpg,trash,paper,0.7987
+Miscellaneous Trash/Miscellaneous Trash_469.jpg,trash,paper,0.5133
+Miscellaneous Trash/Miscellaneous Trash_47.jpg,trash,paper,0.822
+Miscellaneous Trash/Miscellaneous Trash_470.jpg,trash,paper,0.6122
+Miscellaneous Trash/Miscellaneous Trash_471.jpg,trash,paper,0.7845
+Miscellaneous Trash/Miscellaneous Trash_472.jpg,trash,metal,0.4334
+Miscellaneous Trash/Miscellaneous Trash_473.jpg,trash,metal,0.7232
+Miscellaneous Trash/Miscellaneous Trash_474.jpg,trash,paper,0.5427
+Miscellaneous Trash/Miscellaneous Trash_475.jpg,trash,plastic,0.931
+Miscellaneous Trash/Miscellaneous Trash_476.jpg,trash,cardboard,0.2286
+Miscellaneous Trash/Miscellaneous Trash_477.jpg,trash,paper,0.4154
+Miscellaneous Trash/Miscellaneous Trash_478.jpg,trash,trash,0.8719
+Miscellaneous Trash/Miscellaneous Trash_479.jpg,trash,trash,0.6121
+Miscellaneous Trash/Miscellaneous Trash_48.jpg,trash,paper,0.7924
+Miscellaneous Trash/Miscellaneous Trash_480.jpg,trash,plastic,0.4067
+Miscellaneous Trash/Miscellaneous Trash_481.jpg,trash,trash,0.5501
+Miscellaneous Trash/Miscellaneous Trash_482.jpg,trash,trash,0.5926
+Miscellaneous Trash/Miscellaneous Trash_483.jpg,trash,paper,0.5628
+Miscellaneous Trash/Miscellaneous Trash_484.jpg,trash,paper,0.4955
+Miscellaneous Trash/Miscellaneous Trash_485.jpg,trash,trash,0.686
+Miscellaneous Trash/Miscellaneous Trash_486.jpg,trash,plastic,0.9083
+Miscellaneous Trash/Miscellaneous Trash_487.jpg,trash,trash,0.4948
+Miscellaneous Trash/Miscellaneous Trash_488.jpg,trash,paper,0.6651
+Miscellaneous Trash/Miscellaneous Trash_489.jpg,trash,paper,0.7243
+Miscellaneous Trash/Miscellaneous Trash_49.jpg,trash,paper,0.4513
+Miscellaneous Trash/Miscellaneous Trash_490.jpg,trash,paper,0.4345
+Miscellaneous Trash/Miscellaneous Trash_491.jpg,trash,plastic,0.5505
+Miscellaneous Trash/Miscellaneous Trash_492.jpg,trash,paper,0.2901
+Miscellaneous Trash/Miscellaneous Trash_493.jpg,trash,metal,0.2825
+Miscellaneous Trash/Miscellaneous Trash_494.jpg,trash,paper,0.5558
+Miscellaneous Trash/Miscellaneous Trash_495.jpg,trash,trash,0.4769
+Miscellaneous Trash/Miscellaneous Trash_5.jpg,trash,paper,0.6338
+Miscellaneous Trash/Miscellaneous Trash_50.jpg,trash,metal,0.463
+Miscellaneous Trash/Miscellaneous Trash_51.jpg,trash,trash,0.4748
+Miscellaneous Trash/Miscellaneous Trash_52.jpg,trash,paper,0.5255
+Miscellaneous Trash/Miscellaneous Trash_53.jpg,trash,trash,0.7186
+Miscellaneous Trash/Miscellaneous Trash_54.jpg,trash,trash,0.7288
+Miscellaneous Trash/Miscellaneous Trash_55.jpg,trash,trash,0.7319
+Miscellaneous Trash/Miscellaneous Trash_56.jpg,trash,trash,0.7813
+Miscellaneous Trash/Miscellaneous Trash_57.jpg,trash,metal,0.676
+Miscellaneous Trash/Miscellaneous Trash_58.jpg,trash,trash,0.823
+Miscellaneous Trash/Miscellaneous Trash_59.jpg,trash,trash,0.3428
+Miscellaneous Trash/Miscellaneous Trash_6.jpg,trash,paper,0.8335
+Miscellaneous Trash/Miscellaneous Trash_60.jpg,trash,paper,0.6213
+Miscellaneous Trash/Miscellaneous Trash_61.jpg,trash,trash,0.8456
+Miscellaneous Trash/Miscellaneous Trash_62.jpg,trash,paper,0.9556
+Miscellaneous Trash/Miscellaneous Trash_63.jpg,trash,cardboard,0.3086
+Miscellaneous Trash/Miscellaneous Trash_64.jpg,trash,paper,0.9859
+Miscellaneous Trash/Miscellaneous Trash_65.jpg,trash,paper,0.9665
+Miscellaneous Trash/Miscellaneous Trash_66.jpg,trash,plastic,0.6524
+Miscellaneous Trash/Miscellaneous Trash_67.jpg,trash,plastic,0.3313
+Miscellaneous Trash/Miscellaneous Trash_68.jpg,trash,paper,0.585
+Miscellaneous Trash/Miscellaneous Trash_69.jpg,trash,plastic,0.4659
+Miscellaneous Trash/Miscellaneous Trash_7.jpg,trash,paper,0.5546
+Miscellaneous Trash/Miscellaneous Trash_70.jpg,trash,trash,0.8857
+Miscellaneous Trash/Miscellaneous Trash_71.jpg,trash,trash,0.8196
+Miscellaneous Trash/Miscellaneous Trash_72.jpg,trash,metal,0.5633
+Miscellaneous Trash/Miscellaneous Trash_73.jpg,trash,trash,0.6258
+Miscellaneous Trash/Miscellaneous Trash_74.jpg,trash,metal,0.4806
+Miscellaneous Trash/Miscellaneous Trash_75.jpg,trash,metal,0.526
+Miscellaneous Trash/Miscellaneous Trash_76.jpg,trash,plastic,0.3567
+Miscellaneous Trash/Miscellaneous Trash_77.jpg,trash,paper,0.3514
+Miscellaneous Trash/Miscellaneous Trash_78.jpg,trash,paper,0.4818
+Miscellaneous Trash/Miscellaneous Trash_79.jpg,trash,paper,0.3762
+Miscellaneous Trash/Miscellaneous Trash_8.jpg,trash,trash,0.4759
+Miscellaneous Trash/Miscellaneous Trash_80.jpg,trash,trash,0.9035
+Miscellaneous Trash/Miscellaneous Trash_81.jpg,trash,paper,0.5692
+Miscellaneous Trash/Miscellaneous Trash_82.jpg,trash,trash,0.958
+Miscellaneous Trash/Miscellaneous Trash_83.jpg,trash,trash,0.9397
+Miscellaneous Trash/Miscellaneous Trash_84.jpg,trash,trash,0.6563
+Miscellaneous Trash/Miscellaneous Trash_85.jpg,trash,trash,0.6202
+Miscellaneous Trash/Miscellaneous Trash_86.jpg,trash,trash,0.7674
+Miscellaneous Trash/Miscellaneous Trash_87.jpg,trash,trash,0.6686
+Miscellaneous Trash/Miscellaneous Trash_88.jpg,trash,paper,0.7491
+Miscellaneous Trash/Miscellaneous Trash_89.jpg,trash,trash,0.7938
+Miscellaneous Trash/Miscellaneous Trash_9.jpg,trash,trash,0.4004
+Miscellaneous Trash/Miscellaneous Trash_90.jpg,trash,paper,0.4311
+Miscellaneous Trash/Miscellaneous Trash_91.jpg,trash,paper,0.4377
+Miscellaneous Trash/Miscellaneous Trash_92.jpg,trash,plastic,0.5152
+Miscellaneous Trash/Miscellaneous Trash_93.jpg,trash,trash,0.4365
+Miscellaneous Trash/Miscellaneous Trash_94.jpg,trash,trash,0.7452
+Miscellaneous Trash/Miscellaneous Trash_95.jpg,trash,paper,0.4365
+Miscellaneous Trash/Miscellaneous Trash_96.jpg,trash,trash,0.503
+Miscellaneous Trash/Miscellaneous Trash_97.jpg,trash,metal,0.6666
+Miscellaneous Trash/Miscellaneous Trash_98.jpg,trash,metal,0.6291
+Miscellaneous Trash/Miscellaneous Trash_99.jpg,trash,trash,0.4378

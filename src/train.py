@@ -12,11 +12,13 @@ import time
 
 import keras
 import numpy as np
+import pandas as pd
 import tensorflow as tf
 from PIL import Image
 from sklearn.model_selection import StratifiedGroupKFold
 from sklearn.utils.class_weight import compute_class_weight
 
+from src.backgrounds import BackgroundSwapper
 from src.baseline import macro_f1
 from src.data import CLASSES, IMAGES, ROOT, SEED, load_splits
 
@@ -25,8 +27,10 @@ BATCH = 32
 N_FOLDS = 3
 RUNS = ROOT / "reports" / "runs"
 MODELS = ROOT / "models"
+EXPANDED = ROOT / "data" / "augmented"
 # Fine-tune from this layer onward; earlier layers hold generic edges/textures.
-FIRST_TRAINABLE = {"mobilenetv2": "block_6_expand", "efficientnetv2b0": "block4a_expand_conv"}
+FIRST_TRAINABLE = {"mobilenetv2": "block_6_expand", "efficientnetv2b0": "block4a_expand_conv",
+                   "efficientnetv2b2": "block4a_expand_conv"}
 
 
 def load_images(paths):
@@ -57,7 +61,9 @@ def build(backbone, augment):
         base = keras.applications.MobileNetV2(**args)
         x = keras.layers.Rescaling(1 / 127.5, offset=-1)(x)
     else:
-        base = keras.applications.EfficientNetV2B0(**args)  # rescales internally
+        family = {"efficientnetv2b0": keras.applications.EfficientNetV2B0,
+                  "efficientnetv2b2": keras.applications.EfficientNetV2B2}
+        base = family[backbone](**args)  # rescales internally
     # training=False keeps BatchNorm statistics fixed; batches are small.
     x = base(x, training=False)
     x = keras.layers.GlobalAveragePooling2D()(x)
@@ -66,13 +72,25 @@ def build(backbone, augment):
     return keras.Model(inputs, outputs), base
 
 
-def fit(X, y, backbone, augment, head_epochs, epochs, lr, seed):
+def fit(X, y, backbone, augment, head_epochs, epochs, lr, seed, swapper=None):
     """Train the new head, then also the later backbone layers, with a decaying rate."""
     keras.utils.set_random_seed(seed)
     model, base = build(backbone, augment)
     weights = dict(enumerate(compute_class_weight("balanced", classes=np.arange(len(CLASSES)), y=y)))
-    ds = (tf.data.Dataset.from_tensor_slices((X, keras.utils.to_categorical(y, len(CLASSES))))
-          .shuffle(len(X), seed=seed).batch(BATCH).prefetch(2))
+    Y = keras.utils.to_categorical(y, len(CLASSES))
+    if swapper is None:
+        ds = tf.data.Dataset.from_tensor_slices((X, Y)).shuffle(len(X), seed=seed).batch(BATCH).prefetch(2)
+    else:
+        rng = np.random.default_rng(seed)
+
+        def batches():  # called once per epoch, so every epoch gets new surfaces
+            Xe, order = swapper.epoch(rng), rng.permutation(len(X))
+            for k in range(0, len(X), BATCH):
+                yield Xe[order[k:k + BATCH]], Y[order[k:k + BATCH]]
+
+        spec = (tf.TensorSpec((None, SIZE, SIZE, 3), tf.uint8), tf.TensorSpec((None, len(CLASSES)), tf.float32))
+        ds = tf.data.Dataset.from_generator(batches, output_signature=spec)
+        ds = ds.apply(tf.data.experimental.assert_cardinality(-(-len(X) // BATCH))).prefetch(2)
     loss = keras.losses.CategoricalCrossentropy(label_smoothing=0.1)
     history = []
     for trainable, n, rate in ((False, head_epochs, 1e-3), (True, epochs, None)):
@@ -90,8 +108,11 @@ def fit(X, y, backbone, augment, head_epochs, epochs, lr, seed):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--backbone", choices=["mobilenetv2", "efficientnetv2b0"], default="mobilenetv2")
+    ap.add_argument("--backbone", choices=list(FIRST_TRAINABLE), default="mobilenetv2")
     ap.add_argument("--no-augment", action="store_true")
+    ap.add_argument("--backgrounds", action="store_true", help="swap backgrounds during training")
+    ap.add_argument("--expanded", action="store_true",
+                    help="train on the larger set from src.augment (not with --fold)")
     ap.add_argument("--fold", type=int, help="CV fold inside the training split")
     ap.add_argument("--head-epochs", type=int, default=2)
     ap.add_argument("--epochs", type=int, default=8)
@@ -99,6 +120,8 @@ def main():
     ap.add_argument("--seed", type=int, default=SEED)
     ap.add_argument("--threads", type=int, default=0, help="CPU threads, 0 = all")
     a = ap.parse_args()
+    if a.expanded and (a.fold is not None or a.backgrounds):
+        ap.error("--expanded cannot be combined with --fold or --backgrounds")
     if a.threads:
         tf.config.threading.set_intra_op_parallelism_threads(a.threads)
 
@@ -113,12 +136,19 @@ def main():
     code = {c: i for i, c in enumerate(CLASSES)}
 
     start = time.time()
-    model, history = fit(load_images(train["path"]), train["label"].map(code).to_numpy(), a.backbone,
-                         not a.no_augment, a.head_epochs, a.epochs, a.lr, a.seed)
+    if a.expanded:
+        train = pd.read_csv(ROOT / "data" / "augmented_index.csv")
+        assert set(train["source"]) <= set(s.loc[s["split"] == "train", "path"])  # training photos only
+        X = np.stack([np.asarray(Image.open(EXPANDED / f)) for f in train["file"]])
+    else:
+        X = load_images(train["path"])
+    y = train["label"].map(code).to_numpy()
+    swapper = BackgroundSwapper(train["path"], y, X) if a.backgrounds else None
+    model, history = fit(X, y, a.backbone, not a.no_augment, a.head_epochs, a.epochs, a.lr, a.seed, swapper)
     probs = model.predict(load_images(held["path"]), batch_size=64, verbose=0)
     pred = np.array(CLASSES)[probs.argmax(1)]
 
-    name = f"{a.backbone}_{'plain' if a.no_augment else 'aug'}_" + (
+    name = f"{a.backbone}_{'plain' if a.no_augment else 'aug'}{'_bg' if a.backgrounds else ''}{'_expanded' if a.expanded else ''}_" + (
         f"fold{a.fold}" if a.fold is not None else f"val_seed{a.seed}")
     RUNS.mkdir(parents=True, exist_ok=True)
     held[["path", "label"]].assign(pred=pred, **{c: probs[:, i].round(5) for i, c in enumerate(CLASSES)}

@@ -11,6 +11,7 @@ from src.features import mobilenet_features
 from src.train import N_FOLDS, RUNS
 
 SETUPS = {
+    "EfficientNetV2-B0 fine-tuned, augmentation + backgrounds": "efficientnetv2b0_aug_bg",
     "EfficientNetV2-B0 fine-tuned, augmentation": "efficientnetv2b0_aug",
     "EfficientNetV2-B0 fine-tuned, no augmentation": "efficientnetv2b0_plain",
     "MobileNetV2 fine-tuned, augmentation": "mobilenetv2_aug",

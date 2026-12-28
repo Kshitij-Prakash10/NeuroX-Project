@@ -1,0 +1,9 @@
+{
+ "threshold": 0.72,
+ "target_accuracy": 0.97,
+ "chosen_on": "validation",
+ "validation": {
+  "answered": 0.89,
+  "accuracy_when_answered": 0.971
+ }
+}

@@ -1,0 +1,24 @@
+model,family,level,n,macro_f1,accuracy,mean_confidence
+no_augmentation,clean,all images,381,0.899,0.9186,0.8227
+no_augmentation,clean,cut-out subset,209,0.8882,0.9091,0.8222
+no_augmentation,dark,mild,381,0.8642,0.8924,0.8089
+no_augmentation,dark,strong,381,0.824,0.8583,0.7668
+no_augmentation,overexposed,mild,381,0.8886,0.9108,0.8001
+no_augmentation,overexposed,strong,381,0.8225,0.8583,0.7451
+no_augmentation,warm light,mild,381,0.8567,0.8845,0.7763
+no_augmentation,warm light,strong,381,0.8446,0.8688,0.7558
+no_augmentation,half shadow,mild,381,0.8801,0.9029,0.8117
+no_augmentation,half shadow,strong,381,0.8698,0.8898,0.7908
+no_augmentation,blur,mild,381,0.874,0.8845,0.7957
+no_augmentation,blur,strong,381,0.7572,0.7769,0.6837
+no_augmentation,noise,mild,381,0.8148,0.8609,0.793
+no_augmentation,noise,strong,381,0.7435,0.7927,0.7065
+no_augmentation,jpeg,mild,381,0.8521,0.8924,0.8021
+no_augmentation,jpeg,strong,381,0.8331,0.853,0.7358
+no_augmentation,rotation,45 deg,381,0.8532,0.8845,0.8073
+no_augmentation,rotation,90 deg,381,0.8626,0.8871,0.8035
+no_augmentation,rotation,180 deg,381,0.8598,0.8924,0.7999
+no_augmentation,background,plain (control),209,0.8404,0.8852,0.7718
+no_augmentation,background,wood,209,0.7104,0.7512,0.6522
+no_augmentation,background,concrete,209,0.7658,0.8182,0.7246
+no_augmentation,background,grass,209,0.7515,0.8086,0.7088

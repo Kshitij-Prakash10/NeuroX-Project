@@ -1,5 +1,6 @@
 setup,fold0,fold1,fold2,mean
 "EfficientNetV2-B0 fine-tuned, augmentation",0.934,0.893,0.91,0.912
 "EfficientNetV2-B0 fine-tuned, no augmentation",0.931,0.897,0.898,0.908
+"EfficientNetV2-B0 fine-tuned, augmentation + backgrounds",0.904,0.87,0.906,0.893
 MobileNetV2 frozen + logistic regression,0.818,0.792,0.816,0.809
 "MobileNetV2 fine-tuned, augmentation",0.762,0.772,0.728,0.754
