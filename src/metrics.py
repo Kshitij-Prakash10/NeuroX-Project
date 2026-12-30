@@ -36,7 +36,7 @@ def macro_f1(y, pred):
 
 def summary(y, probs):
     y, pred = np.asarray(y), np.asarray(probs).argmax(1)
-    p, r, f, _ = precision_recall_fscore_support(y, pred, labels=range(len(CLASSES)), zero_division=0)
+    p, r, f, _ = precision_recall_fscore_support(y, pred, labels=range(len(CLASSES)), zero_division=0, average=None)
     out = {"macro_f1": macro_f1(y, pred), "accuracy": accuracy_score(y, pred),
            "balanced_accuracy": balanced_accuracy_score(y, pred),
            "weighted_f1": f1_score(y, pred, average="weighted", zero_division=0), "errors": int((y != pred).sum())}
