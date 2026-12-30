@@ -1,0 +1,8 @@
+{
+ "recipe": "v1_b0",
+ "seed": 42,
+ "fold_seed": 42,
+ "config": {},
+ "sampler": null,
+ "git_commit": "a308e27d4a08e7aed39f373d5cdcca569b56b4e1"
+}
