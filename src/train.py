@@ -52,7 +52,7 @@ def augmenter():
     ], name="augment")
 
 
-def build(backbone, augment):
+def build(backbone, augment, dropout=0.3):
     """Model takes raw 0-255 RGB images. Returns (model, backbone layer)."""
     args = {"include_top": False, "weights": "imagenet", "input_shape": (SIZE, SIZE, 3)}
     inputs = keras.Input((SIZE, SIZE, 3))
@@ -67,7 +67,7 @@ def build(backbone, augment):
     # training=False keeps BatchNorm statistics fixed; batches are small.
     x = base(x, training=False)
     x = keras.layers.GlobalAveragePooling2D()(x)
-    x = keras.layers.Dropout(0.3)(x)
+    x = keras.layers.Dropout(dropout)(x)
     outputs = keras.layers.Dense(len(CLASSES), activation="softmax", dtype="float32")(x)
     return keras.Model(inputs, outputs), base
 

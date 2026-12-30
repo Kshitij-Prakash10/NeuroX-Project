@@ -1,0 +1,81 @@
+{
+ "images": 2527,
+ "unreadable": [],
+ "sizes": {
+  "512x384": 2527
+ },
+ "exact_duplicate_groups": 3,
+ "exact_duplicates_with_conflicting_labels": 3,
+ "removed": [
+  "metal/metal91.jpg",
+  "plastic/plastic152.jpg",
+  "plastic/plastic332.jpg"
+ ],
+ "usable_images": 2524,
+ "class_counts": {
+  "cardboard": 403,
+  "glass": 501,
+  "metal": 409,
+  "paper": 594,
+  "plastic": 480,
+  "trash": 137
+ },
+ "split_counts": {
+  "test": {
+   "cardboard": 61,
+   "glass": 75,
+   "metal": 61,
+   "paper": 89,
+   "plastic": 72,
+   "trash": 21
+  },
+  "train": {
+   "cardboard": 282,
+   "glass": 351,
+   "metal": 285,
+   "paper": 415,
+   "plastic": 336,
+   "trash": 95
+  },
+  "val": {
+   "cardboard": 60,
+   "glass": 75,
+   "metal": 63,
+   "paper": 90,
+   "plastic": 72,
+   "trash": 21
+  }
+ },
+ "embedding_twin_threshold": 0.9,
+ "groups_spanning_splits": 0,
+ "paths_in_several_splits": 0,
+ "perceptual_hash_pairs_within_4_bits": 305,
+ "perceptual_hash_pairs_across_splits": 131,
+ "v2_expansion_sources_outside_training": 0,
+ "v2_expansion_copies_per_photo": {
+  "cardboard": {
+   "mean": 3.5,
+   "max": 17
+  },
+  "glass": {
+   "mean": 2.8,
+   "max": 8
+  },
+  "metal": {
+   "mean": 3.5,
+   "max": 8
+  },
+  "paper": {
+   "mean": 2.4,
+   "max": 8
+  },
+  "plastic": {
+   "mean": 3.0,
+   "max": 7
+  },
+  "trash": {
+   "mean": 10.5,
+   "max": 20
+  }
+ }
+}

@@ -81,18 +81,22 @@ def variant(im, mask, rng):
 
 
 def make(job):
-    name, path, mask, seed = job
+    out, name, path, mask, seed = job
     im = load(path)
     if seed is None:
         im = np.asarray(Image.fromarray(im).resize((SIZE, SIZE), Image.BILINEAR))
     else:
         im = variant(im, mask, np.random.default_rng([SEED, seed]))
-    Image.fromarray(im).save(OUT / name, quality=95)
+    Image.fromarray(im).save(out / name, quality=95)
 
 
-def main():
-    train = load_splits().query("split == 'train'")
-    OUT.mkdir(parents=True, exist_ok=True)
+def expand(train, out):
+    """Expand `train` (columns path, label) into the folder `out`; return the index.
+
+    Everything, cut-outs included, comes from the rows passed in, so a
+    cross-validation fold can be expanded without touching its held-out photos.
+    """
+    out.mkdir(parents=True, exist_ok=True)
     jobs, rows, rng, k = [], [], np.random.default_rng(SEED), 0
     with Pool() as pool:
         masks = {p: m for p, m in pool.imap_unordered(cutout, train["path"], 16) if m is not None}
@@ -104,11 +108,15 @@ def main():
                 swap = i >= PER_CLASS - NEW_SURFACES
                 src = paths[i] if original else rng.choice(usable) if swap else paths[i % len(paths)]
                 name = f"{label}_{i:04d}.jpg"
-                jobs.append((name, src, masks[src] if swap else None, None if original else k))
+                jobs.append((out, name, src, masks[src] if swap else None, None if original else k))
                 rows.append((name, label, src, "original" if original else "new surface" if swap else "variant"))
                 k += 1
         list(pool.imap_unordered(make, jobs, 16))
-    index = pd.DataFrame(rows, columns=["file", "label", "source", "kind"])
+    return pd.DataFrame(rows, columns=["file", "label", "source", "kind"])
+
+
+def main():
+    index = expand(load_splits().query("split == 'train'"), OUT)
     index.to_csv(ROOT / "data" / "augmented_index.csv", index=False)
     print(pd.crosstab(index["label"], index["kind"], margins=True))
 
