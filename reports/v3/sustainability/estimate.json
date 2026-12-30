@@ -1,0 +1,10 @@
+{
+ "status": "ESTIMATE from assumptions, nothing here was measured",
+ "central": {
+  "assisted_kg": 31680,
+  "extra_correct_kg": 7603,
+  "recovered_kg": 2927,
+  "co2e_kg": 2885
+ },
+ "break_even_accuracy": 0.5
+}

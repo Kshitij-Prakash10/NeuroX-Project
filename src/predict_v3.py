@@ -43,6 +43,8 @@ def load_member(m):
     path = FOLDER / m["file"]
     if not path.exists():
         raise FileNotFoundError(f"{path} is missing. See 'Train version 3' in README.md.")
+    if path.suffix == ".keras":  # a saved version 1 or 2 network
+        return keras.models.load_model(path, compile=False)
     if path.suffix != ".npz":
         return load_weights(m["recipe"], path)
     from src import convnext
