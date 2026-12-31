@@ -1,0 +1,43 @@
+{
+ "name": "NeuroX version 3",
+ "candidate": "V3 ConvNeXt + V1 B0",
+ "classes": [
+  "cardboard",
+  "glass",
+  "metal",
+  "paper",
+  "plastic",
+  "trash"
+ ],
+ "selected_on": "out-of-fold predictions, TrashNet training split only",
+ "target_answered_accuracy": 0.97,
+ "main": {
+  "members": [
+   {
+    "recipe": "v3_convnext",
+    "weight": 0.5,
+    "file": "v3_convnext.npz"
+   },
+   {
+    "recipe": "v1_b0",
+    "weight": 0.5,
+    "file": "../waste_classifier.keras"
+   }
+  ],
+  "tta": 4,
+  "temperature": 0.5736,
+  "threshold": 0.62
+ },
+ "light": {
+  "members": [
+   {
+    "recipe": "v1_b0",
+    "weight": 1.0,
+    "file": "../waste_classifier.keras"
+   }
+  ],
+  "tta": 4,
+  "temperature": 0.6217,
+  "threshold": 0.76
+ }
+}

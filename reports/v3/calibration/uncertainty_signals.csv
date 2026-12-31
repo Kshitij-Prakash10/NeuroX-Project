@@ -1,0 +1,8 @@
+model,signal,risk_curve_area
+main,confidence,0.00449
+main,margin,0.00452
+main,entropy,0.00443
+main,agreement,0.00844
+light,confidence,0.0085
+light,margin,0.00842
+light,entropy,0.00851

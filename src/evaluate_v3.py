@@ -125,13 +125,19 @@ def robustness(score):
     photos = [np.asarray(Image.open(IMAGES / p).convert("RGB")) for p in d["path"]]
     jobs = [("clean", "all photos", None), ("clean", "cut-out subset", None)] + [(*k, f) for k, f in {**c.CONDITIONS, **EXTRA}.items()]
     rows, preds = [], []
+    # finished conditions are kept per frozen config, so an interrupted run resumes
+    cache = ROOT / "data" / "cache" / "v3_robustness" / hashlib.md5(CONFIG.read_bytes()).hexdigest()
+    cache.mkdir(parents=True, exist_ok=True)
     for family, level, fn in jobs:
         idx = np.flatnonzero(cut) if family == "background" or level == "cut-out subset" else np.arange(len(d))
         rng = np.random.default_rng(SEED)
         X = np.stack([prepare(Image.fromarray(fn(photos[i], rng) if fn else photos[i])) for i in idx])
         y = class_ids(d["label"].iloc[idx])
         for v in ("V1", "V2", "V3"):
-            p = score(v, X)
+            f = cache / f"{family}_{level}_{v}.npy".replace(" ", "-")
+            if not f.exists():
+                np.save(f, score(v, X))
+            p = np.load(f)
             rows.append({"version": v, "family": family, "level": level, "n": len(idx), **summary(y, p)})
             preds.append(frame(d.iloc[idx], p, version=v, family=family, level=level))
         print(family, level, [r["macro_f1"] for r in rows[-3:]], flush=True)
