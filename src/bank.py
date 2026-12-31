@@ -109,10 +109,15 @@ def available(kind):
     return view_images(kind).reshape(len(training_images()), -1).any(1)
 
 
+_compiled = {}
+
+
 def lower_features(images, lower, batch=32):
     import tensorflow as tf
 
-    f = tf.function(lambda x: lower(x, training=False), reduce_retracing=True)
+    if id(lower) not in _compiled:  # compile once; a new graph per call costs seconds
+        _compiled[id(lower)] = (lower, tf.function(lambda x: lower(x, training=False), reduce_retracing=True))
+    f = _compiled[id(lower)][1]
     return np.concatenate([f(tf.cast(images[i:i + batch], tf.float32)).numpy().astype(np.float16)
                            for i in range(0, len(images), batch)])
 

@@ -28,7 +28,7 @@ from src.views import KINDS
 OUT = ROOT / "reports" / "v3" / "cross_validation"
 WORK = ROOT / "data" / "cache" / "v3_folds"
 WEIGHTS = ROOT / "data" / "cache" / "v3_weights"  # fold weights, kept for test-time augmentation
-RECIPES = ["v1_b0", "v2_b0", "v2_b2", "v3_b0", "v3_b2", "v3_convnext"]
+RECIPES = ["v1_noaug", "v1_backgrounds", "v1_b0", "v2_b0", "v2_b2", "v3_b0", "v3_b2", "v3_convnext"]
 
 
 def fit_v3_efficientnet(backbone, rows, y, seed, cfg, sampler):
@@ -79,14 +79,19 @@ def run_fold(recipe, train, y, tr, te, seed, cfg, sampler, fold):
         model, info = convnext.train(bank, tr, y, seed, cfg, sampler)
         return model.predict(np.asarray(bank[0][te], np.float32), batch_size=64, verbose=0), info, model
     clean = view_images("clean")
-    backbone = "efficientnetv2" + recipe[-2:]
+    backbone = "efficientnetv2" + (recipe[-2:] if recipe[-2:] in ("b0", "b2") else "b0")
     if recipe.startswith("v3"):
         model, info = fit_v3_efficientnet(backbone, tr, y, seed, cfg, sampler)
     else:
         from src.train import fit
 
-        if recipe == "v1_b0":
+        swapper = None
+        if recipe.startswith("v1"):
             X, target = np.asarray(clean[tr]), y[tr]
+            if recipe == "v1_backgrounds":
+                from src.backgrounds import BackgroundSwapper
+
+                swapper = BackgroundSwapper(train["path"].iloc[tr].tolist(), target, X)
         else:  # version 2: expand this fold's own training photos
             folder = WORK / f"expanded_fold{fold}"
             if not (folder / "index.csv").exists():
@@ -97,7 +102,7 @@ def run_fold(recipe, train, y, tr, te, seed, cfg, sampler, fold):
             index = pd.read_csv(folder / "index.csv")
             assert set(index["source"]) <= set(train["path"].iloc[tr])
             X, target = np.stack([np.asarray(Image.open(folder / f)) for f in index["file"]]), class_ids(index["label"])
-        model, loss = fit(X, target, backbone, True, 2, 8, 3e-4, seed)
+        model, loss = fit(X, target, backbone, recipe != "v1_noaug", 2, 8, 3e-4, seed, swapper)
         info = {"loss": loss}
     return model.predict(np.asarray(clean[te]), batch_size=64, verbose=0), info, model
 
