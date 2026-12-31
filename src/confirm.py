@@ -4,7 +4,9 @@
 
 A setting replaces the default only if its pooled out-of-fold macro F1 is higher
 with a 95% paired bootstrap interval above zero (rule fixed in src.ensemble
-before any of these runs finished).
+before any of these runs finished). `lr1` is the original default (learning rate
+1e-4). `lr2` passed, so configs/v3.json now uses 2e-4 and the untagged
+v3_convnext runs were trained with it.
 """
 import json
 
@@ -23,9 +25,9 @@ def main():
     def oof(folder):
         return pd.read_csv(folder / "oof.csv").set_index("path").loc[train["path"], CLASSES].to_numpy()
 
-    default = oof(CV / "v3_convnext_seed42")
+    default = oof(CV / "v3_convnext_lr1_seed42")
     rows = []
-    for folder in sorted(CV.glob("v3_convnext*_seed42")):
+    for folder in sorted(CV.glob("v3_convnext_*_seed42")):
         if not (folder / "oof.csv").exists():
             continue
         p, s = oof(folder), json.loads((folder / "summary.json").read_text())["pooled"]

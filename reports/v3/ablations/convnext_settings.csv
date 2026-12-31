@@ -1,4 +1,6 @@
 run,macro_f1,accuracy,errors,trash_f1,trash_recall,gain,gain_low,gain_high,adopted
+v3_convnext_balance1_seed42,0.9245,0.9376,110,0.8254,0.8211,0.0016,-0.0075,0.0115,False
+v3_convnext_lr1_seed42,0.923,0.9371,111,0.8144,0.8316,0.0,0.0,0.0,False
 v3_convnext_lr2_seed42,0.9325,0.9456,96,0.8324,0.8105,0.0096,0.0012,0.0176,True
 v3_convnext_ls0_seed42,0.926,0.941,104,0.8125,0.8211,0.0031,-0.0022,0.009,False
-v3_convnext_seed42,0.923,0.9371,111,0.8144,0.8316,0.0,0.0,0.0,False
+v3_convnext_mild_seed42,0.9312,0.945,97,0.8247,0.8421,0.0082,-0.0012,0.0169,False
