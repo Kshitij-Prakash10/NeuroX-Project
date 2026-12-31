@@ -8,6 +8,10 @@ Rule, written before any V3 cross-validation result existed:
 2. The highest score wins. If a candidate with fewer members is within 0.003
    of it, the one with fewer members is taken.
 Validation, test and RealWaste play no part.
+
+ConvNeXt settings: a changed setting replaces configs/v3.json only if its
+pooled OOF macro F1 beats the default with a 95% paired interval above zero.
+(Added before any of those runs existed.)
 """
 import itertools
 import json
