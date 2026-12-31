@@ -1,0 +1,14 @@
+step,experiment,architecture,augmentation,loss,resolution,cv_macro_f1,ci_low,ci_high,cv_accuracy,trash_f1,trash_recall,new_backgrounds_macro_f1,parameters_million,train_minutes_per_fold
+1,Majority class,none,none,none,,0.063485,0.0589,0.0679,0.235261,0.0,0.0,,0.0,0.0
+2,Colour histogram + logistic regression,48 colour features,none,cross-entropy,,0.539537,0.5118,0.5658,0.553855,0.372372,0.652632,,0.0,
+3,Frozen MobileNetV2 + logistic regression,MobileNetV2,none,cross-entropy,224.0,0.800107,0.7777,0.8225,0.828231,0.585366,0.631579,,2.26,
+4,"Fine-tuned B0, no augmentation",EfficientNetV2-B0,none,"cross-entropy, smoothing 0.1",224.0,0.905038,0.8882,0.9207,0.916667,0.821053,0.821053,,5.93,5.8
+5,Version 1: + standard augmentation,EfficientNetV2-B0,"flip, rotate, zoom, light","cross-entropy, smoothing 0.1",224.0,0.916395,0.9007,0.931,0.927438,0.833333,0.842105,0.6935,5.93,7.8
+6,+ swapped backgrounds,EfficientNetV2-B0,standard + backgrounds,"cross-entropy, smoothing 0.1",224.0,0.897709,0.8801,0.914,0.914966,0.769231,0.789474,0.8192,5.93,6.1
+7,"Version 2: expanded set, B0 + B2",EfficientNetV2-B0 + B2,"6,000 stored images","cross-entropy, smoothing 0.1",224.0,0.916882,0.8992,0.9316,0.933673,0.797688,0.726316,0.8683,14.71,53.4
+8,"V3 recipe, B0",EfficientNetV2-B0,V3 views,"cross-entropy, smoothing 0.05",224.0,0.896718,0.8785,0.9132,0.913832,0.773481,0.736842,,5.93,8.2
+9,"V3 recipe, B2",EfficientNetV2-B2,V3 views,"cross-entropy, smoothing 0.05",224.0,0.914991,0.8979,0.9299,0.93254,0.788889,0.747368,,8.78,8.0
+10,"ConvNeXt, first settings",ConvNeXt-Base,V3 views,"cross-entropy, smoothing 0.05",224.0,0.922965,0.9075,0.9373,0.937075,0.814433,0.831579,,87.6,6.1
+11,"ConvNeXt, higher learning rate",ConvNeXt-Base,V3 views,"cross-entropy, smoothing 0.05",224.0,0.932528,0.918,0.9466,0.945578,0.832432,0.810526,,87.6,5.8
+12,ConvNeXt + version 1 (50/50),ConvNeXt-Base + B0,both,both,224.0,0.943191,0.9295,0.9561,0.954082,0.861878,0.821053,,93.53,13.6
+13,Version 3: + four views and calibration,ConvNeXt-Base + B0,both,both,224.0,0.951621,0.9393,0.9635,0.960317,0.886486,0.863158,0.8384,93.53,13.6

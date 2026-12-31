@@ -42,7 +42,7 @@ def summary(y, probs):
            "weighted_f1": f1_score(y, pred, average="weighted", zero_division=0), "errors": int((y != pred).sum())}
     for i, c in enumerate(CLASSES):
         out |= {f"{c}_precision": p[i], f"{c}_recall": r[i], f"{c}_f1": f[i]}
-    return {k: v if k == "errors" else round(float(v), 4) for k, v in out.items()}
+    return {k: v if k == "errors" else round(float(v), 6) for k, v in out.items()}
 
 
 def group_draws(groups, n=1000, seed=SEED):

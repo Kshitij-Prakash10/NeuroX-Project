@@ -3,6 +3,8 @@
     python -m src.build_report
 """
 import json
+from decimal import ROUND_HALF_UP, Decimal
+from pathlib import Path
 from xml.sax.saxutils import escape
 
 import pandas as pd
@@ -12,7 +14,7 @@ from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import cm
-from reportlab.platypus import (BaseDocTemplate, Frame, Image, KeepTogether, ListFlowable, NextPageTemplate,
+from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Frame, Image, KeepTogether, ListFlowable, NextPageTemplate,
                                 PageBreak, PageTemplate, Paragraph, Spacer, Table, TableStyle)
 
 from src.data import CLASSES, ROOT
@@ -38,6 +40,11 @@ def p(text, style="body"):
     return Paragraph(text, P[style])
 
 
+def section(title, room=6):
+    """A heading, moved to the next page unless `room` cm are left below it."""
+    return CondPageBreak(room * cm), p(title, "h1")
+
+
 def bullets(*items):
     return ListFlowable([p(i) for i in items], bulletType="bullet", bulletFontSize=6, leftIndent=12, bulletOffsetY=-3, spaceAfter=4)
 
@@ -53,24 +60,28 @@ def table(rows, widths, bold=(), caption=None):
     return KeepTogether([t, p(caption, "cap") if caption else Spacer(1, 8)])
 
 
-def figure(path, caption, width=1.0, crop=None):
-    im = Photo.open(R / path)
-    if crop:
-        out = ROOT / "data" / "cache" / f"report_{path.replace('/', '_')}"
-        im = im.convert("RGB").crop([round(v * s) for v, s in zip(crop, im.size * 2)])
-        im.save(out)
-    else:
-        out = R / path
+def figure(path, caption, width=1.0, crop=None, photo=False):
+    im, out = Photo.open(R / path).convert("RGB"), R / path
+    if crop or photo:  # photographs are stored as JPEG, which keeps the PDF small
+        if crop:
+            im = im.crop([round(v * s) for v, s in zip(crop, im.size * 2)])
+        out = ROOT / "data" / "cache" / f"report_{Path(path).stem}.jpg"
+        im.save(out, quality=88)
     w = W * width
     return KeepTogether([Image(str(out), w, w * im.height / im.width, hAlign="LEFT"), p(caption, "cap")])
 
 
+def half_up(v, digits):
+    """Ordinary rounding: 0.8095 becomes 0.810."""
+    return str(Decimal(str(round(float(v), 6))).quantize(Decimal(1).scaleb(-digits), ROUND_HALF_UP))
+
+
 def f3(v):
-    return f"{v:.3f}"
+    return half_up(v, 3)
 
 
 def pct(v, d=1):
-    return f"{v * 100:.{d}f}%"
+    return half_up(v * 100, d) + "%"
 
 
 def story():
@@ -111,7 +122,7 @@ def story():
           NextPageTemplate("page"), PageBreak()]
 
     # summary
-    s += [p("1. Summary", "h1"),
+    s += [*section("1. Summary"),
           p(f"NeuroX sorts a photo of a waste item into cardboard, glass, metal, paper, plastic or trash. Version 3 reaches a macro F1 of "
             f"<b>{f3(test.loc['V3', 'macro_f1'])}</b> and <b>{pct(test.loc['V3', 'accuracy'])}</b> accuracy on 379 test photos it never saw. "
             f"Our earlier version 2 scored {f3(test.loc['V2', 'macro_f1'])} and {pct(test.loc['V2', 'accuracy'])}."),
@@ -129,7 +140,7 @@ def story():
                  ["Time per photo, 4 CPU cores", speed("V1", 1), speed("V2", 1), speed("V3", 4),
                   f"{bench.loc[('V3', 4), 'median_ms'] / bench.loc[('V2', 1), 'median_ms']:.0f} times slower"]],
               [3.4, 1.4, 1.4, 1.4, 2], bold=(0,),
-              caption=f"All versions were scored on the same photos. 95% interval for the test macro F1 gain over version 2: {gain[0]:+.3f} to {gain[1]:+.3f}. "
+              caption=f"Table 1. All versions were scored on the same photos. 95% interval for the test macro F1 gain over version 2: {gain[0]:+.3f} to {gain[1]:+.3f}. "
                       "Version 3 includes its four-view averaging; versions 1 and 2 use one view, as they were designed."),
           bullets("<b>What made the difference:</b> pairing a larger network (ConvNeXt) with our first model. They make different mistakes.",
                   f"<b>Weak spot:</b> on new backgrounds version 2 is still better ({f3(fam.loc['background', 'V2'])} against {f3(fam.loc['background', 'V3'])}).",
@@ -137,7 +148,7 @@ def story():
                   "It should advise people, not replace them.")]
 
     # problem
-    s += [p("2. Problem and objectives", "h1"),
+    s += [*section("2. Problem and objectives"),
           p("Waste put in the wrong bin contaminates recycling and sends recoverable material to landfill. The task is to classify a photo into six "
             "categories, judged mainly by <b>macro F1</b>. It averages the score of every class equally, so a model cannot do well by ignoring the rare trash class."),
           bullets("Get the best macro F1 that honest, leakage-free evaluation supports.", "Say \"unsure\" instead of guessing.",
@@ -145,7 +156,7 @@ def story():
 
     # data
     n = audit["class_counts"]
-    s += [p("3. Dataset and exploration", "h1"),
+    s += [*section("3. Dataset and exploration"),
           p(f"TrashNet has {audit['images']:,} photos of 512x384 pixels, most of a single item on a plain light surface. The classes are uneven: "
             f"{n['paper']} paper photos but only {n['trash']} of trash, about 5%."),
           figure("eda/eda_overview.png", "Figure 1. Photos per class, brightness, contrast, sharpness and colour."),
@@ -163,18 +174,18 @@ def story():
             "Version 3 cross-validation keeps these stricter groups together.")]
 
     # method
-    s += [p("4. Preparation and augmentation", "h1"),
+    s += [*section("4. Preparation and augmentation"),
           p("Photos are resized to 224x224. Each network applies its own ImageNet normalisation, so nothing is fitted to validation or test data. "
             "ConvNeXt trains on fresh random picks from ten prepared views of each training photo:"),
           bullets("<b>Clean photos and mild changes</b> (55%): flips, rotation, zoom and light.",
                   "<b>Harder conditions</b> (25%): colour casts, shadows, blur, noise and compression.",
                   "<b>New surfaces</b> (20%): the item is cut out and placed on a drawn texture. All textures are computer-generated, not taken from other datasets."),
-          figure("eda/training_views.png", "Figure 2. Training views of the same photos."),
+          figure("eda/training_views.png", "Figure 2. Training views of the same photos.", 0.9, photo=True),
           p("Class imbalance", "h2"),
           p(f"Rare classes are drawn more often, halfway between natural and equal frequency. In the screening test, natural sampling cut trash recall to "
             f"{f3(screen.loc['balance 0 (natural)', 'trash_recall'])}, against {f3(screen.loc['base', 'trash_recall'])} for this halfway setting. Focal loss made results worse.")]
 
-    s += [p("5. Models and training", "h1"),
+    s += [*section("5. Models and training"),
           p("Baselines", "h2"),
           p(f"Always answering \"paper\" gives a macro F1 of {f3(cv['cv_macro_f1'].iloc[0])}. Colour alone gives {f3(cv['cv_macro_f1'].iloc[1])}, and a frozen "
             f"MobileNetV2 with logistic regression gives {f3(cv['cv_macro_f1'].iloc[2])}. Every later model had to beat these."),
@@ -205,18 +216,18 @@ def story():
             f"{pct(cal.loc['main', 'ece_before'])} to {pct(cal.loc['main', 'ece_after'])}. Below {config['threshold']} confidence the answer is \"unsure\"."),
           figure("figures/calibration.png", "Figure 4. Left: confidence before and after calibration. Right: accuracy when only the most confident photos are answered. 5-fold training photos.", 0.94)]
 
-    s += [p("6. What each step added", "h1"),
-          table([["", "Step", "5-fold macro F1", "Accuracy", "Trash F1", "New back-grounds", "Million weights", "Minutes per fold"]] + [
-              [r.step, r.experiment, f"{r.cv_macro_f1:.3f}", pct(r.cv_accuracy), f"{r.trash_f1:.3f}", "-" if pd.isna(r.new_backgrounds_macro_f1) else f"{r.new_backgrounds_macro_f1:.3f}",
+    s += [*section("6. What each step added", 13),
+          table([["", "Step", "5-fold macro F1", "Accuracy", "Trash F1", "New surfaces", "Million weights", "Minutes per fold"]] + [
+              [r.step, r.experiment, f3(r.cv_macro_f1), pct(r.cv_accuracy), f3(r.trash_f1), "-" if pd.isna(r.new_backgrounds_macro_f1) else f3(r.new_backgrounds_macro_f1),
                f"{r.parameters_million:.1f}" if r.parameters_million else "-", "-" if pd.isna(r.train_minutes_per_fold) or not r.train_minutes_per_fold else f"{r.train_minutes_per_fold:.0f}"]
-              for r in abl.itertuples()], [0.4, 3.9, 1.1, 1.1, 0.9, 1.1, 1, 1], bold=(12,),
-              caption="Table 4. All steps on the same five folds of training photos, at 224x224. New backgrounds is macro F1 on altered validation photos, where measured. "
-                      "Neighbouring rows are often within noise of each other. Step 13 includes choices made on these folds, so the test score is the fairer estimate."),
+              for r in abl.itertuples()], [0.55, 3.8, 1.1, 1.1, 0.9, 1.1, 1, 1], bold=(12,),
+              caption="Table 4. All steps on the same five folds of training photos, at 224x224. New surfaces is macro F1 on validation photos with swapped backgrounds, where measured. "
+                      "Neighbouring rows are often within noise of each other. Step 13 includes choices made on these folds, so the test score is the fairer estimate. Times are rough and leave out about an hour of one-time feature preparation for ConvNeXt."),
           p(f"<b>What did not help.</b> The new training recipe made the small B0 network worse ({f3(cand.loc['V3 B0', 'crossfit_macro_f1'])} against "
             f"{f3(cand.loc['V1 recipe (B0)', 'crossfit_macro_f1'])}). Adding a third network did not beat the best pair.")]
 
     # evaluation
-    s += [p("7. Final evaluation", "h1"),
+    s += [*section("7. Final evaluation"),
           p("Version 3 was frozen in a recorded commit before its test score was computed, and that score was computed once. The same test split had been scored once for each earlier version. "
             "No test result was used to change a model."),
           figure("figures/confusion_test.png", f"Figure 5. Test confusion matrices. Version 2 made {test.loc['V2', 'errors']} errors and version 3 made {test.loc['V3', 'errors']}.", 0.92)]
@@ -228,26 +239,26 @@ def story():
               caption=f"Table 5. Version 3 test results by class. 95% interval for macro F1: {json.loads(v['interval'])[0]:.3f} to {json.loads(v['interval'])[1]:.3f}. Weighted F1: {f3(v['weighted_f1'])}."),
           p(f"With \"unsure\" switched on, version 3 answers {pct(ans, 0)} of test photos and gets {pct(ans_acc, 0)} of those right. "
             "Trash remains the weakest class. With only 21 test photos, one photo moves its recall by about 5 points."),
-          p("8. Error analysis", "h1"),
+          *section("8. Error analysis"),
           p(f"We looked at all {test.loc['V3', 'errors']} test mistakes after the final score was recorded."),
           bullets("<b>Trash called paper (4 of 21):</b> all four are printed wrappers or sachets that look like paper.",
                   "<b>Plastic called trash (4 of 72):</b> black trays in film, a loose bag and a sweet wrapper. They resemble the wrappers labelled as trash.",
                   "<b>Shiny or see-through items:</b> a foil tray was called plastic, and green plastic bottles were called glass.",
                   "<b>Debatable labels:</b> a folded white box is labelled paper but was called cardboard.",
                   "<b>Confident mistakes happen:</b> five test errors have over 90% confidence, so the \"unsure\" option cannot catch them all."),
-          figure("figures/test_mistakes.png", "Figure 6. Every test photo version 3 got wrong, with its true class, the answer given and the confidence."),
+          figure("figures/test_mistakes.png", "Figure 6. Every test photo version 3 got wrong, with its true class, the answer given and the confidence.", 0.84, photo=True),
           figure("gradcam/confident_mistakes.png", "Figure 7. Three of version 3's most confident validation mistakes, with Grad-CAM heatmaps. Bright areas influenced the answer most. Red titles are wrong, green are right.",
-                 0.8, crop=(0, 0.045, 1, 0.605)),
+                 0.72, crop=(0, 0.045, 1, 0.605)),
           p(f"Heatmaps show where a model looked, not why. On {len(heat)} validation photos, {pct(heat['V3'].mean(), 0)} of version 3's heat falls on the item, which covers "
             f"{pct(heat['item_area'].mean(), 0)} of the picture. For version 2 it is {pct(heat['V2'].mean(), 0)}.")]
 
-    s += [p("9. Robustness", "h1"),
+    s += [*section("9. Robustness"),
           p(f"We altered validation photos in 14 ways, most at two or more strengths. Averaged over all changes, macro F1 is {f3(mean['V1'])} for version 1, {f3(mean['V2'])} for version 2 and "
             f"<b>{f3(mean['V3'])}</b> for version 3. The largest gain is for partly covered items ({f3(fam.loc['occlusion', 'V2'])} to {f3(fam.loc['occlusion', 'V3'])})."),
           figure("figures/robustness_summary.png", "Figure 8. Macro F1 by type of change. All changes are synthetic.", 0.8),
           p(f"<b>Backgrounds are the exception.</b> Version 3 scores {f3(fam.loc['background', 'V3'])} on wood, concrete and grass, below version 2's {f3(fam.loc['background', 'V2'])}. "
             f"Half of version 3 is the version 1 network, which only saw plain backgrounds and scores {f3(fam.loc['background', 'V1'])} here."),
-          p("10. External check: RealWaste", "h1"),
+          *section("10. External check: RealWaste"),
           p("RealWaste contains photos of dirty, crushed and broken items from a real landfill. We used 3,587 of them <b>only to measure</b>, never for training or for any version 3 choice."),
           table([["", "Macro F1", "95% interval", "Accuracy", "Trash recall"]] + [
               [f"Version {i[1]}", f3(rw.loc[i, "macro_f1"]), "{:.3f} to {:.3f}".format(*json.loads(rw.loc[i, "interval"])), pct(rw.loc[i, "accuracy"]), f3(rw.loc[i, "trash_recall"])]
@@ -256,13 +267,13 @@ def story():
           p(f"Version 3 is better, but the drop from {f3(test.loc['V3', 'macro_f1'])} to {f3(rw.loc['V3', 'macro_f1'])} is the most important limit in this report. "
             "Cardboard is often called paper, and trash is rarely recognised. Clean studio-style photos do not prepare a model for real waste.")]
 
-    s += [p("11. Demo application", "h1"),
+    s += [*section("11. Demo application"),
           p("The local app takes a photo by upload or webcam. It shows the category, confidence for all six classes, disposal advice, a heatmap and warnings about dark or blurred photos. "
             "Unsure items get no advice other than to sort them by hand. A small, fast model can be switched on. Photos never leave the computer."),
-          figure("figures/app_unsure.png", "Figure 9. The app declining to answer for a difficult test photo of a cardboard box.", 0.66, crop=(0.07, 0, 0.93, 0.61))]
+          figure("figures/app_unsure.png", "Figure 9. The app declining to answer for a difficult test photo of a cardboard box.", 0.56, crop=(0.07, 0, 0.93, 0.9))]
 
     c = impact["central"]
-    s += [p("12. Sustainability impact", "h1"),
+    s += [*section("12. Sustainability impact"),
           p("<b>Everything in this section is an estimate from assumptions. Nothing here was measured.</b> We picture a few assisted bins on one campus, where the app advises the person holding the item."),
           table([["Assumption", "Low", "Central", "High", "Meaning"]] + [[k.replace("_", " "), *a[:3], a[3]] for k, a in ASSUMPTIONS.items()],
                 [1.7, 0.7, 0.8, 0.7, 5], caption="Table 7. Inputs. Accuracy is set below our test score because campus photos will be harder."),
@@ -277,16 +288,16 @@ def story():
                   "Run a supervised pilot with staff able to correct every answer.", "Keep batteries, electronics, medical and chemical waste out of scope.",
                   "Avoid photographing people, and do not store photos by default.")]
 
-    s += [p("13. Limitations and future work", "h1"),
+    s += [*section("13. Limitations and future work"),
           bullets("<b>Small test set.</b> The gain over version 2 is only just clear of zero on 379 photos, though validation, cross-validation and RealWaste agree.",
                   "<b>Six fixed classes.</b> The model always picks one, even for an object that is none of them.",
                   f"<b>Slow on a CPU.</b> {speed('V3', 4)} per photo, against {speed('V2', 1)} for version 2.",
                   "<b>Version 2 was cross-validated with one random seed;</b> versions 1 and 3 used three."),
           p("Next steps, in order: retrain the version 1 partner with varied backgrounds, collect local photos of dirty and crushed waste, and try larger images on a GPU."),
-          p("14. Conclusion", "h1"),
+          *section("14. Conclusion"),
           p(f"Version 3 is our submission. It raises test macro F1 from {f3(test.loc['V2', 'macro_f1'])} to {f3(test.loc['V3', 'macro_f1'])}, and is better on validation, cross-validation, most difficult conditions "
             "and real landfill photos. It is useful today as an adviser that knows when to ask for help. It is not ready to sort waste alone."),
-          p("15. References and credits", "h1"),
+          *section("15. References and credits"),
           bullets("G. Thung and M. Yang. TrashNet. github.com/garythung/trashnet (MIT licence).",
                   "S. Single, S. Iranmanesh and R. Raad. RealWaste, 2023 (CC BY-NC-SA 4.0). Evaluation only.",
                   "M. Sandler et al. MobileNetV2, 2018. M. Tan and Q. Le. EfficientNetV2, 2021. Z. Liu et al. A ConvNet for the 2020s (ConvNeXt), 2022. ImageNet weights from Keras Applications.",

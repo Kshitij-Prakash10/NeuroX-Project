@@ -8,12 +8,10 @@ before any of these runs finished). `lr1` is the original default (learning rate
 1e-4). `lr2` passed, so configs/v3.json now uses 2e-4 and the untagged
 v3_convnext runs were trained with it.
 """
-import json
-
 import pandas as pd
 
 from src.data import CLASSES, ROOT
-from src.metrics import class_ids, macro_f1, paired_interval, training_images
+from src.metrics import class_ids, macro_f1, paired_interval, summary, training_images
 
 CV = ROOT / "reports" / "v3" / "cross_validation"
 
@@ -30,7 +28,8 @@ def main():
     for folder in sorted(CV.glob("v3_convnext_*_seed42")):
         if not (folder / "oof.csv").exists():
             continue
-        p, s = oof(folder), json.loads((folder / "summary.json").read_text())["pooled"]
+        p = oof(folder)
+        s = summary(y, p)
         low, high = paired_interval(y, p, default, groups)
         rows.append({"run": folder.name, "macro_f1": s["macro_f1"], "accuracy": s["accuracy"], "errors": s["errors"],
                      "trash_f1": s["trash_f1"], "trash_recall": s["trash_recall"],

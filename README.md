@@ -11,7 +11,7 @@ CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, me
 | **Test macro F1** (379 photos, primary metric) | 0.897 | 0.898 | **0.929** |
 | Test accuracy | 91.8% | 91.8% | **94.7%** |
 | Test trash F1 / recall | 0.739 / 0.810 | 0.757 / 0.667 | **0.791 / 0.810** |
-| Validation macro F1 (381 photos) | 0.923 | 0.920 | **0.946** |
+| Validation macro F1 (381 photos) | 0.923 | 0.919 | **0.946** |
 | 5-fold macro F1 on training photos | 0.916 | 0.917 | **0.952** |
 | New backgrounds, macro F1 (altered validation photos) | 0.694 | **0.868** | 0.838 |
 | Landfill photos, macro F1 ([RealWaste](https://github.com/sam-single/realwaste), 3,587, check only) | 0.456 | 0.523 | **0.555** |
