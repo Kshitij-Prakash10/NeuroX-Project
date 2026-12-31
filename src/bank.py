@@ -35,7 +35,7 @@ def split_convnext():
 
     Keras builds the depthwise layers as grouped convolutions, which are slow
     on a CPU. The same weights are loaded into real depthwise layers here;
-    tests/test_v3.py checks that the outputs agree.
+    tests/test_models.py checks that the outputs agree.
     """
     from keras import layers
 

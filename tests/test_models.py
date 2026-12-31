@@ -23,8 +23,9 @@ def v3():
 def test_versions_1_and_2_still_work(name):
     from src import predict
 
-    p = getattr(predict, name)().predict(X.astype(np.float32))
+    p, heat = getattr(predict, name)().predict(X.astype(np.float32))
     assert p.shape == (3, 6) and np.allclose(p.sum(1), 1, atol=1e-4)
+    assert len(heat) == 3
 
 
 def test_convnext_rebuild_equals_keras_original():
@@ -33,10 +34,10 @@ def test_convnext_rebuild_equals_keras_original():
     from src.bank import split_convnext
 
     ref = keras.applications.ConvNeXtBase(include_top=False, weights="imagenet", input_shape=(224, 224, 3))
-    before_norm = keras.Model(ref.input, ref.get_layer("convnext_base_stage_3_block_2_identity").output)
     lower, upper = split_convnext()
-    a = before_norm.predict(X.astype(np.float32), verbose=0)
+    a = ref.predict(X.astype(np.float32), verbose=0)
     b = upper.predict(lower.predict(X.astype(np.float32), verbose=0), verbose=0)
+    b = np.asarray(ref.layers[-1](b))  # the rebuild leaves out the original's last normalisation
     assert np.abs(a - b).max() < 1e-3 * np.abs(a).max()
 
 
