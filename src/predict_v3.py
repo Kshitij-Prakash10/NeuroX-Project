@@ -69,7 +69,8 @@ class ClassifierV3:
         """Shape (members, photos, classes), averaged over the views."""
         X = np.asarray(X, np.uint8)
         views = self.views if views is None else views
-        return np.stack([np.mean([predict(r, m, VIEWS[v](X)) for v in views], 0) for r, _, m in self.members])
+        batch = np.concatenate([VIEWS[v](X) for v in views])  # all views in one pass: faster than one by one
+        return np.stack([predict(r, m, batch).reshape(len(views), len(X), -1).mean(0) for r, _, m in self.members])
 
     def predict(self, X):
         """Calibrated six-class probabilities. Calibration never changes the top class."""
