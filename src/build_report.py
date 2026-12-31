@@ -229,11 +229,14 @@ def story():
           p(f"With \"unsure\" switched on, version 3 answers {pct(ans, 0)} of test photos and gets {pct(ans_acc, 0)} of those right. "
             "Trash remains the weakest class. With only 21 test photos, one photo moves its recall by about 5 points."),
           p("8. Error analysis", "h1"),
-          bullets("<b>Trash and paper:</b> 4 of 21 trash photos were called paper. Used tissues and wrappers look like paper.",
-                  "<b>Plastic and trash:</b> 4 of 72 plastic photos were called trash.",
-                  "<b>Clear or shiny items:</b> glass, plastic and metal can look alike, such as a jar photographed from above.",
-                  "<b>Confident mistakes happen:</b> a few errors have over 90% confidence, so the \"unsure\" option cannot catch them all."),
-          figure("gradcam/confident_mistakes.png", "Figure 6. Three of version 3's most confident validation mistakes, with Grad-CAM heatmaps. Bright areas influenced the answer most. Red titles are wrong, green are right.",
+          p(f"We looked at all {test.loc['V3', 'errors']} test mistakes after the final score was recorded."),
+          bullets("<b>Trash called paper (4 of 21):</b> all four are printed wrappers or sachets that look like paper.",
+                  "<b>Plastic called trash (4 of 72):</b> black trays in film, a loose bag and a sweet wrapper. They resemble the wrappers labelled as trash.",
+                  "<b>Shiny or see-through items:</b> a foil tray was called plastic, and green plastic bottles were called glass.",
+                  "<b>Debatable labels:</b> a folded white box is labelled paper but was called cardboard.",
+                  "<b>Confident mistakes happen:</b> five test errors have over 90% confidence, so the \"unsure\" option cannot catch them all."),
+          figure("figures/test_mistakes.png", "Figure 6. Every test photo version 3 got wrong, with its true class, the answer given and the confidence."),
+          figure("gradcam/confident_mistakes.png", "Figure 7. Three of version 3's most confident validation mistakes, with Grad-CAM heatmaps. Bright areas influenced the answer most. Red titles are wrong, green are right.",
                  0.8, crop=(0, 0.045, 1, 0.605)),
           p(f"Heatmaps show where a model looked, not why. On {len(heat)} validation photos, {pct(heat['V3'].mean(), 0)} of version 3's heat falls on the item, which covers "
             f"{pct(heat['item_area'].mean(), 0)} of the picture. For version 2 it is {pct(heat['V2'].mean(), 0)}.")]
@@ -241,7 +244,7 @@ def story():
     s += [p("9. Robustness", "h1"),
           p(f"We altered validation photos in 14 ways, most at two or more strengths. Averaged over all changes, macro F1 is {f3(mean['V1'])} for version 1, {f3(mean['V2'])} for version 2 and "
             f"<b>{f3(mean['V3'])}</b> for version 3. The largest gain is for partly covered items ({f3(fam.loc['occlusion', 'V2'])} to {f3(fam.loc['occlusion', 'V3'])})."),
-          figure("figures/robustness_summary.png", "Figure 7. Macro F1 by type of change. All changes are synthetic.", 0.8),
+          figure("figures/robustness_summary.png", "Figure 8. Macro F1 by type of change. All changes are synthetic.", 0.8),
           p(f"<b>Backgrounds are the exception.</b> Version 3 scores {f3(fam.loc['background', 'V3'])} on wood, concrete and grass, below version 2's {f3(fam.loc['background', 'V2'])}. "
             f"Half of version 3 is the version 1 network, which only saw plain backgrounds and scores {f3(fam.loc['background', 'V1'])} here."),
           p("10. External check: RealWaste", "h1"),
@@ -256,7 +259,7 @@ def story():
     s += [p("11. Demo application", "h1"),
           p("The local app takes a photo by upload or webcam. It shows the category, confidence for all six classes, disposal advice, a heatmap and warnings about dark or blurred photos. "
             "Unsure items get no advice other than to sort them by hand. A small, fast model can be switched on. Photos never leave the computer."),
-          figure("figures/app_unsure.png", "Figure 8. The app declining to answer for a difficult test photo of a cardboard box.", 0.66, crop=(0.07, 0, 0.93, 0.61))]
+          figure("figures/app_unsure.png", "Figure 9. The app declining to answer for a difficult test photo of a cardboard box.", 0.66, crop=(0.07, 0, 0.93, 0.61))]
 
     c = impact["central"]
     s += [p("12. Sustainability impact", "h1"),
@@ -268,7 +271,7 @@ def story():
           p(f"With the central values, about {c['assisted_kg'] / 1000:.0f} tonnes a year would be assisted, {c['extra_correct_kg'] / 1000:.1f} tonnes more would reach the right bin, and "
             f"{c['recovered_kg'] / 1000:.1f} tonnes would be recycled, avoiding roughly {c['co2e_kg'] / 1000:.1f} tonnes of CO2e. If the model is no better than people are today, "
             "the benefit is zero or negative."),
-          figure("sustainability/sensitivity.png", "Figure 9. How each assumption changes the estimate.", 0.8),
+          figure("sustainability/sensitivity.png", "Figure 10. How each assumption changes the estimate.", 0.8),
           p("Before a real deployment", "h2"),
           bullets("Weigh and audit campus bins for a week, to replace the main assumptions.", "Collect and label local photos, with permission, and test again on them.",
                   "Run a supervised pilot with staff able to correct every answer.", "Keep batteries, electronics, medical and chemical waste out of scope.",

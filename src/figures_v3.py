@@ -175,6 +175,23 @@ def ablation():
     save(fig, "ablation")
 
 
+def mistakes():
+    """Every test photo that version 3 got wrong."""
+    from PIL import Image
+
+    from src.data import IMAGES
+
+    d = pd.read_csv(R / "final" / "test_V3.csv").query("label != pred").sort_values(["label", "pred"])
+    fig, axes = plt.subplots(-(-len(d) // 5), 5, figsize=(9.6, 1.95 * -(-len(d) // 5)))
+    for ax in axes.flat:
+        ax.axis("off")
+    for ax, r in zip(axes.flat, d.itertuples()):
+        ax.imshow(Image.open(IMAGES / r.path))
+        ax.set_title(f"{r.label}, called {r.pred} ({r.confidence:.0%})", fontsize=7.6, fontweight="normal")
+    fig.tight_layout()
+    save(fig, "test_mistakes")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     confusion("final", "test", "TrashNet test split, 379 photos")
@@ -182,6 +199,7 @@ def main():
     confusion("final", "val", "TrashNet validation split, 381 photos")
     robustness()
     confidence()
+    mistakes()
     candidates()
     if (R / "ablations" / "ablation.csv").exists():
         ablation()
