@@ -8,6 +8,7 @@ scores. Replace the main model only if TrashNet validation falls by at most
 0.01 and the RealWaste dev gain has a 95% interval above zero.
 """
 import argparse
+import hashlib
 import json
 
 import keras
@@ -24,8 +25,8 @@ M = ROOT / "models"
 FILES = {
     "main": M / "waste_classifier.keras",
     "backgrounds": M / "waste_classifier_backgrounds.keras",
-    "expanded B0": M / "efficientnetv2b0_aug_expanded_val_seed42.keras",
-    "expanded B2": M / "efficientnetv2b2_aug_expanded_val_seed42.keras",
+    "expanded B0": M / "waste_classifier_v2_b0.keras",
+    "expanded B2": M / "waste_classifier_v2_b2.keras",
 }
 # A candidate is one model, or several whose probabilities are averaged.
 CANDIDATES = {**{k: [k] for k in FILES},
@@ -46,7 +47,8 @@ def probabilities(members, which):
     d, folder = photos(which)
     X, out = None, []
     for m in members:
-        f = CACHE / f"probs_{m.replace(' ', '_')}_{which}.npy"
+        version = hashlib.md5(FILES[m].read_bytes()).hexdigest()[:8]  # a changed model gets a new cache file
+        f = CACHE / f"probs_{m.replace(' ', '_')}_{which}_{version}.npy"
         if not f.exists():
             if X is None:
                 X = np.stack([prepare(Image.open(folder / p)) for p in d["path"]]).astype(np.uint8)

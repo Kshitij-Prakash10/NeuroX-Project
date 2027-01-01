@@ -1,0 +1,39 @@
+{
+ "pooled": {
+  "macro_f1": 0.8977,
+  "accuracy": 0.915,
+  "balanced_accuracy": 0.9,
+  "weighted_f1": 0.9154,
+  "errors": 150,
+  "cardboard_precision": 0.9636,
+  "cardboard_recall": 0.9397,
+  "cardboard_f1": 0.9515,
+  "glass_precision": 0.9521,
+  "glass_recall": 0.906,
+  "glass_f1": 0.9285,
+  "metal_precision": 0.87,
+  "metal_recall": 0.9158,
+  "metal_f1": 0.8923,
+  "paper_precision": 0.9236,
+  "paper_recall": 0.9325,
+  "paper_f1": 0.9281,
+  "plastic_precision": 0.9167,
+  "plastic_recall": 0.9167,
+  "plastic_f1": 0.9167,
+  "trash_precision": 0.75,
+  "trash_recall": 0.7895,
+  "trash_f1": 0.7692
+ },
+ "fold_macro_f1": [
+  0.8764,
+  0.885,
+  0.9269,
+  0.8977,
+  0.9053
+ ],
+ "mean_macro_f1": 0.8983,
+ "sd_macro_f1": 0.0195,
+ "mean_accuracy": 0.915,
+ "train_seconds": 1842,
+ "parameters": 5926998
+}

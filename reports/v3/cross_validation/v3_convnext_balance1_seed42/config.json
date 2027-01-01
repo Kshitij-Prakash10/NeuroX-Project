@@ -1,0 +1,26 @@
+{
+ "recipe": "v3_convnext",
+ "seed": 42,
+ "fold_seed": 42,
+ "config": {
+  "epochs": 10,
+  "batch": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup": 0.1,
+  "dropout": 0.3,
+  "label_smoothing": 0.05,
+  "loss": "ce",
+  "class_weight": 0.0,
+  "mix": "none",
+  "train_stage": true
+ },
+ "sampler": {
+  "clean": 0.3,
+  "A": 0.25,
+  "B": 0.25,
+  "S": 0.2,
+  "balance": 1.0
+ },
+ "git_commit": "3a4e3df80bb31e732a0acf1566761dedb67901d5"
+}

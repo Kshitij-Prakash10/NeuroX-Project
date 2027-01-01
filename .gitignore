@@ -6,3 +6,4 @@ __pycache__/
 .venv/
 models/*
 !models/waste_classifier*.keras
+!models/v3/

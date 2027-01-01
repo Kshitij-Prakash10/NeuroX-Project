@@ -1,0 +1,8 @@
+{
+ "recipe": "v1_noaug",
+ "seed": 42,
+ "fold_seed": 42,
+ "config": {},
+ "sampler": null,
+ "git_commit": "8377f2fae11cbfc5506cc530bcc83f32ea227d80"
+}

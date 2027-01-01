@@ -1,0 +1,21 @@
+{
+ "candidate": "V3 ConvNeXt + V1 B0",
+ "members": [
+  "v3_convnext",
+  "v1_b0"
+ ],
+ "weights": [
+  0.5,
+  0.5
+ ],
+ "classes": [
+  "cardboard",
+  "glass",
+  "metal",
+  "paper",
+  "plastic",
+  "trash"
+ ],
+ "selected_on": "pooled out-of-fold predictions, TrashNet training split",
+ "seed": 42
+}

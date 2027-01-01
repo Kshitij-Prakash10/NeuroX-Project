@@ -1,0 +1,13 @@
+assumption,low,central,high,meaning,output,result_at_low,result_at_high
+daily_waste_kg,300.0,600.0,1000.0,kg/day passing the equipped bins; to be replaced by a one-week campus weighing,recovered_kg,1464,4879
+days,180.0,220.0,250.0,teaching days a year,recovered_kg,2395,3326
+participation,0.15,0.3,0.5,share of waste whose owner uses the assistant,recovered_kg,1464,4879
+sorted_today,0.4,0.5,0.65,share placed in the right bin without help; to be measured by a bin audit,recovered_kg,3903,1464
+answered,0.6,0.8,0.9,share of items the model answers instead of saying unsure,recovered_kg,2195,3293
+accuracy,0.6,0.8,0.95,accuracy on answered items in campus photos; lower than on TrashNet,recovered_kg,976,4391
+follow,0.6,0.8,0.9,share of users who follow the advice,recovered_kg,2195,3293
+recyclable,0.4,0.55,0.7,recyclable share of the weight,recovered_kg,2129,3726
+recycled,0.5,0.7,0.85,share of correctly binned recyclables that is really recycled,recovered_kg,2091,3554
+co2_factor,0.5,1.0,2.0,"kg CO2e avoided per kg recycled; mixed materials, illustrative",co2e_kg,1422,5812
+device_kwh,150.0,60.0,25.0,kWh a year for all kiosks (low = pessimistic),co2e_kg,2822,2910
+grid_factor,0.8,0.7,0.5,kg CO2e per kWh (low = pessimistic),co2e_kg,2879,2897
