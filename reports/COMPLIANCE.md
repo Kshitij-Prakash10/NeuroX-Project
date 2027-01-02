@@ -17,8 +17,8 @@ Rules from the CSI X-Series AI/ML brief, checked for version 3.
 | Bonus: lighting, backgrounds, orientation, responsible use | Met | Notebook 10, report |
 | Cite datasets, code and pretrained models | Met | README and report |
 | Do not present estimated savings as measured | Met | Every input is labelled as an assumption |
-| State what work was done by the team | **To do** | Add team names and roles to the report |
-| Predictions in the organisers' format | **To check** | `reports/v3/final/submission_v3.csv` uses our own layout because the brief does not give one |
+| State what work was done by the team | Met | Individual project by Kshitij Prakash; AI assistance is stated in the report and README |
+| Predictions in the organisers' format | **To check** | `reports/v3/final/submission_v3.csv` uses its own layout because the brief does not give one |
 
 ## Disclosures
 - The test split was scored three times: once each for versions 1, 2 and 3. No result was used to change a model.

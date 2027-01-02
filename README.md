@@ -1,6 +1,8 @@
 # NeuroX: Smart Waste Classification
 
-CSI X-Series AI/ML track, PS 1. Classifies a waste photo as cardboard, glass, metal, paper, plastic or trash. When it is not confident, it says "unsure" and asks a person to sort the item.
+CSI X-Series AI/ML track, PS 1. An individual project built by **Kshitij Prakash**.
+
+Classifies a waste photo as cardboard, glass, metal, paper, plastic or trash. When it is not confident, it says "unsure" and asks a person to sort the item.
 
 **Submission model: version 3.** The report is [`reports/NeuroX_Final_Report.pdf`](reports/NeuroX_Final_Report.pdf).
 
@@ -96,4 +98,4 @@ Test predictions for submission: `reports/v3/final/submission_v3.csv`.
 - External check: RealWaste by Single, Iranmanesh and Raad (2023), CC BY-NC-SA 4.0. Its photos are not included here and were never used for training.
 - Pretrained models, ImageNet weights from Keras Applications: MobileNetV2 (Sandler et al., 2018), EfficientNetV2 (Tan and Le, 2021), ConvNeXt (Liu et al., 2022).
 - Methods: Grad-CAM (Selvaraju et al., 2017), temperature scaling (Guo et al., 2017).
-- AI assistance: Claude Code wrote much of the code and documentation and ran the experiments, directed by the team.
+- AI assistance: Claude Code wrote much of the code and documentation and ran the experiments, directed by Kshitij Prakash.
