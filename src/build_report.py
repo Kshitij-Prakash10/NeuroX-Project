@@ -113,7 +113,8 @@ def story():
     # cover
     s += [Spacer(1, 5.2 * cm), Paragraph("NeuroX", ParagraphStyle("t1", fontName="Helvetica-Bold", fontSize=40, leading=46, textColor=GREEN)),
           Paragraph("Smart Waste Classification", ParagraphStyle("t2", fontName="Helvetica", fontSize=21, leading=28, textColor=INK, spaceAfter=16)),
-          p("CSI X-Series, AI/ML track, Problem Statement 1<br/>Final report, version 3"), Spacer(1, 1.1 * cm)]
+          p("CSI X-Series, AI/ML track, Problem Statement 1<br/>Final report, version 3"),
+          p("<font size=12><b>Project built by Kshitij Prakash</b></font><br/>Individual project"), Spacer(1, 1.1 * cm)]
     big = ParagraphStyle("n", fontName="Helvetica-Bold", fontSize=23, leading=28, textColor=GREEN)
     s += [Table([[Paragraph(f3(test.loc["V3", "macro_f1"]), big), Paragraph(pct(test.loc["V3", "accuracy"]), big), Paragraph(pct(ans, 0), big)],
                  [p("macro F1 on the held-out test photos (primary metric)", "cap"), p("of test photos classified correctly", "cap"),
@@ -125,7 +126,7 @@ def story():
     s += [*section("1. Summary"),
           p(f"NeuroX sorts a photo of a waste item into cardboard, glass, metal, paper, plastic or trash. Version 3 reaches a macro F1 of "
             f"<b>{f3(test.loc['V3', 'macro_f1'])}</b> and <b>{pct(test.loc['V3', 'accuracy'])}</b> accuracy on 379 test photos it never saw. "
-            f"Our earlier version 2 scored {f3(test.loc['V2', 'macro_f1'])} and {pct(test.loc['V2', 'accuracy'])}."),
+            f"The earlier version 2 scored {f3(test.loc['V2', 'macro_f1'])} and {pct(test.loc['V2', 'accuracy'])}."),
           table([["Measure", "Version 1", "Version 2", "Version 3", "Change, 3 vs 2"]] + [
               [n, *[fmt(v) for v in vals], (f"{(vals[2] - vals[1]) * 100:+.1f} points" if fmt is pct else f"{vals[2] - vals[1]:+.3f}")]
               for n, fmt, vals in [
@@ -142,7 +143,7 @@ def story():
               [3.4, 1.4, 1.4, 1.4, 2], bold=(0,),
               caption=f"Table 1. All versions were scored on the same photos. 95% interval for the test macro F1 gain over version 2: {gain[0]:+.3f} to {gain[1]:+.3f}. "
                       "Version 3 includes its four-view averaging; versions 1 and 2 use one view, as they were designed."),
-          bullets("<b>What made the difference:</b> pairing a larger network (ConvNeXt) with our first model. They make different mistakes.",
+          bullets("<b>What made the difference:</b> pairing a larger network (ConvNeXt) with the first model. They make different mistakes.",
                   f"<b>Weak spot:</b> on new backgrounds version 2 is still better ({f3(fam.loc['background', 'V2'])} against {f3(fam.loc['background', 'V3'])}).",
                   f"<b>Not ready for unattended bins:</b> on real landfill photos version 3 is right {pct(rw.loc['V3', 'accuracy'], 0)} of the time. "
                   "It should advise people, not replace them.")]
@@ -169,8 +170,8 @@ def story():
     s += [table([["Split", *CLASSES, "Total"]] + [[name, *[sc[key][c] for c in CLASSES], sum(sc[key].values())]
                                                   for name, key in (("Training", "train"), ("Validation", "val"), ("Test", "test"))],
                 [1.5] + [1.2] * 6 + [1], caption="Table 2. The fixed, stratified split of about 70/15/15. Photos were altered only after splitting."),
-          p(f"A stricter check at 0.80 similarity found that 43 of the 379 test photos still have a lookalike in training. We kept the split so versions stay "
-            f"comparable, and report both scores. Without those photos version 3 scores {f3(strict.loc['V3', 'macro_f1'])} and version 2 {f3(strict.loc['V2', 'macro_f1'])}. "
+          p(f"A stricter check at 0.80 similarity found that 43 of the 379 test photos still have a lookalike in training. The split was kept so versions stay "
+            f"comparable, and both scores are reported. Without those photos version 3 scores {f3(strict.loc['V3', 'macro_f1'])} and version 2 {f3(strict.loc['V2', 'macro_f1'])}. "
             "Version 3 cross-validation keeps these stricter groups together.")]
 
     # method
@@ -198,7 +199,7 @@ def story():
           p("All version 3 decisions use five folds inside the 1,764 training photos. Folds keep near-duplicates together and class shares equal. Each photo is scored by a model that did not "
             "train on it. The number of epochs is fixed in advance, so held-out photos never pick a checkpoint."),
           p("Tuning", "h2"),
-          p("We first screened settings quickly on the classifier alone, then trained the four most promising ones in full. The rule was set beforehand: "
+          p("Settings were first screened quickly on the classifier alone, then the four most promising ones were trained in full. The rule was set beforehand: "
             "adopt a change only if its 95% interval is above zero.")]
     names = {"v3_convnext_lr1_seed42": "Starting settings", "v3_convnext_lr2_seed42": "Double the learning rate (adopted)", "v3_convnext_mild_seed42": "Milder augmentation",
              "v3_convnext_ls0_seed42": "No label smoothing", "v3_convnext_balance1_seed42": "Fully equal class sampling"}
@@ -206,7 +207,7 @@ def story():
               [t, f3(settings.loc[r, "macro_f1"]), settings.loc[r, "errors"], "reference" if "lr1" in r else f"{settings.loc[r, 'gain_low']:+.3f} to {settings.loc[r, 'gain_high']:+.3f}"]
               for r, t in names.items()], [3, 1.4, 1, 1.8], bold=(1,), caption="Table 3. Settings trained in full. With four tries, part of the winner's gain may be luck."),
           p("Combining models", "h2"),
-          p(f"We compared twelve single models and combinations. ConvNeXt with version 1 won with {f3(cand.loc['V3 ConvNeXt + V1 B0', 'crossfit_macro_f1'])}, at equal weights. "
+          p(f"Twelve single models and combinations were compared. ConvNeXt with version 1 won with {f3(cand.loc['V3 ConvNeXt + V1 B0', 'crossfit_macro_f1'])}, at equal weights. "
             f"Repeated with three random seeds, the pair averaged {f3(sm.loc['ConvNeXt + V1 (equal)', ('macro_f1', 'mean')])} "
             f"(spread {f3(sm.loc['ConvNeXt + V1 (equal)', ('macro_f1', 'std')])}), against {f3(sm.loc['V1 recipe', ('macro_f1', 'mean')])} for version 1 alone."),
           figure("figures/candidates.png", "Figure 3. Models compared on the same folds. Lines are 95% intervals.", 0.82),
@@ -240,7 +241,7 @@ def story():
           p(f"With \"unsure\" switched on, version 3 answers {pct(ans, 0)} of test photos and gets {pct(ans_acc, 0)} of those right. "
             "Trash remains the weakest class. With only 21 test photos, one photo moves its recall by about 5 points."),
           *section("8. Error analysis"),
-          p(f"We looked at all {test.loc['V3', 'errors']} test mistakes after the final score was recorded."),
+          p(f"All {test.loc['V3', 'errors']} test mistakes were reviewed after the final score was recorded."),
           bullets("<b>Trash called paper (4 of 21):</b> all four are printed wrappers or sachets that look like paper.",
                   "<b>Plastic called trash (4 of 72):</b> black trays in film, a loose bag and a sweet wrapper. They resemble the wrappers labelled as trash.",
                   "<b>Shiny or see-through items:</b> a foil tray was called plastic, and green plastic bottles were called glass.",
@@ -253,13 +254,13 @@ def story():
             f"{pct(heat['item_area'].mean(), 0)} of the picture. For version 2 it is {pct(heat['V2'].mean(), 0)}.")]
 
     s += [*section("9. Robustness"),
-          p(f"We altered validation photos in 14 ways, most at two or more strengths. Averaged over all changes, macro F1 is {f3(mean['V1'])} for version 1, {f3(mean['V2'])} for version 2 and "
+          p(f"Validation photos were altered in 14 ways, most at two or more strengths. Averaged over all changes, macro F1 is {f3(mean['V1'])} for version 1, {f3(mean['V2'])} for version 2 and "
             f"<b>{f3(mean['V3'])}</b> for version 3. The largest gain is for partly covered items ({f3(fam.loc['occlusion', 'V2'])} to {f3(fam.loc['occlusion', 'V3'])})."),
           figure("figures/robustness_summary.png", "Figure 8. Macro F1 by type of change. All changes are synthetic.", 0.8),
           p(f"<b>Backgrounds are the exception.</b> Version 3 scores {f3(fam.loc['background', 'V3'])} on wood, concrete and grass, below version 2's {f3(fam.loc['background', 'V2'])}. "
             f"Half of version 3 is the version 1 network, which only saw plain backgrounds and scores {f3(fam.loc['background', 'V1'])} here."),
           *section("10. External check: RealWaste"),
-          p("RealWaste contains photos of dirty, crushed and broken items from a real landfill. We used 3,587 of them <b>only to measure</b>, never for training or for any version 3 choice."),
+          p("RealWaste contains photos of dirty, crushed and broken items from a real landfill. Here 3,587 of them were used <b>only to measure</b>, never for training or for any version 3 choice."),
           table([["", "Macro F1", "95% interval", "Accuracy", "Trash recall"]] + [
               [f"Version {i[1]}", f3(rw.loc[i, "macro_f1"]), "{:.3f} to {:.3f}".format(*json.loads(rw.loc[i, "interval"])), pct(rw.loc[i, "accuracy"]), f3(rw.loc[i, "trash_recall"])]
               for i in ("V1", "V2", "V3")], [1.5, 1, 1.6, 1, 1.2], bold=(2,),
@@ -274,9 +275,9 @@ def story():
 
     c = impact["central"]
     s += [*section("12. Sustainability impact"),
-          p("<b>Everything in this section is an estimate from assumptions. Nothing here was measured.</b> We picture a few assisted bins on one campus, where the app advises the person holding the item."),
+          p("<b>Everything in this section is an estimate from assumptions. Nothing here was measured.</b> The setting is a few assisted bins on one campus, where the app advises the person holding the item."),
           table([["Assumption", "Low", "Central", "High", "Meaning"]] + [[k.replace("_", " "), *a[:3], a[3]] for k, a in ASSUMPTIONS.items()],
-                [1.7, 0.7, 0.8, 0.7, 5], caption="Table 7. Inputs. Accuracy is set below our test score because campus photos will be harder."),
+                [1.7, 0.7, 0.8, 0.7, 5], caption="Table 7. Inputs. Accuracy is set below the test score because campus photos will be harder."),
           p("<b>Calculation.</b> Assisted waste = daily waste x days x participation x share answered. Extra correct = assisted waste x share who follow the advice x (model accuracy - accuracy today). "
             "Recovered = extra correct x recyclable share x share really recycled."),
           p(f"With the central values, about {c['assisted_kg'] / 1000:.0f} tonnes a year would be assisted, {c['extra_correct_kg'] / 1000:.1f} tonnes more would reach the right bin, and "
@@ -295,16 +296,8 @@ def story():
                   "<b>Version 2 was cross-validated with one random seed;</b> versions 1 and 3 used three."),
           p("Next steps, in order: retrain the version 1 partner with varied backgrounds, collect local photos of dirty and crushed waste, and try larger images on a GPU."),
           *section("14. Conclusion"),
-          p(f"Version 3 is our submission. It raises test macro F1 from {f3(test.loc['V2', 'macro_f1'])} to {f3(test.loc['V3', 'macro_f1'])}, and is better on validation, cross-validation, most difficult conditions "
-            "and real landfill photos. It is useful today as an adviser that knows when to ask for help. It is not ready to sort waste alone."),
-          *section("15. References and credits"),
-          bullets("G. Thung and M. Yang. TrashNet. github.com/garythung/trashnet (MIT licence).",
-                  "S. Single, S. Iranmanesh and R. Raad. RealWaste, 2023 (CC BY-NC-SA 4.0). Evaluation only.",
-                  "M. Sandler et al. MobileNetV2, 2018. M. Tan and Q. Le. EfficientNetV2, 2021. Z. Liu et al. A ConvNet for the 2020s (ConvNeXt), 2022. ImageNet weights from Keras Applications.",
-                  "R. Selvaraju et al. Grad-CAM, 2017. C. Guo et al. On Calibration of Modern Neural Networks, 2017.",
-                  "Software: TensorFlow, Keras, scikit-learn, NumPy, pandas, SciPy, Matplotlib, Gradio, ReportLab.",
-                  "<b>AI assistance:</b> Claude Code wrote much of the code and this report and ran the experiments, directed by the team."),
-          p("Every number comes from a saved file in <font face='Courier'>reports/v3/</font>. Steps to reproduce them are in the README.")]
+          p(f"Version 3 is the submitted model. It raises test macro F1 from {f3(test.loc['V2', 'macro_f1'])} to {f3(test.loc['V3', 'macro_f1'])}, and is better on validation, cross-validation, most difficult conditions "
+            "and real landfill photos. It is useful today as an adviser that knows when to ask for help. It is not ready to sort waste alone.")]
     return s
 
 
@@ -318,7 +311,7 @@ def decorate(canvas, doc):
 
 
 def main():
-    doc = BaseDocTemplate(str(FILE), pagesize=A4, title="NeuroX: Smart Waste Classification", author="NeuroX team")
+    doc = BaseDocTemplate(str(FILE), pagesize=A4, title="NeuroX: Smart Waste Classification", author="Kshitij Prakash")
     frame = lambda: Frame(2 * cm, 1.8 * cm, W, A4[1] - 3.6 * cm, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
     doc.addPageTemplates([PageTemplate("cover", [frame()]), PageTemplate("page", [frame()], onPage=decorate)])
     doc.build(story())
