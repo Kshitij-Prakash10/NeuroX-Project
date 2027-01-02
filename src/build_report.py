@@ -297,16 +297,7 @@ def story():
           p("Next steps, in order: retrain the version 1 partner with varied backgrounds, collect local photos of dirty and crushed waste, and try larger images on a GPU."),
           *section("14. Conclusion"),
           p(f"Version 3 is the submitted model. It raises test macro F1 from {f3(test.loc['V2', 'macro_f1'])} to {f3(test.loc['V3', 'macro_f1'])}, and is better on validation, cross-validation, most difficult conditions "
-            "and real landfill photos. It is useful today as an adviser that knows when to ask for help. It is not ready to sort waste alone."),
-          *section("15. References and credits"),
-          bullets("<b>Project:</b> an individual project built by Kshitij Prakash.",
-                  "G. Thung and M. Yang. TrashNet. github.com/garythung/trashnet (MIT licence).",
-                  "S. Single, S. Iranmanesh and R. Raad. RealWaste, 2023 (CC BY-NC-SA 4.0). Evaluation only.",
-                  "M. Sandler et al. MobileNetV2, 2018. M. Tan and Q. Le. EfficientNetV2, 2021. Z. Liu et al. A ConvNet for the 2020s (ConvNeXt), 2022. ImageNet weights from Keras Applications.",
-                  "R. Selvaraju et al. Grad-CAM, 2017. C. Guo et al. On Calibration of Modern Neural Networks, 2017.",
-                  "Software: TensorFlow, Keras, scikit-learn, NumPy, pandas, SciPy, Matplotlib, Gradio, ReportLab.",
-                  "<b>AI assistance:</b> Claude Code wrote much of the code and this report and ran the experiments, directed by Kshitij Prakash."),
-          p("Every number comes from a saved file in <font face='Courier'>reports/v3/</font>. Steps to reproduce them are in the README.")]
+            "and real landfill photos. It is useful today as an adviser that knows when to ask for help. It is not ready to sort waste alone.")]
     return s
 
 
